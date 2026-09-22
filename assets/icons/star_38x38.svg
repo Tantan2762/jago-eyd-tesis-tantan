@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 39 39" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-2298,-964)">
+        <g transform="matrix(0.339286,0,0,0.339286,1564.92,964.776)">
+            <rect id="star_gold_38x38" x="2163" y="0" width="112" height="112" style="fill:none;"/>
+            <g id="star_gold_38x381" serif:id="star_gold_38x38">
+                <g transform="matrix(0.432269,0,0,0.432269,720.48,-71.0131)">
+                    <g transform="matrix(1,0,0,1,265.697,106.521)">
+                        <path d="M3202.7,82.469L3236.6,151.825L3313.04,162.633L3257.55,216.306L3270.89,292.342L3202.7,256.158L3134.51,292.342L3147.85,216.306L3092.36,162.633L3168.8,151.825L3202.7,82.469Z" style="fill:rgb(198,143,48);"/>
+                    </g>
+                    <g transform="matrix(-1,0,0,1,6826.43,223.021)">
+                        <path d="M3412.87,99.838L3426.2,175.842L3358.03,82.015L3412.87,99.838Z" style="fill:rgb(244,205,106);"/>
+                    </g>
+                    <g transform="matrix(-0.306123,-0.951992,-0.951992,0.306123,4574.44,3476.74)">
+                        <path d="M3412.87,99.838L3426.2,175.842L3358.03,82.015L3412.87,99.838Z" style="fill:rgb(244,205,106);"/>
+                    </g>
+                    <g transform="matrix(0.809193,-0.587543,-0.587543,-0.809193,799.291,2344.32)">
+                        <path d="M3412.87,99.838L3426.2,175.842L3358.03,82.015L3412.87,99.838Z" style="fill:rgb(244,205,106);"/>
+                    </g>
+                    <g transform="matrix(0.809637,0.586931,0.586931,-0.809637,701.544,-1599.27)">
+                        <path d="M3412.87,99.838L3426.2,175.842L3358.03,82.015L3412.87,99.838Z" style="fill:rgb(244,205,106);"/>
+                    </g>
+                    <g transform="matrix(-0.308129,0.951345,0.951345,0.308129,4425.14,-2914.94)">
+                        <path d="M3412.87,99.838L3426.2,175.842L3358.03,82.015L3412.87,99.838Z" style="fill:rgb(244,205,106);"/>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,327 @@
+[
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "andal",
+          "handal"
+        ],
+        "correct": "andal",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "hembus",
+          "embus"
+        ],
+        "correct": "embus",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "himpit",
+          "impit"
+        ],
+        "correct": "impit",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "antre",
+          "antri"
+        ],
+        "correct": "antre",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "notula",
+          "notulen"
+        ],
+        "correct": "notula",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "malapraktik",
+          "malpraktik"
+        ],
+        "correct": "malapraktik",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "terlanjur",
+          "telanjur"
+        ],
+        "correct": "telanjur",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "lembap",
+          "lembab"
+        ],
+        "correct": "lembap",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "samudra",
+          "samudera"
+        ],
+        "correct": "samudra",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "nasihat",
+          "nasehat"
+        ],
+        "correct": "nasihat",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "perinci",
+          "rinci"
+        ],
+        "correct": "perinci",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "astronot",
+          "astronaut"
+        ],
+        "correct": "astronaut",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "omzet",
+          "omset"
+        ],
+        "correct": "omzet",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "rekrutmen",
+          "rekruitmen"
+        ],
+        "correct": "rekrutmen",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "tekat",
+          "tekad"
+        ],
+        "correct": "tekad",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "autentik",
+          "otentik"
+        ],
+        "correct": "autentik",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "feminin",
+          "feminim"
+        ],
+        "correct": "feminin",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "optimistik",
+          "optimistis"
+        ],
+        "correct": "optimistis",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "prangko",
+          "perangko"
+        ],
+        "correct": "prangko",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "sakelar",
+          "saklar"
+        ],
+        "correct": "sakelar",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "teoritis",
+          "teoretis"
+        ],
+        "correct": "teoretis",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "faksimil",
+          "faksimile"
+        ],
+        "correct": "faksimile",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "anugrah",
+          "anugerah"
+        ],
+        "correct": "anugerah",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "akta",
+          "akte"
+        ],
+        "correct": "akta",
+        "poin": 10
+      }
+    },
+    {
+      "type": "quiz",
+      "title": "Kuis",
+      "content": {
+        "question": "Penulisan kata mana yang benar?",
+        "answers": [
+          "cedera",
+          "cidera"
+        ],
+        "correct": "cedera",
+        "poin": 10
+      }
+    }
+  ]

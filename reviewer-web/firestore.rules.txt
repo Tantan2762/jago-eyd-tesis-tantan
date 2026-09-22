@@ -1,0 +1,41 @@
+// ============================================================
+// FIRESTORE SECURITY RULES — Salin dan paste ke Firebase Console
+//
+// Cara:
+// 1. Buka https://console.firebase.google.com
+// 2. Pilih project "puebi-dev"
+// 3. Klik Firestore Database → tab "Rules"
+// 4. Hapus semua isi yang ada, paste seluruh rules di bawah ini
+// 5. Klik "Publish"
+// ============================================================
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ✅ question_bank: BISA DIBACA siapa saja (game mobile + web reviewer)
+    //    BISA DITULIS dari web reviewer (tidak pakai Firebase Auth)
+    match /question_bank/{docId} {
+      allow read: if true;
+      allow write: if true;
+    }
+
+    // ✅ review_soal: Khusus untuk web reviewer
+    match /review_soal/{docId} {
+      allow read, write: if true;
+    }
+
+    // ✅ reviewer_accounts: Akun login dosen/reviewer
+    match /reviewer_accounts/{docId} {
+      allow read: if true;
+      allow write: if true;
+    }
+
+    // ✅ Semua collection LAIN: Butuh Firebase Auth (untuk mobile app)
+    //    Termasuk: user, bkt, bkt_history, userprogress, leaderboard, dll.
+    match /{document=**} {
+      allow read, write: if request.auth != null;
+    }
+
+  }
+}

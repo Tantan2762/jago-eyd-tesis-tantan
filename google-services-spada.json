@@ -1,0 +1,234 @@
+{
+  "project_info": {
+    "project_number": "1043289716670",
+    "project_id": "puebi-dev",
+    "storage_bucket": "puebi-dev.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043289716670:android:e6120340ff862548eeabef",
+        "android_client_info": {
+          "package_name": "com.edutex.jagoeyd"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1043289716670-u2j8r183oulje99f4vo90ls8am61mabk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.edutex.jagoeyd",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "1043289716670-vidk96rtbaiimtmekcoeqpbh9hoaitc9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAZKbwZhSZjLKoAw-SJy5RJiKtvC5lymU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1043289716670-mqgm3agc94ubq013roe484jssefh67k4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1043289716670-f5mo3jk72nb2ooi8ha6918j2g9ln8caf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.jagopuebi.spada"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043289716670:android:997a6ed77fc33c40eeabef",
+        "android_client_info": {
+          "package_name": "com.jagopuebi.couchdb"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1043289716670-vidk96rtbaiimtmekcoeqpbh9hoaitc9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAZKbwZhSZjLKoAw-SJy5RJiKtvC5lymU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1043289716670-mqgm3agc94ubq013roe484jssefh67k4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1043289716670-f5mo3jk72nb2ooi8ha6918j2g9ln8caf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.jagopuebi.spada"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043289716670:android:4808647e40737e3ceeabef",
+        "android_client_info": {
+          "package_name": "com.jagopuebi.spada"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1043289716670-vidk96rtbaiimtmekcoeqpbh9hoaitc9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAZKbwZhSZjLKoAw-SJy5RJiKtvC5lymU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1043289716670-mqgm3agc94ubq013roe484jssefh67k4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1043289716670-f5mo3jk72nb2ooi8ha6918j2g9ln8caf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.jagopuebi.spada"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043289716670:android:90e20009f40a8b83eeabef",
+        "android_client_info": {
+          "package_name": "com.jagopuebi2.spada"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1043289716670-vidk96rtbaiimtmekcoeqpbh9hoaitc9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAZKbwZhSZjLKoAw-SJy5RJiKtvC5lymU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1043289716670-mqgm3agc94ubq013roe484jssefh67k4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1043289716670-f5mo3jk72nb2ooi8ha6918j2g9ln8caf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.jagopuebi.spada"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043289716670:android:3de7cb7659eb97aaeeabef",
+        "android_client_info": {
+          "package_name": "com.vistara.jagoeyd"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1043289716670-vidk96rtbaiimtmekcoeqpbh9hoaitc9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAZKbwZhSZjLKoAw-SJy5RJiKtvC5lymU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1043289716670-mqgm3agc94ubq013roe484jssefh67k4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1043289716670-f5mo3jk72nb2ooi8ha6918j2g9ln8caf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.jagopuebi.spada"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043289716670:android:adee1680288d38faeeabef",
+        "android_client_info": {
+          "package_name": "com.ydatech.jagopuebi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1043289716670-vidk96rtbaiimtmekcoeqpbh9hoaitc9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAZKbwZhSZjLKoAw-SJy5RJiKtvC5lymU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1043289716670-mqgm3agc94ubq013roe484jssefh67k4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1043289716670-f5mo3jk72nb2ooi8ha6918j2g9ln8caf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.jagopuebi.spada"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

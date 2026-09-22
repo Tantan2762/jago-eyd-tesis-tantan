@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Review Soal — Jago EYD Reviewer</title>
+  <meta name="description" content="Halaman review dan edit soal Jago EYD">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/icon.png">
+  <link rel="stylesheet" href="/css/style.css?v=1.9">
+</head>
+<body>
+
+  <div class="app-layout" id="appLayout">
+    <aside class="app-sidebar">
+      <div class="sidebar-brand">
+        <img src="/icon.png" alt="Logo" class="sidebar-logo">
+        <div class="sidebar-title">Jago EYD</div>
+      </div>
+            <nav class="sidebar-nav">
+        <a href="/dashboard.html" class="nav-item">📝 <span>Review Soal</span></a>
+        <a href="/overall-analytics.html" class="nav-item">📊 <span>Analisis Umum</span></a>
+        <a href="/dda-analytics.html" class="nav-item">📈 <span>Analytics DDA</span></a>
+        <a href="/bkt-analytics.html" class="nav-item">🧠 <span>Statistik BKT</span></a>
+        <a href="/user-dashboard.html" class="nav-item">👤 <span>Profil Siswa</span></a>
+        <a href="/generate.html" class="nav-item">⚙️ <span>Generator Tes</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <button class="btn-logout-sidebar" onclick="logout()">Keluar</button>
+      </div>
+    </aside>
+
+    <main class="app-main">
+      <header class="app-header">
+        <div class="app-header-left">
+          <button class="btn-toggle-sidebar" onclick="toggleSidebar()">☰</button>
+          <div style="display: flex; flex-direction: column;">
+            <div class="app-header-title" id="headerSubmoduleName">Memuat...</div>
+            <div class="app-header-subtitle" id="headerSubmoduleId" style="color: rgba(255,255,255,0.7); font-size: 12px;"></div>
+          </div>
+        </div>
+        <div class="app-header-right">
+          <span class="app-header-user" id="welcomeText"></span>
+        </div>
+      </header>
+
+  <div id="loadingOverlay" class="loading-overlay">
+    <div class="spinner"></div>
+  </div>
+
+  <div class="review-wrapper">
+    <!-- LEFT: Daftar soal -->
+    <div class="question-list-panel">
+      <div class="panel-header">
+        <button class="btn-add-question" id="btnOpenAddModal">
+          <span>➕</span> Tambah Soal Baru
+        </button>
+
+        <div class="panel-title" id="questionCount">Daftar Soal</div>
+        
+        <div class="filter-group-label">Level Taksonomi:</div>
+        <div class="filter-tabs bloom-filters">
+          <button class="filter-tab bloom-tab active" data-bloom="all">Semua</button>
+          <button class="filter-tab bloom-tab" data-bloom="1">C1</button>
+          <button class="filter-tab bloom-tab" data-bloom="2">C2</button>
+          <button class="filter-tab bloom-tab" data-bloom="3">C3</button>
+          <button class="filter-tab bloom-tab" data-bloom="4">C4</button>
+          <button class="filter-tab bloom-tab" data-bloom="5">C5</button>
+          <button class="filter-tab bloom-tab" data-bloom="6">C6</button>
+        </div>
+
+        <div class="filter-group-label">Status Review:</div>
+        <div class="filter-tabs status-filters">
+          <button class="filter-tab status-tab active" data-status="all">Semua</button>
+          <button class="filter-tab status-tab" data-status="pending">Pending</button>
+          <button class="filter-tab status-tab" data-status="needs_revision">Perlu Revisi</button>
+          <button class="filter-tab status-tab" data-status="approved">Disetujui</button>
+        </div>
+      </div>
+      <div class="question-list" id="questionList">
+        <div class="no-data">Memuat soal...</div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Preview & Edit -->
+    <div class="preview-panel" id="previewPanel">
+      <div class="empty-state">
+        <div class="empty-icon">👈</div>
+        <div class="empty-title">Pilih Soal</div>
+        <div class="empty-desc">Klik salah satu soal di panel kiri untuk memulai review</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: TAMBAH SOAL BARU -->
+  <div class="modal-backdrop" id="addQuestionModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div class="modal-title"><span>➕</span> Tambah Soal Baru</div>
+        <button class="modal-close-btn" id="btnCloseAddModal">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-grid-2">
+          <div class="modal-form-group">
+            <label class="modal-label" for="addBloomType">Tipe Soal & Level Taksonomi</label>
+            <select id="addBloomType" class="modal-select">
+              <option value="true_false:1">C1 — Mengidentifikasi (Benar-Salah)</option>
+              <option value="quiz-mc:2">C2 — Membedakan (Pilihan Ganda)</option>
+              <option value="fill_blank:3">C3 — Menentukan (Lengkapi Kalimat Rumpang)</option>
+              <option value="highlight_error:4">C4 — Mendeteksi (Temukan Kesalahan Ejaan)</option>
+              <option value="choose_best:5">C5 — Menilai (Pilih Kalimat Terbaik)</option>
+              <option value="construct_tokens:6">C6 — Mengkombinasikan (Susun Potongan Kata)</option>
+            </select>
+          </div>
+          <div class="modal-form-group">
+            <label class="modal-label" for="addDifficultyDisplay">Tingkat Kesulitan</label>
+            <input type="text" id="addDifficultyDisplay" class="modal-input" value="Mudah" readonly style="background:#F1F5F9;font-weight:700;color:var(--text);cursor:not-allowed;">
+            <input type="hidden" id="addDifficulty" value="mudah">
+          </div>
+        </div>
+
+        <div class="modal-grid-2">
+          <div class="modal-form-group">
+            <label class="modal-label" for="addSoalId">ID Soal</label>
+            <input type="text" id="addSoalId" class="modal-input" readonly style="background:#F1F5F9;font-weight:700;color:var(--primary);cursor:not-allowed;">
+            <div class="modal-hint">Otomatis dibuat oleh sistem.</div>
+          </div>
+          <div class="modal-form-group">
+            <label class="modal-label" for="addInstruction">Instruksi Pengerjaan</label>
+            <input type="text" id="addInstruction" class="modal-input" placeholder="contoh: Identifikasi penulisan yang benar!">
+          </div>
+        </div>
+
+        <!-- Dynamic Form Fields by Question Type -->
+        <div id="addDynamicFields"></div>
+
+        <div class="modal-form-group" style="margin-top:14px;">
+          <label class="modal-label" for="addExplanation">Petunjuk (<i>hint</i>) <span style="color:#DC2626;">*</span></label>
+          <textarea id="addExplanation" class="modal-textarea" placeholder="Tuliskan petunjuk (hint) ejaan di sini..."></textarea>
+        </div>
+
+        <!-- Feedback Bertingkat Wajib Diisi -->
+        <div style="margin-top:16px;border:1px solid #E2E8F0;border-radius:12px;padding:14px;background:#F8FAFC;">
+          <div style="font-size:13px;font-weight:700;color:var(--text);margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;">
+            <span>🎯 Feedback Bertingkat <span style="color:#DC2626;">* (Wajib Diisi Lengkap)</span></span>
+            <span style="font-size:11px;font-weight:500;color:var(--text-muted);">Sistem adaptif 3 tingkat</span>
+          </div>
+          <div class="modal-form-group">
+            <label class="modal-label" for="addFeedbackCorrect">Feedback Benar <span style="color:#DC2626;">*</span></label>
+            <input type="text" id="addFeedbackCorrect" class="modal-input" value="Jawaban Anda Benar!" placeholder="Pesan ketika jawaban benar...">
+          </div>
+          <div class="modal-form-group">
+            <label class="modal-label" for="addFeedbackLv1">Feedback Salah Level 1 (Petunjuk Awal) <span style="color:#DC2626;">*</span></label>
+            <input type="text" id="addFeedbackLv1" class="modal-input" placeholder="Petunjuk umum/pancingan awal saat salah pertama...">
+          </div>
+          <div class="modal-form-group">
+            <label class="modal-label" for="addFeedbackLv2">Feedback Salah Level 2 (Petunjuk Lanjutan) <span style="color:#DC2626;">*</span></label>
+            <input type="text" id="addFeedbackLv2" class="modal-input" placeholder="Petunjuk konsep lebih spesifik saat salah kedua...">
+          </div>
+          <div class="modal-form-group">
+            <label class="modal-label" for="addFeedbackLv3">Feedback Salah Level 3 (Kunci Jawaban & Kaidah) <span style="color:#DC2626;">*</span></label>
+            <input type="text" id="addFeedbackLv3" class="modal-input" placeholder="Penjelasan jawaban benar dan aturan kaidah lengkap saat salah ketiga...">
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-cancel" id="btnCancelAdd">Batal</button>
+        <button class="btn btn-save" id="btnSubmitAdd">💾 Simpan Soal Baru</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: KONFIRMASI HAPUS SOAL -->
+  <div class="modal-backdrop" id="deleteConfirmModal">
+    <div class="modal-card confirm-card">
+      <div class="confirm-icon">🗑️</div>
+      <div class="confirm-title" id="deleteConfirmTitle">Hapus Soal Ini?</div>
+      <div class="confirm-desc" id="deleteConfirmDesc">
+        Soal ini akan dihapus secara permanen dari database. Tindakan ini tidak dapat dibatalkan.
+      </div>
+      <div class="confirm-actions">
+        <button class="btn btn-cancel" id="btnCancelDelete">Batal</button>
+        <button class="btn btn-delete" id="btnConfirmDelete" style="background:#DC2626;color:white;padding:10px 20px;">
+          Ya, Hapus Permanen
+        </button>
+      </div>
+    </div>
+    </div>
+  </main>
+</div>
+
+  <div class="toast" id="toast"></div>
+
+  <!-- Firebase Web SDK -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+  <script src="/js/firebase-init.js?v=2.6"></script>
+  <script src="/js/auth.js?v=2.6"></script>
+  <script src="/js/review.js?v=2.6"></script>
+</body>
+</html>

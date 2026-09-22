@@ -1,0 +1,974 @@
+{
+  "meta": { "count": 10, "total": 10 },
+  "data": [
+    {
+      "type": "questions",
+      "id": "190031",
+      "attributes": {
+        "exam_id": 11488,
+        "index": 1,
+        "question": "<figure class=\"table\"><table><tbody><tr><td><strong>Pilihlah penggunaan huruf kapital dan miring yang benar!</strong></td></tr><tr><td>Prof. Rhenald Kasali menerbitkan buku yang berjudul “Mutasi DNA Powerhouse”.</td></tr><tr><td>explanation</td></tr></tbody></table></figure>",
+        "package": "1",
+        "type": "multiple_choices",
+        "group": "A",
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-18T14:25:48+07:00",
+        "weight": 1,
+        "solution": null,
+        "tags": [],
+        "data_set_id": null,
+        "files": []
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/questions/190031" },
+      "relationships": {
+        "answers": {
+          "links": {
+            "self": "http://10.240.1.251:8000/api/v2/questions/190031/relationships/answers",
+            "related": "http://10.240.1.251:8000/api/v2/questions/190031/answers"
+          },
+          "data": [
+            { "type": "answers", "id": "665066" },
+            { "type": "answers", "id": "665087" },
+            { "type": "answers", "id": "665079" }
+          ]
+        }
+      }
+    },
+    {
+      "type": "questions",
+      "id": "190032",
+      "attributes": {
+        "exam_id": 11488,
+        "index": 2,
+        "question": "<figure class=\"table\"><table><tbody><tr><td><p><strong>Apakah penggunaan huruf kapital dan miring berikut sudah benar?</strong></p><p>Dalam beberapa hal durian thailand memiliki rasa yang tidak jauh berbeda dengan durian medan.</p></td></tr><tr><td>false</td></tr><tr><td>explanation</td></tr></tbody></table></figure>",
+        "package": "1",
+        "type": "true_false",
+        "group": "A",
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-18T14:26:06+07:00",
+        "weight": 1,
+        "solution": null,
+        "tags": [],
+        "data_set_id": null,
+        "files": []
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/questions/190032" },
+      "relationships": {
+        "answers": {
+          "links": {
+            "self": "http://10.240.1.251:8000/api/v2/questions/190032/relationships/answers",
+            "related": "http://10.240.1.251:8000/api/v2/questions/190032/answers"
+          },
+          "data": [
+            { "type": "answers", "id": "665084" },
+            { "type": "answers", "id": "665081" }
+          ]
+        }
+      }
+    },
+    {
+      "type": "questions",
+      "id": "190030",
+      "attributes": {
+        "exam_id": 11488,
+        "index": 3,
+        "question": "<figure class=\"table\"><table><tbody><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:329.35pt;\"><span style=\"color:black;\"><strong>Manakah penggunaan huruf kapital dan miring yang benar? (pilih dua)</strong></span></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:329.35pt;\"><p>(1) Prof. Rhenald Kasali menerbitkan buku yang berjudul “Mutasi DNA Powerhouse”</p><p>(2) Bagi masyarakat di belahan bumi utara, tanggal 20 Maret merupakan&nbsp;vernal ekuinoks&nbsp;atau titik balik musim semi yang menandai awal musim semi.&nbsp;</p></td></tr><tr><td>explanation</td></tr></tbody></table></figure>",
+        "package": "1",
+        "type": "multiple_answers",
+        "group": "A",
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-18T14:26:23+07:00",
+        "weight": 1,
+        "solution": null,
+        "tags": [],
+        "data_set_id": null,
+        "files": []
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/questions/190030" },
+      "relationships": {
+        "answers": {
+          "links": {
+            "self": "http://10.240.1.251:8000/api/v2/questions/190030/relationships/answers",
+            "related": "http://10.240.1.251:8000/api/v2/questions/190030/answers"
+          },
+          "data": [
+            { "type": "answers", "id": "665062" },
+            { "type": "answers", "id": "665061" },
+            { "type": "answers", "id": "665086" }
+          ]
+        }
+      }
+    },
+    {
+      "type": "questions",
+      "id": "190027",
+      "attributes": {
+        "exam_id": 11488,
+        "index": 4,
+        "question": "<figure class=\"table\"><table><tbody><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:329.35pt;\"><strong>Pilihlah penggunaan huruf kapital dan miring yang benar!</strong></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:329.35pt;\">Bagi masyarakat di belahan bumi utara, tanggal 20 Maret merupakan&nbsp;vernal ekuinoks&nbsp;atau titik balik musim semi yang menandai awal musim semi.</td></tr><tr><td>explanation</td></tr></tbody></table></figure>",
+        "package": "1",
+        "type": "multiple_choices",
+        "group": "A",
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-18T14:26:35+07:00",
+        "weight": 1,
+        "solution": null,
+        "tags": [],
+        "data_set_id": null,
+        "files": []
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/questions/190027" },
+      "relationships": {
+        "answers": {
+          "links": {
+            "self": "http://10.240.1.251:8000/api/v2/questions/190027/relationships/answers",
+            "related": "http://10.240.1.251:8000/api/v2/questions/190027/answers"
+          },
+          "data": [
+            { "type": "answers", "id": "665070" },
+            { "type": "answers", "id": "665074" },
+            { "type": "answers", "id": "665073" }
+          ]
+        }
+      }
+    },
+    {
+      "type": "questions",
+      "id": "190029",
+      "attributes": {
+        "exam_id": 11488,
+        "index": 5,
+        "question": "<figure class=\"table\"><table><tbody><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:329.35pt;\"><p><strong>Apakah penggunaan huruf kapital dan miring berikut sudah benar?</strong></p><p>Bacalah artikel <i>Teknologi dan Perubahan Sosial&nbsp;</i>dalam harian <i>Pikiran Rakyat&nbsp;</i>edisi hari ini.</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:329.35pt;\">false</td></tr><tr><td>explanation</td></tr></tbody></table></figure>",
+        "package": "1",
+        "type": "true_false",
+        "group": "A",
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-18T14:27:02+07:00",
+        "weight": 1,
+        "solution": null,
+        "tags": [],
+        "data_set_id": null,
+        "files": []
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/questions/190029" },
+      "relationships": {
+        "answers": {
+          "links": {
+            "self": "http://10.240.1.251:8000/api/v2/questions/190029/relationships/answers",
+            "related": "http://10.240.1.251:8000/api/v2/questions/190029/answers"
+          },
+          "data": [
+            { "type": "answers", "id": "665082" },
+            { "type": "answers", "id": "665077" }
+          ]
+        }
+      }
+    },
+    {
+      "type": "questions",
+      "id": "190033",
+      "attributes": {
+        "exam_id": 11488,
+        "index": 6,
+        "question": "<figure class=\"table\"><table><tbody><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:329.35pt;\"><span style=\"color:black;\"><strong>Manakah penggunaan huruf kapital dan miring yang benar? (pilih dua)</strong></span></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:329.35pt;\"><p>(1)&nbsp;<i>Liberalisme&nbsp;</i>memicu kesenjangan ekonomi yang demikian besar di masyarakat karena tidak adanya kontrol Pemerintah dalam pengelolaan ekonomi</p><p>(2)&nbsp;Bagi masyarakat di belahan bumi utara, tanggal 20 Maret merupakan&nbsp;vernal ekuinoks&nbsp;atau titik balik musim semi yang menandai awal musim semi</p></td></tr><tr><td>explanation</td></tr></tbody></table></figure>",
+        "package": "1",
+        "type": "multiple_answers",
+        "group": "A",
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-18T14:27:16+07:00",
+        "weight": 1,
+        "solution": null,
+        "tags": [],
+        "data_set_id": null,
+        "files": []
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/questions/190033" },
+      "relationships": {
+        "answers": {
+          "links": {
+            "self": "http://10.240.1.251:8000/api/v2/questions/190033/relationships/answers",
+            "related": "http://10.240.1.251:8000/api/v2/questions/190033/answers"
+          },
+          "data": [
+            { "type": "answers", "id": "665063" },
+            { "type": "answers", "id": "665080" },
+            { "type": "answers", "id": "665065" }
+          ]
+        }
+      }
+    },
+    {
+      "type": "questions",
+      "id": "190034",
+      "attributes": {
+        "exam_id": 11488,
+        "index": 7,
+        "question": "<figure class=\"table\"><table><tbody><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:329.35pt;\"><p><strong>Pilihlah penggunaan huruf kapital dan miring yang benar!</strong></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:329.35pt;\"><i>Liberalisme&nbsp;</i>memicu kesenjangan ekonomi yang demikian besar di masyarakat karena tidak adanya kontrol Pemerintah dalam pengelolaan ekonomi.</td></tr></tbody></table></figure>",
+        "package": "1",
+        "type": "multiple_choices",
+        "group": "A",
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-18T09:45:33+07:00",
+        "weight": 1,
+        "solution": null,
+        "tags": [],
+        "data_set_id": null,
+        "files": []
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/questions/190034" },
+      "relationships": {
+        "answers": {
+          "links": {
+            "self": "http://10.240.1.251:8000/api/v2/questions/190034/relationships/answers",
+            "related": "http://10.240.1.251:8000/api/v2/questions/190034/answers"
+          },
+          "data": [
+            { "type": "answers", "id": "665076" },
+            { "type": "answers", "id": "665085" },
+            { "type": "answers", "id": "665072" }
+          ]
+        }
+      }
+    },
+    {
+      "type": "questions",
+      "id": "190028",
+      "attributes": {
+        "exam_id": 11488,
+        "index": 8,
+        "question": "<figure class=\"table\"><table><tbody><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:329.35pt;\"><p><strong>Apakah penggunaan huruf kapital dan miring berikut sudah benar?</strong></p><p>Bagi masyarakat di belahan bumi utara, tanggal 20 Maret merupakan&nbsp;vernal ekuinoks&nbsp;atau titik balik musim semi yang menandai awal musim semi.</p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:329.35pt;\">Bagi masyarakat di belahan bumi utara, tanggal 20 Maret merupakan&nbsp;vernal ekuinoks&nbsp;atau titik balik musim semi yang menandai awal musim semi.</td></tr></tbody></table></figure>",
+        "package": "1",
+        "type": "true_false",
+        "group": "A",
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-18T09:45:58+07:00",
+        "weight": 1,
+        "solution": null,
+        "tags": [],
+        "data_set_id": null,
+        "files": []
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/questions/190028" },
+      "relationships": {
+        "answers": {
+          "links": {
+            "self": "http://10.240.1.251:8000/api/v2/questions/190028/relationships/answers",
+            "related": "http://10.240.1.251:8000/api/v2/questions/190028/answers"
+          },
+          "data": [
+            { "type": "answers", "id": "665071" },
+            { "type": "answers", "id": "665064" }
+          ]
+        }
+      }
+    },
+    {
+      "type": "questions",
+      "id": "190026",
+      "attributes": {
+        "exam_id": 11488,
+        "index": 9,
+        "question": "<figure class=\"table\"><table><tbody><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:329.35pt;\"><p><span style=\"color:black;\"><strong>Manakah penggunaan huruf kapital dan miring yang benar? (pilih dua)</strong></span></p></td></tr><tr><td style=\"padding:0cm 5.4pt;vertical-align:top;width:329.35pt;\"><p>(1)&nbsp;Prof. Rhenald Kasali menerbitkan buku yang berjudul “Mutasi DNA Powerhouse”.</p><p>(2) <i>Planet</i> Mars <i>memiliki&nbsp;</i>dua buah <i>satelit</i>, yaitu phobos dan deimos.</p></td></tr></tbody></table></figure>",
+        "package": "1",
+        "type": "multiple_answers",
+        "group": "A",
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-18T09:46:26+07:00",
+        "weight": 1,
+        "solution": null,
+        "tags": [],
+        "data_set_id": null,
+        "files": []
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/questions/190026" },
+      "relationships": {
+        "answers": {
+          "links": {
+            "self": "http://10.240.1.251:8000/api/v2/questions/190026/relationships/answers",
+            "related": "http://10.240.1.251:8000/api/v2/questions/190026/answers"
+          },
+          "data": [
+            { "type": "answers", "id": "665083" },
+            { "type": "answers", "id": "665069" },
+            { "type": "answers", "id": "665078" }
+          ]
+        }
+      }
+    },
+    {
+      "type": "questions",
+      "id": "190025",
+      "attributes": {
+        "exam_id": 11488,
+        "index": 10,
+        "question": "<figure class=\"table\"><table><tbody><tr><td><strong>Pilihlah penggunaan huruf kapital dan miring yang benar!</strong></td></tr><tr><td><i>Planet</i> Mars <i>memiliki </i>dua buah <i>satelit</i>, yaitu phobos dan deimos.</td></tr></tbody></table></figure>",
+        "package": "1",
+        "type": "multiple_choices",
+        "group": "A",
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-18T09:46:48+07:00",
+        "weight": 1,
+        "solution": null,
+        "tags": [],
+        "data_set_id": null,
+        "files": []
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/questions/190025" },
+      "relationships": {
+        "answers": {
+          "links": {
+            "self": "http://10.240.1.251:8000/api/v2/questions/190025/relationships/answers",
+            "related": "http://10.240.1.251:8000/api/v2/questions/190025/answers"
+          },
+          "data": [
+            { "type": "answers", "id": "665067" },
+            { "type": "answers", "id": "665075" },
+            { "type": "answers", "id": "665068" }
+          ]
+        }
+      }
+    }
+  ],
+  "included": [
+    {
+      "type": "answers",
+      "id": "665066",
+      "attributes": {
+        "question_id": 190031,
+        "index": 0,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-17T17:50:58+07:00",
+        "answer": "<p>Kata <em>risak </em>merupakan padanan kata <em>bully.</em></p>",
+        "pair_answer": null,
+        "exact_answer": "<p>Kata <em>risak </em>merupakan padanan kata <em>bully.</em></p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665066" }
+    },
+    {
+      "type": "answers",
+      "id": "665087",
+      "attributes": {
+        "question_id": 190031,
+        "index": 1,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:42+07:00",
+        "updated_at": "2023-07-17T17:50:58+07:00",
+        "answer": "<p>Prof. Rhenald Kasali menerbitkan buku yang berjudul “Mutasi DNA Powerhouse”.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p>Prof. Rhenald Kasali menerbitkan buku yang berjudul “Mutasi DNA Powerhouse”.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665087" }
+    },
+    {
+      "type": "answers",
+      "id": "665079",
+      "attributes": {
+        "question_id": 190031,
+        "index": 2,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-17T17:50:59+07:00",
+        "answer": "<p>Ratusan rumah terendam di kabupaten Sukabumi akibat sistem drainase yang buruk.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p>Ratusan rumah terendam di kabupaten Sukabumi akibat sistem drainase yang buruk.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665079" }
+    },
+    {
+      "type": "answers",
+      "id": "665084",
+      "attributes": {
+        "question_id": 190032,
+        "index": 0,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:42+07:00",
+        "updated_at": "2023-07-17T20:58:08+07:00",
+        "answer": "true",
+        "pair_answer": null,
+        "exact_answer": "true",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665084" }
+    },
+    {
+      "type": "answers",
+      "id": "665081",
+      "attributes": {
+        "question_id": 190032,
+        "index": 1,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-17T20:58:08+07:00",
+        "answer": "false",
+        "pair_answer": null,
+        "exact_answer": "false",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665081" }
+    },
+    {
+      "type": "answers",
+      "id": "665062",
+      "attributes": {
+        "question_id": 190030,
+        "index": 0,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-15T19:01:59+07:00",
+        "answer": "<p>Prof. Rhenald Kasali menerbitkan buku yang berjudul “Mutasi DNA Powerhouse”.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p>Prof. Rhenald Kasali menerbitkan buku yang berjudul “Mutasi DNA Powerhouse”.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665062" }
+    },
+    {
+      "type": "answers",
+      "id": "665061",
+      "attributes": {
+        "question_id": 190030,
+        "index": 1,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-15T19:01:59+07:00",
+        "answer": "<p>Bacalah artikel <em>Teknologi dan Perubahan Sosial </em>dalam harian <em>Pikiran Rakyat </em>edisi hari ini.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p>Bacalah artikel <em>Teknologi dan Perubahan Sosial </em>dalam harian <em>Pikiran Rakyat </em>edisi hari ini.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665061" }
+    },
+    {
+      "type": "answers",
+      "id": "665086",
+      "attributes": {
+        "question_id": 190030,
+        "index": 2,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:42+07:00",
+        "updated_at": "2023-07-15T19:01:59+07:00",
+        "answer": "<p>Bagi masyarakat di belahan bumi utara, tanggal 20 Maret merupakan&nbsp;vernal ekuinoks&nbsp;atau titik balik musim semi yang menandai awal musim semi.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p>Bagi masyarakat di belahan bumi utara, tanggal 20 Maret merupakan&nbsp;vernal ekuinoks&nbsp;atau titik balik musim semi yang menandai awal musim semi.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665086" }
+    },
+    {
+      "type": "answers",
+      "id": "665070",
+      "attributes": {
+        "question_id": 190027,
+        "index": 0,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-18T09:39:36+07:00",
+        "answer": "<p>Indonesia mengalami Gerhana Matahari Total pada 1995 saat lintasan total melintasi Sangihe.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p>Indonesia mengalami Gerhana Matahari Total pada 1995 saat lintasan total melintasi Sangihe.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665070" }
+    },
+    {
+      "type": "answers",
+      "id": "665074",
+      "attributes": {
+        "question_id": 190027,
+        "index": 1,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-18T09:39:37+07:00",
+        "answer": "<p>Masyarakat yang tidak berada di jalur total GMT akan dapat menikmati Gerhana Matahari Sebagian.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p>Masyarakat yang tidak berada di jalur total GMT akan dapat menikmati Gerhana Matahari Sebagian.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665074" }
+    },
+    {
+      "type": "answers",
+      "id": "665073",
+      "attributes": {
+        "question_id": 190027,
+        "index": 2,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-18T09:39:49+07:00",
+        "answer": "<p>Bagi masyarakat di belahan bumi utara, tanggal 20 Maret merupakan&nbsp;vernal ekuinoks&nbsp;atau titik balik musim semi yang menandai awal musim semi.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p>Bagi masyarakat di belahan bumi utara, tanggal 20 Maret merupakan&nbsp;vernal ekuinoks&nbsp;atau titik balik musim semi yang menandai awal musim semi.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665073" }
+    },
+    {
+      "type": "answers",
+      "id": "665082",
+      "attributes": {
+        "question_id": 190029,
+        "index": 0,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:42+07:00",
+        "updated_at": "2023-07-18T09:44:10+07:00",
+        "answer": "true",
+        "pair_answer": null,
+        "exact_answer": "true",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665082" }
+    },
+    {
+      "type": "answers",
+      "id": "665077",
+      "attributes": {
+        "question_id": 190029,
+        "index": 1,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-18T09:44:10+07:00",
+        "answer": "false",
+        "pair_answer": null,
+        "exact_answer": "false",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665077" }
+    },
+    {
+      "type": "answers",
+      "id": "665063",
+      "attributes": {
+        "question_id": 190033,
+        "index": 0,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-15T19:02:06+07:00",
+        "answer": "<p>Dalam beberapa hal durian thailand memiliki rasa yang tidak jauh berbeda dengan durian medan.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p>Dalam beberapa hal durian thailand memiliki rasa yang tidak jauh berbeda dengan durian medan.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665063" }
+    },
+    {
+      "type": "answers",
+      "id": "665080",
+      "attributes": {
+        "question_id": 190033,
+        "index": 1,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-15T19:02:06+07:00",
+        "answer": "<p><em>Liberalisme </em>memicu kesenjangan ekonomi yang demikian besar di masyarakat karena tidak adanya kontrol Pemerintah dalam pengelolaan ekonomi.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p><em>Liberalisme </em>memicu kesenjangan ekonomi yang demikian besar di masyarakat karena tidak adanya kontrol Pemerintah dalam pengelolaan ekonomi.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665080" }
+    },
+    {
+      "type": "answers",
+      "id": "665065",
+      "attributes": {
+        "question_id": 190033,
+        "index": 2,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-15T19:02:06+07:00",
+        "answer": "<p>Bagi masyarakat di belahan bumi utara, tanggal 20 Maret merupakan&nbsp;vernal ekuinoks&nbsp;atau titik balik musim semi yang menandai awal musim semi.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p>Bagi masyarakat di belahan bumi utara, tanggal 20 Maret merupakan&nbsp;vernal ekuinoks&nbsp;atau titik balik musim semi yang menandai awal musim semi.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665065" }
+    },
+    {
+      "type": "answers",
+      "id": "665076",
+      "attributes": {
+        "question_id": 190034,
+        "index": 0,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-18T09:45:33+07:00",
+        "answer": "<p><em>Azab dan Sengsara </em>merupakan roman karya Merari Siregar.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p><em>Azab dan Sengsara </em>merupakan roman karya Merari Siregar.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665076" }
+    },
+    {
+      "type": "answers",
+      "id": "665085",
+      "attributes": {
+        "question_id": 190034,
+        "index": 1,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:42+07:00",
+        "updated_at": "2023-07-18T09:45:33+07:00",
+        "answer": "<p>Dalam beberapa hal durian thailand memiliki rasa yang tidak jauh berbeda dengan durian medan.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p>Dalam beberapa hal durian thailand memiliki rasa yang tidak jauh berbeda dengan durian medan.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665085" }
+    },
+    {
+      "type": "answers",
+      "id": "665072",
+      "attributes": {
+        "question_id": 190034,
+        "index": 2,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-18T09:45:33+07:00",
+        "answer": "<p><em>Liberalisme </em>memicu kesenjangan ekonomi yang demikian besar di masyarakat karena tidak adanya kontrol Pemerintah dalam pengelolaan ekonomi.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p><em>Liberalisme </em>memicu kesenjangan ekonomi yang demikian besar di masyarakat karena tidak adanya kontrol Pemerintah dalam pengelolaan ekonomi.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665072" }
+    },
+    {
+      "type": "answers",
+      "id": "665071",
+      "attributes": {
+        "question_id": 190028,
+        "index": 0,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-18T09:45:58+07:00",
+        "answer": "true",
+        "pair_answer": null,
+        "exact_answer": "true",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665071" }
+    },
+    {
+      "type": "answers",
+      "id": "665064",
+      "attributes": {
+        "question_id": 190028,
+        "index": 1,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-18T09:45:58+07:00",
+        "answer": "false",
+        "pair_answer": null,
+        "exact_answer": "false",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665064" }
+    },
+    {
+      "type": "answers",
+      "id": "665083",
+      "attributes": {
+        "question_id": 190026,
+        "index": 0,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:42+07:00",
+        "updated_at": "2023-07-15T19:02:12+07:00",
+        "answer": "<p>Prof. Rhenald Kasali menerbitkan buku yang berjudul “Mutasi DNA Powerhouse”.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p>Prof. Rhenald Kasali menerbitkan buku yang berjudul “Mutasi DNA Powerhouse”.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665083" }
+    },
+    {
+      "type": "answers",
+      "id": "665069",
+      "attributes": {
+        "question_id": 190026,
+        "index": 1,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-15T19:02:12+07:00",
+        "answer": "<p><em>Planet</em> Mars <em>memiliki </em>dua buah <em>satelit</em>, yaitu phobos dan deimos.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p><em>Planet</em> Mars <em>memiliki </em>dua buah <em>satelit</em>, yaitu phobos dan deimos.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665069" }
+    },
+    {
+      "type": "answers",
+      "id": "665078",
+      "attributes": {
+        "question_id": 190026,
+        "index": 2,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-15T19:02:13+07:00",
+        "answer": "<p><em>Azab dan Sengsara </em>merupakan roman karya Merari Siregar.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p><em>Azab dan Sengsara </em>merupakan roman karya Merari Siregar.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665078" }
+    },
+    {
+      "type": "answers",
+      "id": "665067",
+      "attributes": {
+        "question_id": 190025,
+        "index": 0,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-17T20:59:06+07:00",
+        "answer": "<p>Kata <em>option </em>diserap ke dalam bahasa Indonesa menjadi kata <em>opsi</em>.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p>Kata <em>option </em>diserap ke dalam bahasa Indonesa menjadi kata <em>opsi</em>.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665067" }
+    },
+    {
+      "type": "answers",
+      "id": "665075",
+      "attributes": {
+        "question_id": 190025,
+        "index": 1,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-17T20:59:06+07:00",
+        "answer": "<p><em>Planet</em> Mars <em>memiliki </em>dua buah <em>satelit</em>, yaitu phobos dan deimos.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p><em>Planet</em> Mars <em>memiliki </em>dua buah <em>satelit</em>, yaitu phobos dan deimos.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665075" }
+    },
+    {
+      "type": "answers",
+      "id": "665068",
+      "attributes": {
+        "question_id": 190025,
+        "index": 2,
+        "point": null,
+        "created_by": 133650,
+        "updated_by": null,
+        "deleted_by": null,
+        "deleted_at": null,
+        "created_at": "2023-07-15T19:01:41+07:00",
+        "updated_at": "2023-07-17T20:59:07+07:00",
+        "answer": "<p>Zat <em>Xhantone </em>merupakan salah satu zat yang paling banyak ditemukan dalam buah Manggis.</p>",
+        "pair_answer": null,
+        "exact_answer": "<p>Zat <em>Xhantone </em>merupakan salah satu zat yang paling banyak ditemukan dalam buah Manggis.</p>",
+        "formula": null,
+        "tolerance": 0,
+        "decimal_place": 0
+      },
+      "links": { "self": "http://10.240.1.251:8000/api/v2/answers/665068" }
+    }
+  ],
+  "links": {
+    "first": "http://10.240.1.251:8000/api/v2/questions?q=/api/v1/questions&filter[exam_id][is]=11488&include=answers&page[limit]=10&page[offset]=0",
+    "last": "http://10.240.1.251:8000/api/v2/questions?q=/api/v1/questions&filter[exam_id][is]=11488&include=answers&page[limit]=10&page[offset]=0",
+    "next": null,
+    "prev": null
+  }
+}

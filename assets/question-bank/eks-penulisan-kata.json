@@ -1,0 +1,263 @@
+[
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "di mana pun",
+                "dimana pun",
+                "dimanapun"
+            ],
+            "correct": "di mana pun",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "walikota",
+                "wali kota"
+            ],
+            "correct": "wali kota",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan angka mana yang benar?",
+            "answers": [
+                "Rp. 10.000,-",
+                "Rp10.000,00"
+            ],
+            "correct": "Rp10.000,00",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "lauk-pauk",
+                "lauk pauk"
+            ],
+            "correct": "lauk-pauk",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "terimakasih",
+                "terima kasih"
+            ],
+            "correct": "terima kasih",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "bercermin",
+                "becermin"
+            ],
+            "correct": "becermin",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "bagaimanapun",
+                "bagaimana pun"
+            ],
+            "correct": "bagaimanapun",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "mondar-mandir",
+                "mondar mandir"
+            ],
+            "correct": "mondar-mandir",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "mungkin kah",
+                "mungkinkah"
+            ],
+            "correct": "mungkinkah",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "di antaranya",
+                "diantaranya"
+            ],
+            "correct": "di antaranya",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "ketinggalan",
+                "tertinggal"
+            ],
+            "correct": "tertinggal",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "saripati",
+                "sari pati"
+            ],
+            "correct": "saripati",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "non-Indonesia",
+                "non Indonesia"
+            ],
+            "correct": "non-Indonesia",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "pascasarjana",
+                "pasca sarjana"
+            ],
+            "correct": "pascasarjana",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "satu per satu",
+                "satu persatu"
+            ],
+            "correct": "satu per satu",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "pro aktif",
+                "proaktif"
+            ],
+            "correct": "proaktif",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "cenderamata",
+                "cendera mata"
+            ],
+            "correct": "cendera mata",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "Maha Kuasa",
+                "Mahakuasa"
+            ],
+            "correct": "Mahakuasa",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "lantai ke 21",
+                "lantai ke-21"
+            ],
+            "correct": "lantai ke-21",
+            "poin": 10
+        }
+    },
+    {
+        "type": "quiz",
+        "title": "Penulisan Kata",
+        "content": {
+            "question": "Penulisan kata mana yang benar?",
+            "answers": [
+                "per-Maret",
+                "per Maret"
+            ],
+            "correct": "per Maret",
+            "poin": 10
+        }
+    }
+]

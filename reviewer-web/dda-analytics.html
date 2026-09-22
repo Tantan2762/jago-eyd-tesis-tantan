@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analytics DDA — Jago EYD</title>
+  <meta name="description" content="Dashboard Analytics Dynamic Difficulty Adjustment (DDA) Jago EYD">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="stylesheet" href="/css/style.css?v=1.9">
+  <style>
+    .analytics-container { max-width: 1600px; margin: 0 auto; padding: 32px 40px; }
+    .table-container { background: white; border-radius: 18px; box-shadow: var(--shadow-sm); overflow: hidden; margin-top: 24px; }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    th, td { padding: 14px 20px; border-bottom: 1px solid var(--grey-light); font-size: 14px; }
+    th { background: var(--bg); font-weight: 600; color: var(--text-muted); text-transform: uppercase; font-size: 12px; letter-spacing: 0.5px; }
+    tbody tr:hover { background-color: var(--primary-pale); }
+    .zone-badge { padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+    .zone-In_Flow_Zone { background: #E8F5E9; color: #2E7D32; }
+    .zone-Bored_Zone { background: #FFF8E1; color: #F57F17; }
+    .zone-Anxiety_Zone { background: #FFEBEE; color: #C62828; }
+    .action-badge { padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; }
+    .action-Maintain { background: #E3F2FD; color: #1565C0; }
+    .action-Increase { background: #FFEBEE; color: #C62828; }
+    .action-Decrease { background: #FFF8E1; color: #F57F17; }
+  </style>
+</head>
+<body>
+
+  <div class="app-layout" id="appLayout">
+    <aside class="app-sidebar">
+      <div class="sidebar-brand">
+        <img src="/icon.png" alt="Logo" class="sidebar-logo">
+        <div class="sidebar-title">Jago EYD</div>
+      </div>
+            <nav class="sidebar-nav">
+        <a href="/dashboard.html" class="nav-item">📝 <span>Review Soal</span></a>
+        <a href="/overall-analytics.html" class="nav-item">📊 <span>Analisis Umum</span></a>
+        <a href="/dda-analytics.html" class="nav-item active">📈 <span>Analytics DDA</span></a>
+        <a href="/bkt-analytics.html" class="nav-item">🧠 <span>Statistik BKT</span></a>
+        <a href="/user-dashboard.html" class="nav-item">👤 <span>Profil Siswa</span></a>
+        <a href="/generate.html" class="nav-item">⚙️ <span>Generator Tes</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <button class="btn-logout-sidebar" onclick="logout()">Keluar</button>
+      </div>
+    </aside>
+
+    <main class="app-main">
+      <header class="app-header">
+        <div class="app-header-left">
+          <button class="btn-toggle-sidebar" onclick="toggleSidebar()">☰</button>
+          <div class="app-header-title">Analytics DDA (BKT)</div>
+        </div>
+        <div class="app-header-right">
+          <span class="app-header-user" id="welcomeText"></span>
+        </div>
+      </header>
+
+  <div id="loadingOverlay" class="loading-overlay">
+    <div class="spinner"></div>
+  </div>
+
+  <div class="analytics-container">
+    <div class="charts-grid" style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 32px;">
+      <div class="chart-card" style="background: white; border-radius: 18px; padding: 24px; box-shadow: var(--shadow-sm);">
+        <h3 style="margin-bottom: 16px; font-size: 16px; color: var(--primary);">Distribusi Flow Zone</h3>
+        <canvas id="flowChart" style="max-height: 250px;"></canvas>
+      </div>
+      <div class="chart-card" style="background: white; border-radius: 18px; padding: 24px; box-shadow: var(--shadow-sm);">
+        <h3 style="margin-bottom: 16px; font-size: 16px; color: var(--primary);">Distribusi Tindakan DDA</h3>
+        <canvas id="actionChart" style="max-height: 250px;"></canvas>
+      </div>
+    </div>
+    
+    <div class="rl-container" style="background: white; border-radius: 18px; padding: 24px; box-shadow: var(--shadow-sm); margin-bottom: 32px;">
+      <div class="section-header" style="margin-bottom: 12px; padding-bottom: 12px;">
+        <h2 class="section-title">Q-Table Policy (Reinforcement Learning)</h2>
+        <span class="section-badge" id="rlModelVersion">Versi -</span>
+      </div>
+      <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 16px; line-height: 1.6;">
+        Tabel di bawah adalah kebijakan DDA hasil kalkulasi mandiri AI (Q-Learning) paling mutakhir. <br/>
+        Terakhir di-update: <strong id="rlLastUpdate" style="color:var(--text)">-</strong> | 
+        Total Training: <strong id="rlTotalSteps" style="color:var(--text)">-</strong> interaksi | 
+        Konsistensi Flow Theory: <strong id="rlConsistency" style="color:var(--success)">-</strong>
+      </p>
+      <div style="overflow-x: auto; max-height: 400px; border: 1px solid #EBEBEB; border-radius: 8px;">
+        <table style="width: 100%; border-collapse: collapse;">
+          <thead style="position: sticky; top: 0; background: var(--bg); box-shadow: 0 1px 2px rgba(0,0,0,0.05); z-index: 1;">
+            <tr>
+              <th style="padding: 12px; font-size: 12px; color: var(--text-muted);">Mastery Level</th>
+              <th style="padding: 12px; font-size: 12px; color: var(--text-muted);">Difficulty Level</th>
+              <th style="padding: 12px; font-size: 12px; color: var(--text-muted);">Flow Zone</th>
+              <th style="padding: 12px; font-size: 12px; color: var(--text-muted);">Rekomendasi Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="rlTableBody">
+            <!-- RL States -->
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="section-header">
+      <h2 class="section-title">Log Rekomendasi Adaptif (DDA)</h2>
+      <span class="section-badge" id="logCount">0 log</span>
+    </div>
+
+    <div class="table-container">
+      <table>
+        <thead>
+          <tr>
+            <th>Waktu</th>
+            <th>User ID</th>
+            <th>Mastery Level</th>
+            <th>Flow Zone</th>
+            <th>Tindakan (Action)</th>
+            <th>Kesulitan Baru</th>
+            <th>Sumber</th>
+          </tr>
+        </thead>
+        <tbody id="logTableBody">
+          <!-- Log akan di-render di sini -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+  </main>
+</div>
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <!-- Firebase Web SDK (compat version) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+  <script src="/js/firebase-init.js?v=2.6"></script>
+  <script src="/js/auth.js?v=2.6"></script>
+  <script src="/js/dda-analytics.js?v=1.0"></script>
+</body>
+</html>

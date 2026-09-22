@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — Jago EYD Reviewer</title>
+  <meta name="description" content="Panel proof-reading soal untuk dosen Jago EYD">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="shortcut icon" href="/favicon.png">
+  <link rel="apple-touch-icon" href="/icon.png">
+  <link rel="stylesheet" href="/css/style.css?v=1.9">
+</head>
+<body>
+  <div class="login-page">
+    <div class="login-card">
+      <div class="login-logo">
+        <img src="/icon.png" alt="Jago EYD Logo" style="width:64px;height:64px;border-radius:16px;object-fit:cover;box-shadow:0 4px 14px rgba(129,77,229,0.3);margin-bottom:12px;">
+        <h1 class="login-title">Jago EYD Reviewer</h1>
+        <p class="login-subtitle">Panel Proof-Reading Soal untuk Dosen</p>
+      </div>
+
+      <div id="errorMsg" class="error-message">
+        <span>⚠️</span>
+        <span id="errorText">Username atau password salah.</span>
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="username">Username</label>
+        <input
+          type="text"
+          id="username"
+          class="form-input"
+          placeholder="Masukkan username"
+          autocomplete="username"
+          autofocus
+        >
+      </div>
+
+      <div class="form-group">
+        <label class="form-label" for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          class="form-input"
+          placeholder="Masukkan password"
+          autocomplete="current-password"
+        >
+      </div>
+
+      <button id="btnLogin" class="btn-login">Masuk ke Panel</button>
+
+      <div class="app-footer" style="padding:18px 0 0;font-size:11px;">
+        © 2026 Jago EYD · <span class="app-footer-version">v1.3.0</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase Web SDK (compat version) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+  <script src="/js/firebase-init.js?v=2.6"></script>
+  <script src="/js/auth.js?v=2.6"></script>
+
+  <script>
+    // Jika sudah login, langsung ke dashboard
+    if (getUser()) window.location.href = '/dashboard.html';
+
+    const btnLogin = document.getElementById('btnLogin');
+    const errorMsg = document.getElementById('errorMsg');
+    const errorText = document.getElementById('errorText');
+
+    async function doLogin() {
+      const username = document.getElementById('username').value;
+      const password = document.getElementById('password').value;
+
+      if (!username || !password) {
+        errorText.textContent = 'Username dan password wajib diisi.';
+        errorMsg.classList.add('show');
+        return;
+      }
+
+      btnLogin.disabled = true;
+      btnLogin.textContent = 'Memproses...';
+      errorMsg.classList.remove('show');
+
+      try {
+        const result = await login(username, password);
+        if (result.success) {
+          window.location.href = '/dashboard.html';
+        } else {
+          errorText.textContent = result.message || 'Username atau password salah. Silakan coba lagi.';
+          errorMsg.classList.add('show');
+          document.getElementById('password').value = '';
+          btnLogin.disabled = false;
+          btnLogin.textContent = 'Masuk ke Panel';
+          document.getElementById('password').focus();
+        }
+      } catch (err) {
+        errorText.textContent = 'Terjadi kesalahan sistem saat login.';
+        errorMsg.classList.add('show');
+        btnLogin.disabled = false;
+        btnLogin.textContent = 'Masuk ke Panel';
+      }
+    }
+
+    btnLogin.addEventListener('click', doLogin);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') doLogin();
+    });
+  </script>
+</body>
+</html>

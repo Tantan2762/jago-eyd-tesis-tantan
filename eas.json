@@ -1,0 +1,91 @@
+{
+  "build": {
+    "release": {
+      "distribution": "internal"
+    },
+    "development": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "ios": {
+        "simulator": true
+      }
+    },
+    "developmentspadaprod": {
+      "developmentClient": true,
+      "distribution": "internal",
+      "releaseChannel": "spadaprod",
+      "ios": {
+        "cocoapods": "1.10.2"
+      },
+      "env": {
+        "APP_ENV": "prodspada"
+      }
+    },
+    "releaseSpadaProd": {
+      "channel": "spadaprod",
+      "ios": {
+        "cocoapods": "1.10.2"
+      },
+      "env": {
+        "APP_ENV": "prodspada"
+      }
+    },
+    "apkSpadaProd": {
+      "channel": "spadaprod",
+      "android": {
+        "buildType": "apk"
+      },
+      "env": {
+        "APP_ENV": "prodspada"
+      }
+    },
+    "internalReleaseSpadaProd": {
+      "distribution": "internal",
+      "releaseChannel": "spadaprod",
+      "ios": {
+        "cocoapods": "1.10.2"
+      },
+      "env": {
+        "APP_ENV": "prodspada"
+      }
+    },
+    "simulatorReleaseSpadaProd": {
+      "distribution": "internal",
+      "releaseChannel": "spadaprod",
+      "ios": {
+        "cocoapods": "1.10.2",
+        "simulator": true
+      }
+    },
+    "rilis-apk": {
+      "android": {
+        "buildType": "apk"
+      }
+    },
+    "preview2": {
+      "android": {
+        "gradleCommand": ":app:assembleRelease"
+      }
+    },
+    "preview3": {
+      "developmentClient": true
+    },
+    "production": {}
+  },
+  "cli": {
+    "version": ">= 0.34.0",
+    "requireCommit": true
+  },
+  "submit": {
+    "production": {
+      "ios": {
+        "appleId": "skacihebat@gmail.com",
+        "appleTeamId": "C94RDF4DB5",
+        "language": "id-ID",
+        "ascApiKeyIssuerId": "06ae8176-7f07-4d91-b79f-167da62cdcca",
+        "ascApiKeyId": "7WTPXYTFU9",
+        "ascApiKeyPath": "./AuthKey_7WTPXYTFU9.p8"
+      }
+    }
+  }
+}

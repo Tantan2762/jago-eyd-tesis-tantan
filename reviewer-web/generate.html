@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generator Tes — Jago EYD Reviewer</title>
+  <meta name="description" content="Generator pretest dan posttest per modul untuk Jago EYD">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="stylesheet" href="/css/style.css?v=1.9">
+  <style>
+    .gen-container { max-width: 1400px; margin: 28px auto; padding: 0 40px 60px; }
+    .gen-header { margin-bottom: 28px; }
+    .gen-title { font-size: 22px; font-weight: 800; color: var(--text); margin-bottom: 6px; }
+    .gen-subtitle { font-size: 13px; color: var(--text-muted); line-height: 1.6; }
+    .gen-rule-box { background: var(--surface); border: 1.5px solid var(--border); border-radius: 14px; padding: 16px 20px; margin-bottom: 24px; font-size: 13px; color: var(--text-muted); line-height: 1.7; }
+    .gen-rule-box strong { color: var(--text); }
+    .bagian-card { background: var(--surface); border: 1.5px solid var(--border); border-radius: 16px; margin-bottom: 20px; overflow: hidden; }
+    .bagian-header { padding: 16px 20px; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .bagian-title { font-weight: 700; font-size: 15px; color: var(--text); }
+    .bagian-meta { font-size: 12px; color: var(--text-muted); }
+    .bagian-actions { display: flex; gap: 8px; }
+    .btn-gen { padding: 8px 16px; border-radius: 8px; font-size: 13px; font-weight: 600; border: none; cursor: pointer; transition: all 0.2s; }
+    .btn-gen-pre { background: linear-gradient(135deg, #6366F1, #8B5CF6); color: white; }
+    .btn-gen-pre:hover { opacity: 0.88; transform: translateY(-1px); }
+    .btn-gen-post { background: linear-gradient(135deg, #0EA5E9, #38BDF8); color: white; }
+    .btn-gen-post:hover { opacity: 0.88; transform: translateY(-1px); }
+    .btn-gen:disabled { opacity: 0.5; cursor: not-allowed; transform: none; }
+    .submodule-table { width: 100%; padding: 4px 0; }
+    .sub-row { display: grid; grid-template-columns: 1fr 90px 90px 90px 90px; gap: 8px; align-items: center; padding: 10px 20px; border-bottom: 1px solid var(--border); font-size: 13px; }
+    .sub-row:last-child { border-bottom: none; }
+    .sub-row.header { font-weight: 700; font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; background: rgba(0,0,0,0.03); }
+    .sub-name { color: var(--text); font-weight: 500; }
+    .sub-id { color: var(--text-muted); font-size: 11px; }
+    .status-cell { text-align: center; }
+    .chip-ok  { background: #d1fae5; color: #065f46; border-radius: 6px; padding: 2px 8px; font-size: 11px; font-weight: 600; display: inline-block; }
+    .chip-warn { background: #fef3c7; color: #92400e; border-radius: 6px; padding: 2px 8px; font-size: 11px; font-weight: 600; display: inline-block; }
+    .chip-miss { background: #fee2e2; color: #991b1b; border-radius: 6px; padding: 2px 8px; font-size: 11px; font-weight: 600; display: inline-block; }
+    .chip-load { background: #e5e7eb; color: #6b7280; border-radius: 6px; padding: 2px 8px; font-size: 11px; font-weight: 600; display: inline-block; }
+    .gen-log { background: #0f172a; color: #e2e8f0; border-radius: 12px; padding: 16px 20px; font-family: 'Courier New', monospace; font-size: 12px; line-height: 1.8; margin-top: 24px; max-height: 300px; overflow-y: auto; white-space: pre-wrap; display: none; }
+    .gen-log.visible { display: block; }
+    .log-ok { color: #4ade80; }
+    .log-warn { color: #fbbf24; }
+    .log-err { color: #f87171; }
+    .log-info { color: #93c5fd; }
+    .total-row { display: flex; align-items: center; gap: 10px; padding: 10px 20px; background: rgba(0,0,0,0.03); font-size: 13px; border-top: 1px solid var(--border); }
+    .total-label { color: var(--text-muted); font-weight: 600; }
+    .total-val { font-weight: 800; color: var(--text); }
+  </style>
+</head>
+<body>
+
+  <div class="app-layout" id="appLayout">
+    <aside class="app-sidebar">
+      <div class="sidebar-brand">
+        <img src="/icon.png" alt="Logo" class="sidebar-logo">
+        <div class="sidebar-title">Jago EYD</div>
+      </div>
+            <nav class="sidebar-nav">
+        <a href="/dashboard.html" class="nav-item">📝 <span>Review Soal</span></a>
+        <a href="/overall-analytics.html" class="nav-item">📊 <span>Analisis Umum</span></a>
+        <a href="/dda-analytics.html" class="nav-item">📈 <span>Analytics DDA</span></a>
+        <a href="/bkt-analytics.html" class="nav-item">🧠 <span>Statistik BKT</span></a>
+        <a href="/user-dashboard.html" class="nav-item">👤 <span>Profil Siswa</span></a>
+        <a href="/generate.html" class="nav-item active">⚙️ <span>Generator Tes</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <button class="btn-logout-sidebar" onclick="logout()">Keluar</button>
+      </div>
+    </aside>
+
+    <main class="app-main">
+      <header class="app-header">
+        <div class="app-header-left">
+          <button class="btn-toggle-sidebar" onclick="toggleSidebar()">☰</button>
+          <div class="app-header-title">Generator Tes Baru</div>
+        </div>
+        <div class="app-header-right">
+          <span class="app-header-user" id="welcomeText"></span>
+        </div>
+      </header>
+
+  <div id="loadingOverlay" class="loading-overlay">
+    <div class="spinner"></div>
+  </div>
+
+  <div class="gen-container">
+
+    <div class="gen-header">
+      <div class="gen-title">🎯 Generator Tes Awal & Tes Akhir per Modul</div>
+      <div class="gen-subtitle">
+        Sistem akan memilih soal perwakilan dari bank soal setiap submodul secara otomatis.<br>
+        Pilih <strong>1 soal C1/C2 (mudah)</strong>, <strong>1 soal C3/C4 (sedang)</strong>, dan <strong>1 soal C5/C6 (sulit)</strong> per submodul.<br>
+        Hasil akan disimpan ke Firebase <code>question_bank</code> sebagai dokumen tes awal/akhir per bagian.
+      </div>
+    </div>
+
+    <div class="gen-rule-box">
+      <strong>Aturan Pemilihan Soal:</strong><br>
+      • Diprioritaskan soal dengan status <strong>Disetujui</strong> di Review Dosen. Jika tidak ada, soal <em>pending</em> tetap diambil.<br>
+      • Generator akan mengambil soal secara acak per tingkat kesulitan (C1/C2, C3/C4, C5/C6) sesuai target masing-masing modul.<br>
+      • Jika stok bank soal belum memenuhi target, sel soal akan berwarna kuning/merah.<br>
+      • Tombol generate hanya aktif setelah <strong>100% target stok soal</strong> per bagian terpenuhi.
+    </div>
+
+    <!-- Bagian 1 -->
+    <div class="bagian-card" id="card-b1">
+      <div class="bagian-header">
+        <div>
+          <div class="bagian-title">Bagian 1: Ejaan</div>
+          <div class="bagian-meta" id="meta-b1">Memuat status...</div>
+        </div>
+        <div class="bagian-actions">
+          <button class="btn-gen btn-gen-pre" id="btn-pre-b1" onclick="generateTest('b1','pre')" disabled>▶ Generate Tes Awal</button>
+          <button class="btn-gen btn-gen-post" id="btn-post-b1" onclick="generateTest('b1','post')" disabled>▶ Generate Tes Akhir</button>
+        </div>
+      </div>
+      <div class="sub-row header">
+        <div>Submodul</div><div class="status-cell">C1/C2</div><div class="status-cell">C3/C4</div><div class="status-cell">C5/C6</div><div class="status-cell">Total</div>
+      </div>
+      <div id="rows-b1"></div>
+      <div class="total-row"><span class="total-label">Total soal terpilih:</span><span class="total-val" id="total-b1">—</span></div>
+    </div>
+
+    <!-- Bagian 2 -->
+    <div class="bagian-card" id="card-b2">
+      <div class="bagian-header">
+        <div>
+          <div class="bagian-title">Bagian 2: Tata Kata</div>
+          <div class="bagian-meta" id="meta-b2">Memuat status...</div>
+        </div>
+        <div class="bagian-actions">
+          <button class="btn-gen btn-gen-pre" id="btn-pre-b2" onclick="generateTest('b2','pre')" disabled>▶ Generate Tes Awal</button>
+          <button class="btn-gen btn-gen-post" id="btn-post-b2" onclick="generateTest('b2','post')" disabled>▶ Generate Tes Akhir</button>
+        </div>
+      </div>
+      <div class="sub-row header">
+        <div>Submodul</div><div class="status-cell">C1/C2</div><div class="status-cell">C3/C4</div><div class="status-cell">C5/C6</div><div class="status-cell">Total</div>
+      </div>
+      <div id="rows-b2"></div>
+      <div class="total-row"><span class="total-label">Total soal terpilih:</span><span class="total-val" id="total-b2">—</span></div>
+    </div>
+
+    <!-- Bagian 3 -->
+    <div class="bagian-card" id="card-b3">
+      <div class="bagian-header">
+        <div>
+          <div class="bagian-title">Bagian 3: Tata Kalimat</div>
+          <div class="bagian-meta" id="meta-b3">Memuat status...</div>
+        </div>
+        <div class="bagian-actions">
+          <button class="btn-gen btn-gen-pre" id="btn-pre-b3" onclick="generateTest('b3','pre')" disabled>▶ Generate Tes Awal</button>
+          <button class="btn-gen btn-gen-post" id="btn-post-b3" onclick="generateTest('b3','post')" disabled>▶ Generate Tes Akhir</button>
+        </div>
+      </div>
+      <div class="sub-row header">
+        <div>Submodul</div><div class="status-cell">C1/C2</div><div class="status-cell">C3/C4</div><div class="status-cell">C5/C6</div><div class="status-cell">Total</div>
+      </div>
+      <div id="rows-b3"></div>
+      <div class="total-row"><span class="total-label">Total soal terpilih:</span><span class="total-val" id="total-b3">—</span></div>
+    </div>
+
+    <!-- Log output -->
+    <div class="gen-log" id="genLog"></div>
+
+    </div>
+  </main>
+</div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+  <script src="/js/firebase-init.js?v=2.6"></script>
+  <script src="/js/auth.js?v=2.6"></script>
+  <script src="/js/generate.js?v=1.0"></script>
+</body>
+</html>

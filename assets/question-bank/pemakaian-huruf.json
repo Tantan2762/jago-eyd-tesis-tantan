@@ -1,0 +1,886 @@
+[
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital berikut.",
+      "sentence": "Keluarga asal Selandia Baru sedang berjalan-jalan di pinggir pantai Auckland Utara ketika menemukan gumpalan besar yang mirip Gunung Berapi.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Keluarga asal Selandia Baru sedang berjalan-jalan di pinggir pantai Auckland Utara ketika menemukan gumpalan besar yang mirip <span>gunung berapi</span>.",
+      "explanation": "Unsur geografi yang tidak diikuti nama ditulis dengan huruf kecil",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf miring berikut.?",
+      "sentence": "<i>Cyanea-capillata</i> merupakan ubur-ubur paling besar dalam spesiesnya",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "<i>Cyanea-capillata</i> merupakan ubur-ubur paling besar dalam spesiesnya",
+      "explanation": "Pemakaian huruf miring benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital berikut.",
+      "sentence": "Ahli Biologi Kelautan dari National Institute of Water and Atmospheric Research mengatakan, ubur-ubur surai singa mulai muncul di waktu yang tak biasa.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Ahli biologi kelautan dari National Institute of Water and Atmospheric Research mengatakan, ubur-ubur surai singa mulai muncul di waktu yang tak biasa.",
+      "explanation": "<b>Biologi Kelautan<b> pada kalimat tersebut tidak ditulis dengan huruf kapital.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital berikut.",
+      "sentence": "Peluncuran buku <i>Dunia Yang Berlari</i> karya Yasraf Amir Piliang telah dilaksanakan di UPT Pusat Bahasa ITB.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Peluncuran buku <i>Dunia Yang Berlari</i> karya Yasraf Amir Piliang telah dilaksanakan di UPT Pusat Bahasa ITB.",
+      "explanation": "Judul buku dengan huruf miring & awal setiap kata dengan huruf kapital",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital berikut.",
+      "sentence": "Masuknya internet menjadi peluang besar bagi pelayanan pendidikan di Kabupaten Jayawijaya, Papua setelah program pembangunan tol langit di wilayah timur Indonesia usai pertengahan Agustus lalu.",
+      "answers": ["Benar", "Salah"],
+      "correct_sentence": "Masuknya internet menjadi peluang besar bagi pelayanan pendidikan di Kabupaten Jayawijaya, Papua setelah program pembangunan tol langit di wilayah timur Indonesia usai pertengahan Agustus lalu.",
+      "correct": "Benar",
+      "explanation": "Pemakaian huruf kapital benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital berikut.",
+      "sentence": "Bagi masyarakat yang menempati Lembah Baliem, Sege lebih populer dikenal sebagai tombak, galah dengan salah satu bagian ujung diruncingkan, dan digunakan sebagai alat perang.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Bagi masyarakat yang menempati Lembah Baliem, Sege lebih populer dikenal sebagai tombak, galah dengan salah satu bagian ujung diruncingkan, dan digunakan sebagai alat perang.",
+      "explanation": "Pemakaian huruf kapital benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital berikut.",
+      "sentence": "Ilmuwan dari Indonesia dan Belanda mendapatkan sampel air yang diambil dari Sungai Ciliwung tercemar lebih parah daripada sungai di Eropa dan Asia Tenggara.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Ilmuwan dari Indonesia dan Belanda mendapatkan sampel air yang diambil dari Sungai Ciliwung tercemar lebih parah daripada sungai di Eropa dan Asia Tenggara.",
+      "explanation": "Pemakaian huruf kapital benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital berikut.",
+      "sentence": "M. Reza Cordova dan Intan Suci Nurhati dari Pusat Penelitian Oseanografi Lembaga Ilmu Pengetahuan Indonesia (LIPI) menemukan pada 2015 - 2016 terdapat sampah plastik sebesar 59% yang sampai ke Teluk Jakarta dari sembilan sungai di Tangerang, Jakarta, dan Bekasi.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "M. Reza Cordova dan Intan Suci Nurhati dari Pusat Penelitian Oseanografi Lembaga Ilmu Pengetahuan Indonesia (LIPI) menemukan pada 2015 - 2016 terdapat sampah plastik sebesar 59% yang sampai ke Teluk Jakarta dari sembilan sungai di Tangerang, Jakarta, dan Bekasi.",
+      "explanation": "Pemakaian huruf kapital benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital berikut.",
+      "sentence": "Rencana presiden Amerika Serikat untuk membentuk <i>Space Force</i> atau pasukan luar angkasa akan segera terealisasi.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Rencana Presiden Amerika Serikat untuk membentuk <span><i>Space Force</i></span> atau pasukan luar angkasa akan segera terealisasi.",
+      "explanation": "<b>P</b> pada kata presiden ditulis kapital diikuti nama negara; <b>Space Force</b> nama institusi/lembaga tidak dimiringkan.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital berikut.",
+      "sentence": "Pasukan luar angkasa terpisah dari Angkatan Udara tetapi mempunyai derajat yang sama.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Pasukan luar angkasa terpisah dari <span>angkatan udara</span> tetapi mempunyai derajat yang sama.",
+      "explanation": "<b>Angkatan Udara</b> pada kalimat tersebut ditulis dengan huruf kecil.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital berikut.",
+      "sentence": "Untuk membentuk <i>Space Force</i> ini masih dibutuhkan persetujuan dari Kongres Amerika.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Untuk membentuk <span><i>space force</i></span> ini masih dibutuhkan persetujuan dari <span>Kongres Amerika</span>.",
+      "explanation": "<b>Space Force</b> tidak miring karena nama lembaga/institusi.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital berikut.",
+      "sentence": "Pemerintah Amerika Serikat akan mengajukan rancangan undang-undang pada awal tahun depan.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Pemerintah Amerika Serikat akan mengajukan rancangan undang-undang pada awal tahun depan.",
+      "explanation": "Pemakaian huruf kapital benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital berikut.",
+      "sentence": "Salah satu energi alternatif yang dikembangkan di Indonesia adalah energi panas bumi.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Salah satu energi alternatif yang dikembangkan di Indonesia adalah energi panas bumi.",
+      "explanation": "Pemakaian huruf kapital benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital berikut.",
+      "sentence": "Para ahli tata ruang dari ITB dilibatkan dalam program pengembangan Kawasan Bandung Utara.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Para ahli tata ruang dari ITB dilibatkan dalam program pengembangan Kawasan Bandung Utara.",
+      "explanation": "Pemakaian huruf kapital benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital berikut.",
+      "sentence": "Semua umat beragama yakin Tuhan Yang Maha Pengasih selalu melindungi umat-Nya.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Semua umat beragama yakin Tuhan Yang Maha Pengasih selalu melindungi umat-Nya.",
+      "explanation": "Pemakain huruf kapital benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital berikut.",
+      "sentence": "Orang Barat banyak yang berkunjung ke Kampung Naga untuk melihat langsung budaya asli Sunda.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Orang <span>barat</span> banyak yang berkunjung ke Kampung Naga untuk melihat langsung budaya asli Sunda.",
+      "explanation": "Huruf B pada kata <b>Barat</b> tidak ditulis huruf kapital.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Bacalah artikel \"Teknologi dan Perubahan Sosial\" dalam harian <i>Pikiran Rakyat</i> edisi hari ini.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Bacalah artikel \"Teknologi dan Perubahan Sosial\" dalam harian <i>Pikiran Rakyat</i> edisi hari ini.",
+      "explanation": "Pemakaian huruf kapital dan miring benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital berikut.",
+      "sentence": "Dalam beberapa hal durian thailand memiliki rasa yang tidak jauh berbeda dengan durian medan.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Dalam beberapa hal durian thailand memiliki rasa yang tidak jauh berbeda dengan durian medan.",
+      "explanation": "Nama jenis ditulis dengan huruf kecil.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "<i>Liberalisme</i> memicu kesenjangan ekonomi yang demikian besar di masyarakat karena tidak adanya kontrol Pemerintah dalam pengelolaan ekonomi.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "<i>Liberalisme</i> memicu kesenjangan ekonomi yang demikian besar di masyarakat karena tidak adanya kontrol <span>pemerintah</span> dalam pengelolaan ekonomi.",
+      "explanation": "Huruf <b>P</b> pada kata pemerintah ditulis dengan huruf kecil.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "<i>Azab dan Sengsara</i> merupakan roman karya Merari Siregar.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "<i>Azab dan Sengsara</i> merupakan roman karya Merari Siregar.",
+      "explanation": "Judul buku ditulis dengan huruf miring.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Kata <i>option</i> diserap ke dalam bahasa Indonesia menjadi kata <i>opsi</i>.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Kata <i>option</i> diserap ke dalam bahasa Indonesa menjadi kata <i>opsi</i>.",
+      "explanation": "Istilah asing dan kata yang dipentingkan ditulis dengan huruf miring.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "<i>Planet Mars</i> memiliki dua buah satelit, yaitu phobos dan deimos.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "<span>Planet Mars</span> memiliki dua buah satelit, yaitu <span>Phobos</span> dan <span>Deimos</span>.",
+      "explanation": "Planet Mars ditulis dengan huruf kapital dan tidak dimiringkan; huruf <b>P</b> pada Phobos dan <b>D</b> pada Deimos ditulis kapital karena unsur geografi.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Mesin diesel memiliki keuntungan dalam menghemat bahan bakar dibandingkan jenis mesin yang lain.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Mesin diesel memiliki keuntungan dalam menghemat bahan bakar dibandingkan jenis mesin yang lain.",
+      "explanation": "Pemakaian huruf kapital dan miring benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Zat <i>Xhantone</i> merupakan salah satu zat yang paling banyak ditemukan dalam buah Manggis.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Zat <span><i>xhantone</i></span> merupakan salah satu zat yang paling banyak ditemukan dalam buah <span>manggis</span>.",
+      "explanation": "Huruf <b>X</b> pada xhantone dan <b>M</b> pada kata manggis ditulis dengan huruf kecil",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Kata <i>sangkil</i> merupakan padanan kata <i>efisien</i>.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Kata <i>sangkil</i> merupakan padanan kata <i>efisien</i>.",
+      "explanation": "Kata yang ditegaskan ditulis dengan huruf miring.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Prof. Rhenald Kasali menerbitkan buku yang berjudul <i>Mutasi DNA Powerhouse</i>.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Prof. Rhenald Kasali menerbitkan buku yang berjudul <i>Mutasi DNA Powerhouse</i>.",
+      "explanation": "Judul buku dimiringkan dan awal kata ditulis kapital.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Penelitian genolinguistik mutakhir menunjukkan nenek moyang kita berasal dari wilayah Benua Afrika.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Penelitian genolinguistik mutakhir menunjukkan nenek moyang kita berasal dari wilayah Benua Afrika.",
+      "explanation": "Huruf pertama nama geografi yang diikuti nama ditulis kapital.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Ratusan rumah terendam air di kecamatan Cieunteung akibat sistem drainase yang buruk..",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Ratusan rumah terendam air di <span>Kecamatan Cieunteung</span> akibat sistem drainase yang buruk.",
+      "explanation": "Huruf K pada kecamatan ditulis dengan huruf kapital karena diikuti nama daerah.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Indonesia mengalami Gerhana Matahari Total pada tahun 1995 saat lintasan total melintasi Sangihe.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Indonesia mengalami <span>gerhana</span> Matahari <span>total</span> pada tahun 1995 saat lintasan total melintasi Sangihe.",
+      "explanation": "Huruf <b>G</b> pada kata gerhana dan <b>T</b> pada kata total ditulis dengan huruf kecil.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Masyarakat yang tidak berada di jalur gerhana Matahari total akan dapat menikmati Gerhana Matahari Sebagian.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Masyarakat yang tidak berada di jalur gerhana Matahari akan dapat menikmati <span>gerhana</span> Matahari <span>sebagian</span>.",
+      "explanation": "Huruf <b>G</b> pada kata gerhana dan <b>S<b/> pada kata sebagian ditulis dengan huruf kecil.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Para pengamat Antariksa dapat menikmati langit bebas cahaya Bulan sampai menjelang dini hari sambil menikmati kehadiran planet.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Para pengamat <span>antariksa</span> dapat menikmati langit bebas cahaya Bulan sampai menjelang dini hari sambil menikmati kehadiran planet.",
+      "explanation": "Huruf <b>A</b> pada kata antariksa ditulis dengan huruf kecil.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Bagi masyarakat di belahan bumi utara, tanggal 20 Maret merupakan <i>vernal ekuinoks</i> atau titik balik musim semi yang menandai awal musim semi.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Bagi masyarakat di belahan bumi utara, tanggal 20 Maret merupakan <i>vernal ekuinoks</i> atau titik balik musim semi yang menandai awal musim semi.",
+      "explanation": "Pemakaian huruf kapital dan miring benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Buku Dari Ave Maria Ke Jalan Lain Ke Roma merupakan buku kumpulan cerita pendek dan drama karya Idrus.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Buku <span><i>Dari Ave Maria Ke Jalan Lain Ke Roma</i></span> merupakan buku kumpulan cerita pendek dan drama karya Idrus.",
+      "explanation": "Judul buku ditulis dengan huruf miring.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Remaja zaman sekarang umumnya senang menggunakan istilah ke-Inggris-Inggrisan.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Remaja zaman sekarang umumnya senang menggunakan istilah <span>keinggris-inggrisan</span>.",
+      "explanation": "Huruf kapital tidak digunakan pada nama bahasa yang berupa bentuk dasar kata turunan.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Sekitar 2.000 tahun gunung vesuvius menutupi kota kuno Pompeii.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Sekitar 2.000 tahun <span>Gunung Vesuvius</span> menutupi kota kuno Pompeii.",
+      "explanation": "Huruf kapital digunakan sebagai huruf pertama nama geografi (gunung, pulau, laut, dsb.)",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Tiket kereta api dan kapal laut habis terjual menjelang hari lebaran.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Tiket kereta api dan kapal laut habis terjual menjelang hari <span>Lebaran</span>.",
+      "explanation": "Huruf kapital digunakan pada huruf pertama hari raya atau hari besar keagamaan.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Beberapa makanan di Indonesia yang digemari adalah bika Ambon, jeruk Bali, dan jambu Bangkok.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Beberapa makanan di Indonesia yang digemari adalah <span>bika ambon</span>, <span>jeruk bali</span>, dan <span>jambu bangkok</span>.",
+      "explanation": "<b>bika ambon, jeruk bali, dan jambu bangkok</b> ditulis dengan huruf kecil karena merupakan nama jenis.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Kebakaran hutan yang melanda Sumatera baru-baru ini mengakibatkan sumber daya alam mengalami kerusakan.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Kebakaran hutan yang melanda Sumatera baru-baru ini mengakibatkan sumber daya alam mengalami kerusakan.",
+      "explanation": "Pemakaian huruf kapital dan miring benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Jim Parsons adalah aktor yang menjadi pemeran utama dalam serial <i>The Big Bang Theory</i>.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Jim Parsons adalah aktor yang menjadi pemeran utama dalam serial <i>The Big Bang Theory</i>.",
+      "explanation": "Judul film ditulis dengan huruf miring.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Film <i>The Lion King</i> yang rilis tahun 1994 disukai penonton.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Film <i>The Lion King</i> yang rilis tahun 1994 disukai penonton.",
+      "explanation": "Judul film dimiringkan.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Bali merupakan salah satu pulau di nusantara yang terkenal keeksotisan pantainya.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Bali merupakan salah satu pulau di nusantara yang terkenal keeksotisan pantainya.",
+      "explanation": " Kata \"nusantara\" tidak tidak ditulis dengan huruf kapital pada huruf depannya karena kata \"nusantara\" merupakan sebutan sama untuk wilayah Kepulauan Indonesia.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Selain itu, Bali memiliki beragam kearifan lokal yang menarik perhatian wisatawan domestik maupun mancanegara.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Selain itu, Bali memiliki beragam kearifan lokal yang menarik perhatian wisatawan domestik maupun mancanegara.",
+      "explanation": "Pemakaian huruf kapital dan miring benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Di sudut bagian utara Pulau Dewata ini, terdapat pojok terpencil tempat masyarakat menjalani kehidupan mereka dalam sunyi.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Di sudut bagian utara Pulau Dewata ini, terdapat pojok terpencil tempat masyarakat menjalani kehidupan mereka dalam sunyi.",
+      "explanation": "Pemakaian huruf kapital dan miring benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Tempat itu bernama Desa Bengkala, desa kecil yang terletak di Kabupaten Buleleng, Bali.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Tempat itu bernama Desa Bengkala, desa kecil yang terletak di Kabupaten Buleleng, Bali.",
+      "explanation": "Pemakaian huruf kapital dan miring benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Pemerintah Indonesia mendukung industri film dalam negeri.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Pemerintah Indonesia mendukung industri film dalam negeri.",
+      "explanation": "Pemakaian huruf kapital dan miring benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Pasar konsumen smartphone Huawei akan berkurang akibat perang dagang AS dan Tiongkok.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Pasar konsumen <span><i>smartphone<i></span> Huawei akan berkurang akibat perang dagang AS dan Tiongkok.",
+      "explanation": "Istilah asing <b><i>smartphone<i></b> ditulis dengan huruf miring.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Huawei menempati urutan kedua pasar konsumen <i>smartphone</i> terbesar di dunia.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Huawei menempati urutan kedua pasar konsumen <i>smartphone</i> terbesar di dunia.",
+      "explanation": "Istilah asing <b><i>smartphone<i></b> ditulis dengan huruf miring.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Jika membaca artikel \"Pandemi Covid-19\" secara benar, kita akan menjadi orang yang bijak.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Jika membaca artikel \"Pandemi Covid-19\" secara benar, kita akan menjadi orang yang bijak.",
+      "explanation": "Judul artikel ditulis diapit dengan tanda kutip ganda.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Tidak mau kalah dengan perusahaan lain, Amazon mengirimkan roket New Shepard ke luar angkasa.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Tidak mau kalah dengan perusahaan lain, Amazon mengirimkan roket New Shepard ke luar angkasa.",
+      "explanation": "Pemakaian huruf kapital dan miring benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Roket yang dibangun oleh <i>Blue Origin</i> ini merupakan salah satu roket tercanggih yang dibuat manusia.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Roket yang dibangun oleh <span>Blue Origin</span> ini merupakan salah satu roket tercanggih yang dibuat manusia.",
+      "explanation": "Blue Origin adalah nama sehingga tidak ditulis dengan huruf miring.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Sudah lama <i>Aloe vera</i> menarik minat para peneliti tumbuhan akan khasiat manfaatnya pada rambut.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Sudah lama <i>Aloe vera</i> menarik minat para peneliti tumbuhan akan khasiat manfaatnya pada rambut.",
+      "explanation": "Istilah ilmiah ditulis dengan huruf miring.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Banyak petualang yang tertarik untuk menaklukan pegunungan Andes.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Banyak petualang yang tertarik untuk menaklukan <span>Pegunungan Andes</span>.",
+      "explanation": "Nama geografi yang diikuti nama ditulis dengan huruf kapital.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Padahal gedung tersebut hanya membutuhkan penambahan daya sekitar 500 Volt untuk mengatasi masalah listriknya.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Padahal gedung tersebut hanya membutuhkan penambahan daya sekitar 500 <span>volt</span> untuk mengatasi masalah listriknya.",
+      "explanation": "Penulisan satuan ukuran yang berasal dari nama penemu ditulis dengan huruf kecil.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Berhati-hatilah jika Anda sering mengirimkan data pribadi ke situs tidak jelas di internet.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Berhati-hatilah jika Anda sering mengirimkan data pribadi ke situs tidak jelas di internet.",
+      "explanation": "Istilah sapaan ditulis dengan huruf awal kapital.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Dalam bab <i>Pembahasan Teori</i> disebutkan masalah keamanan data pribadi merupakan bagian penting dalam kajian internet di Indonesia.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Dalam bab <span>Pembahasan Teori</span> disebutkan masalah keamanan data pribadi merupakan bagian penting dalam kajian internet di Indonesia.",
+      "explanation": "Judul bab tidak ditulis dengan huruf miring.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Kemampuan Indonesia untuk menyelenggarakan Konferensi Asia Afrika menjadi bukti negara ini mampu menjadi sumber inspirasi bangsa lain.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Kemampuan Indonesia untuk menyelenggarakan Konferensi Asia Afrika menjadi bukti negara ini mampu menjadi sumber inspirasi bangsa lain.",
+      "explanation": "Pemakaian huruf kapital dan miring benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Negara Jepang terancam permasalahan depopulasi setiap tahunnya.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Negara Jepang terancam permasalahan depopulasi setiap tahunnya.",
+      "explanation": "Pemakaian huruf kapital dan miring benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Banyak wilayah di Jepang yang kini dihuni oleh orang-orang yang memiliki umur lebih dari 50 tahun.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Banyak wilayah di Jepang yang kini dihuni oleh orang-orang yang memiliki umur lebih dari 50 tahun.",
+      "explanation": "Pemakaian huruf kapital dan miring benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Permasalahan depopulasi telah memengaruhi berbagai aspek kehidupan masyarakat Jepang.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Permasalahan depopulasi telah memengaruhi berbagai aspek kehidupan masyarakat Jepang.",
+      "explanation": "Pemakaian huruf kapital dan miring benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Untuk mengatasi kekurangan tenaga kerja, pemerintah Jepang memutuskan untuk membuka kerja sama ketenagakerjaan dengan berbagai negara asing.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Untuk mengatasi kekurangan tenaga kerja, pemerintah Jepang memutuskan untuk membuka kerja sama ketenagakerjaan dengan berbagai negara asing.",
+      "explanation": "Pemakaian huruf kapital benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Kombinasi petai Cina dengan sambal terong menjadi aspek penting dalam kultur makanan masyarakat Indonesia.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Kombinasi <span>petai cina</span> dengan sambal terong menjadi aspek penting dalam kultur makanan masyarakat Indonesia.",
+      "explanation": "Petai cina merupakan nama jenis sehingga ditulis dengan huruf kecil.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Atas saran Anda, saya telah membaca artikel \"Kultur Makanan dan Teknologi\" dalam <i>Majalah Tempo</i>.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Atas saran Anda, saya telah membaca artikel \"Kultur Makanan dan Teknologi\" dalam <span>majalah <i>Tempo</i></span>.",
+      "explanation": "Kata majalah tidak kapital dan tidak dengan huruf miring.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Kehidupan suku Bajo menarik minat peneliti karena kemampuannya untuk bertahan hidup di lautan.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Kehidupan suku Bajo menarik minat peneliti karena kemampuannya untuk bertahan hidup di lautan.",
+      "explanation": "Pemakaian huruf kapital benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Beberapa artefak kebudayaan ditemukan di pulau Boleng.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Beberapa artefak kebudayaan ditemukan di <span>Pulau Boleng</span>.",
+      "explanation": "Unsur geografi yang diikuti nama ditulis dengan huruf kapital.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Buku <i>Arsitektur yang Lain: Sebuah Kritik Arsitektur</i> karya Avianti Armand menjadi pembuka sejarah baru kritik budaya arsitektur di Indonesia.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Buku <i>Arsitektur yang Lain: Sebuah Kritik Arsitektur</i> karya Avianti Armand menjadi pembuka sejarah baru kritik budaya arsitektur di Indonesia.",
+      "explanation": "Judul buku ditulis dengan huruf awal kapital dan dimiringkan.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Pada malam hari, suhu di Lembah Baliem dapat mencapai 10-15 derajat celcius.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Pada malam hari, suhu di Lembah Baliem dapat mencapai 10-15 derajat celcius.",
+      "explanation": "Nama geografi yang diikuti nama ditulis dengan huruf kapital.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Namun, suasana di tempat tersebut sangatlah menenangkan.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Namun, suasana di tempat tersebut sangatlah menenangkan.",
+      "explanation": "Pemakaian huruf sudah benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Huruf",
+    "content": {
+      "question": "Benar atau salah pemakaian huruf kapital dan miring berikut.",
+      "sentence": "Selain Danau Toba, Pulau Samosir menjadi destinasi wisata pilihan di Sumatra Utara.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Selain Danau Toba, Pulau Samosir menjadi destinasi wisata pilihan di Sumatra Utara.",
+      "explanation": "Nama geografi yang diikuti nama ditulis dengan huruf kapital.",
+      "poin": 10
+    }
+  }
+]

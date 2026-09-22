@@ -1,0 +1,32 @@
+import { DefaultTheme } from "react-native-paper";
+
+export default {
+  ...DefaultTheme,
+  roundness: 8,
+  colors: {
+    ...DefaultTheme.colors,
+    // primary: "#073B4C",
+    primary: "#814DE5",
+    // primary: "#D12638",
+    secondary: "#A884ED",
+    // secondary: "#E56B6C",
+    accent: "#FBBC04",
+    accent2: "#E5DBFA",
+    green: "#34A853",
+    red: "#EA4335",
+    grey: "#C4C4C4",
+    greyLight: "#CCCCCC",
+    greyDark: "#979797",
+    greyText: "#747474",
+    greyTabBg: "#F2F2F2",
+    greyLabelIn: "#BEBEBE",
+    white: "#FFFFFF",
+    inactiveIcon: "#09495e",
+  },
+  fontSizeSmaller: 11,
+  fontSizeSmall: 12,
+  fontSizeMedium: 14,
+  fontSizeLarge: 16,
+  fontSizeLarger: 18,
+  dark: false,
+};

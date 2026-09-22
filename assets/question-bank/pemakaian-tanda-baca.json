@@ -1,0 +1,860 @@
+[
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Peneliti dari Indonesia sedang mengujicobakan vaksin corona pada tikus, kelinci dan amfibi.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Peneliti dari Indonesia sedang mengujicobakan vaksin corona pada tikus, kelinci<span>,</span> dan amfibi.",
+      "explanation": "Unsur perincian sebelum kata <b>dan</b> maupun <b>atau</b> harus ada tanda koma.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Surat-surat ini harap dialamatkan kepada KK Literasi Budaya dan Visual, ITB, Jalan Ganesa 10, Bandung.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Surat-surat ini harap dialamatkan kepada KK Literasi Budaya dan Visual, ITB, Jalan Ganesa 10, Bandung.",
+      "explanation": "Tanda koma digunakan di antara (a) nama dan alamat, (b) bagian-bagian alamat, (c) tempat dan tanggal, serta (d) nama tempat dan wilayah yang ditulis berurutan.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Sajak Tranggono yang berjudul Ubud (nama tempat yang terkenal di Bali) ditulis pada tahun 1962.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Sajak Tranggono yang berjudul <span>\"Ubud\"</span> (nama tempat yang terkenal di Bali) ditulis pada tahun 1962.",
+      "explanation": "Tanda petik digunakan untuk mengapit judul puisi, judul lagu, judul artikel, judul naskah, judul bab buku, judul pidato/khotbah, atau tema/subtema yang terdapat di dalam kalimat.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Bacalah artikel \"Pandemi Virus di Dunia\" dalam majalah <i>Times</i>!",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Bacalah artikel \"Pandemi Virus di Dunia\" dalam majalah <i>Times</i>!",
+      "explanation": "Tanda petik digunakan untuk mengapit judul puisi, judul lagu, judul artikel, judul naskah, judul bab buku, judul pidato/khotbah, atau tema/subtema yang terdapat di dalam kalimat.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Pukul 15.30 Menteri Pendidikan RI akan membuka acara.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Pukul 15.30 Menteri Pendidikan RI akan membuka acara.",
+      "explanation": "Tanda titik digunakan untuk memisahkan angka jam, menit, dan detik yang menunjukkan waktu atau jangka waktu.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Hingga Maret 2020, korban virus corona mencapai angka 3.400 jiwa.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Hingga Maret 2020, korban virus corona mencapai angka 3.400 jiwa.",
+      "explanation": "Tanda titik digunakan untuk memisahkan bilangan ribuan atau kelipatannya yang menunjukkan jumlah.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Sikap <i>egaliter</i> adalah kedekatan antara masyarakat dan para pemimpin—seolah-olah tidak ada jarak antara mereka—harus dipertahankan dan dijunjung tinggi.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Sikap <i>egaliter</i> adalah kedekatan antara masyarakat dan para pemimpin—seolah-olah tidak ada jarak antara mereka—harus dipertahankan dan dijunjung tinggi.",
+      "explanation": "Tanda pisah digunakan untuk mengapit keterangan atau penjelasan yang bukan bagian utama kalimat.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Data-data itu sebaiknya di-<i>back up</i> agar tidak terkena serangan virus.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Data-data itu sebaiknya di-<i>back up</i> agar tidak terkena serangan virus.",
+      "explanation": "Tanda hubung digunakan untuk merangkai unsur bahasa Indonesia dengan unsur bahasa daerah, bahasa asing, atau slang.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Ketua Paguyuban Musuh Koruptor, Memet A. Halim, memberikan sumbangan dana kepada Ketua Pegiat Antikorupsi untuk pembangunan gedung baru KPK.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Ketua Paguyuban Musuh Koruptor, Memet A. Halim, memberikan sumbangan dana kepada Ketua Pegiat Antikorupsi untuk pembangunan gedung baru KPK.",
+      "explanation": "Tanda koma digunakan untuk mengapit keterangan tambahan atau keterangan aposisi.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Paling tidak, ada tiga kemampuan yang harus dimiliki orang terpelajar: (a) berpikir kritis, (b) kreatif, dan (c) inovatif.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Paling tidak, ada tiga kemampuan yang harus dimiliki orang terpelajar: (a) berpikir kritis, (b) kreatif, dan (c) inovatif.",
+      "explanation": "Tanda titik dua digunakan pada akhir suatu pernyataan lengkap yang langsung diikuti perincian atau penjelasan.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Keterpurukan bangsa ini—masyarakat tahu dan merasakannya—terutama disebabkan kinerja para pemimpin bangsa yang buruk.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Keterpurukan bangsa ini—masyarakat tahu dan merasakannya—terutama disebabkan kinerja para pemimpin bangsa yang buruk.",
+      "explanation": "Tanda pisah dapat digunakan untuk mengapit keterangan atau penjelasan yang bukan bagian utama kalimat.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Fenomena impor beras (lihat tabel VI) menunjukkan data statistik yang kurang dapat dipercaya.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Fenomena impor beras (lihat tabel VI) menunjukkan data statistik yang kurang dapat dipercaya.",
+      "explanation": "Tanda kurung digunakan untuk mengapit keterangan atau penjelasan yang bukan bagian utama kalimat.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Dalam sejarah bangsa Indonesia ada empat tokoh yang dikenal luas mendapat julukan bung, yaitu Bung Karno, Bung Hatta, Bung Syahril, dan Bung Tomo.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Dalam sejarah bangsa Indonesia ada empat tokoh yang dikenal luas mendapat julukan bung, yaitu Bung Karno, Bung Hatta, Bung Syahril, dan Bung Tomo.",
+      "explanation": "Tanda koma digunakan di antara unsur-unsur dalam perincian berupa kata, frasa, atau bilangan.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Pasal 36 UUD 1945 berbunyi, 'Bahasa negara ialah bahasa Indonesia'.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Pasal 36 UUD 1945 berbunyi, <span>\"</span>Bahasa negara ialah bahasa Indonesia<span>\"</span>.",
+      "explanation": "Tanda petik digunakan untuk mengapit petikan langsung yang berasal dari pembicaraan, naskah, atau bahan tertulis lain.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Masalah pengemis merupakan masalah yang kompleks sehingga harus ditanggulangi antara lain dengan program bimbingan sikap mental, sosial, dan keterampilan kerja.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Masalah pengemis merupakan masalah yang kompleks sehingga harus ditanggulangi antara lain dengan program bimbingan sikap mental, sosial, dan keterampilan kerja.",
+      "explanation": "Tanda koma digunakan di antara unsur-unsur dalam perincian berupa kata, frasa, atau bilangan.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Efek samping <i>beta-blocker</i> (zat terlarang dalam doping) adalah depresi; kelelahan; dan gagal ginjal.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Efek samping <i>beta-blocker</i> (zat terlarang dalam doping) adalah depresi, kelelahan, dan gagal ginjal.",
+      "explanation": "Tanda kurung digunakan untuk mengapit keterangan tambahan, seperti singkatan atau padanan kata asing. Unsur perincian dipisahkan dengan tanda koma.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "<i>Gadget</i>, komputer dan internet bukan barang asing lagi bagi remaja generasi Z.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "<i>Gadget</i>, komputer<span>,</span> dan internet bukan barang asing lagi bagi remaja generasi Z.",
+      "explanation": "Unsur perincian dipisahkan dengan tanda koma.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Mereka bukan mahasiswa yang pintar, melainkan mahasiswa yang memiliki kemauan yang keras.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Mereka bukan mahasiswa yang pintar, melainkan mahasiswa yang memiliki kemauan yang keras.",
+      "explanation": "Tanda koma digunakan sebelum kata penghubung, seperti <i>tetapi, melainkan, </i> dan <i>sedangkan,</i> dalam kalimat majemuk pertentangan.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "SIMnya ditahan oleh polisi karena melanggar aturan lalu lintas.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "SIM<span>-</span>nya ditahan oleh polisi karena melanggar aturan lalu lintas.",
+      "explanation": "Tanda hubung (-) digunakan untuk memisahkan singkatan yang ditulis dengan huruf kapital dan kata ganti -nya.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Tim Persib lebih banyak memiliki peluang emas, tetapi karena penyelesaiannya kurang sempurna, akhirnya mendapat <i>score</i> 1-1 lawan Persija.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Tim Persib lebih banyak memiliki peluang emas, tetapi karena penyelesaiannya kurang sempurna, akhirnya mendapat <i>score</i> 1-1 lawan Persija.",
+      "explanation": "Tanda hubung digunakan untuk menyatakan skor pertandingan; Tanda koma digunakan sebelum kata penghubung, seperti <i>tetapi, melainkan,</i> dan <i>sedangkan,</i> dalam kalimat majemuk pertentangan.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Mereka mengolah kata <i>to rinse</i> 'mencuci' menjadi <i>rinso</i>.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Mereka mengolah kata <i>to rinse</i> 'mencuci' menjadi <i>rinso</i>.",
+      "explanation": "Tanda petik tunggal digunakan untuk mengapit makna, padanan, atau penjelasan kata atau ungkapan.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Demikian pula, <i>so clean</i> 'sangat bersih' direkacipta menjadi <i>so klin</i>.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Demikian pula, <i>so clean</i> 'sangat bersih' direkacipta menjadi <i>so klin</i>.",
+      "explanation": "Tanda petik tunggal digunakan untuk mengapit makna, padanan, atau penjelasan kata atau ungkapan.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Salah satu khasiat kulit buah manggis (<i>Carsinia mangostana</i>) untuk mengobati kolesterol.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Salah satu khasiat kulit buah manggis (<i>Carsinia mangostana</i>) untuk mengobati kolesterol.",
+      "explanation": "Tanda kurung digunakan untuk mengapit keterangan tambahan, seperti singkatan atau padanan kata asing.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Hanya ada dua pilihan bagi para pejuang kemerdekaan: hidup atau mati.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Hanya ada dua pilihan bagi para pejuang kemerdekaan: hidup atau mati.",
+      "explanation": "Pemakaian tanda titik dua (:) pada akhir suatu pernyataan lengkap yang diikuti pemerincian atau penjelasan benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Tujuan tes skolastik adalah mengukur kemampuan logika, analisis, serta pemahaman bacaan.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Tujuan tes skolastik adalah mengukur kemampuan logika, analisis, serta pemahaman bacaan.",
+      "explanation": "Pemakaian tanda koma (,) pada unsur perincian.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Beberapa cabang utama matematika adalah: aljabar, geometri, matematika terapan, dan statistika.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Beberapa cabang utama matematika <span>adalah aljabar, geometri, matematika terapan, dan statistika</span>.",
+      "explanation": "Pemakaian tanda titik dua (:) setelah adalah tidak diperlukan. Tanda titik dua <i>tidak</i> digunakan jika perincian atau penjelasan itu merupakan bagian dari kalimat lengkap.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Al-Khawarizmi, seorang ilmuwan dari Arab, memasukkan nol sebagai suatu nilai.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Al-Khawarizmi, seorang ilmuwan dari Arab, memasukkan nol sebagai suatu nilai.",
+      "explanation": "Keterangan tambahan diapit oleh tanda koma (,).",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "SBM-ITB mempunyai Program Studi: Manajemen dan Kewirausahaan.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "<span>SBM ITB</span> mempunyai Program Studi: Manajemen dan Kewirausahaan.",
+      "explanation": "Tanda hubung tidak digunakan untuk memisahkan singkatan yang merupakan bagian dari institusi.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Sinar X dihasilkan dengan menembakkan elektron pada logam.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Sinar<span>-</span>X dihasilkan dengan menembakkan elektron pada logam.",
+      "explanation": "Tanda hubung digunakan untuk memisahkan kata dengan unsur  yang didahului huruf kapital.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Ada tiga kemampuan yang harus dimiliki mahasiswa yaitu: (a) berpikir kritis, (b) kreatif, dan (c) inovatif.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Ada tiga kemampuan yang harus dimiliki mahasiswa <span>yaitu (a) berpikir kritis, (b) kreatif, dan (c) inovatif</span>.",
+      "explanation": "Setelah kata yaitu tidak perlu tanda titik dua; unsur perincian dipisahkan dengan tanda koma.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Direktur perusahaan yang baru dilantik itu adalah Dr. Mohammad Ramdan, S.E.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Direktur<span>-</span>perusahaan yang baru dilantik itu adalah Dr. Mohammad Ramdan, S.E.",
+      "explanation": "Tanda hubung digunakan untuk memisahkan kata yang menyebabkan makna ambigu.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "s.d. (sampai dengan)",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "s.d. (sampai dengan)",
+      "explanation": "Singkatan yang terdiri atas dua huruf yang lazim digunakan dalam dokumen atau surat-menyurat diikuti tanda titik pada setiap huruf.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "a.n. (atas nama)",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "a.n. (atas nama)",
+      "explanation": "Singkatan yang terdiri atas dua huruf yang lazim digunakan dalam dokumen atau surat-menyurat diikuti tanda titik pada setiap huruf.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Ahmad Zaelani, S.H.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Ahmad Zaelani, S.H.",
+      "explanation": "Singkatan nama orang, gelar, sapaan, atau pangkat diikuti dengan tanda titik di setiap unsur singkatan itu; nama dan gelar yang diletakkan di akhir dipisahkan dengan tanda koma.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Rp125.000,00",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Rp125.000,00",
+      "explanation": "Pemakaian tanda baca benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Mahasiswa TPB sedang membutuhkan alat-alat tulis: pensil, pulpen, dan penghapus.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Mahasiswa TPB sedang membutuhkan alat-alat tulis: pensil, pulpen, dan penghapus.",
+      "explanation": "Tanda titik dua digunakan pada akhir suatu pernyataan lengkap yang langsung diikuti perincian atau penjelasan.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Penerbangan Garuda Indonesia GA-078 berangkat pada pukul 14.00 WIB.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Penerbangan Garuda Indonesia GA-078 berangkat pada pukul 14.00 WIB.",
+      "explanation": "Pemakaian tanda baca benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Sebelum melancarkan aksinya untuk dapat melarikan orang-orang yang diburu Nazi, Sousa Mendes mengundang pengungsi tua, sakit, dan hamil untuk berlindung di apartemennya.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Sebelum melancarkan aksinya untuk dapat melarikan orang-orang yang diburu Nazi, Sousa Mendes<span>,</span> mengundang pengungsi tua, sakit, dan hamil untuk berlindung di apartemennya.",
+      "explanation": "Keterangan tambahan atau aposisi diapit dengan tanda koma …, Sausa Mendez, …",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Para arkeolog menemukan topeng emas dari penggalian makam seorang pria elit di Peru tahun 1990-an.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Para arkeolog menemukan topeng emas dari penggalian makam seorang pria elit di Peru tahun 1990-an.",
+      "explanation": "Tanda hubung digunakan untuk merangkaikan unsur yang berbeda, yaitu di antara huruf kapital dan nonkapital serta di antara huruf dan angka.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Pria ini diketahui meninggal dunia 1.000 tahun lalu dalam usia antara 40–50 tahun.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Pria ini diketahui meninggal dunia 1.000 tahun lalu dalam usia antara 40–50 tahun.",
+      "explanation": "Tanda titik digunakan untuk memisahkan bilangan ribuan atau kelipatannya yang menunjukkan jumlah. Tanda pisah digunakan di antara dua bilangan, tanggal (hari, bulan, tahun), atau tempat yang berarti 'sampai dengan' atau 'sampai ke'.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Penemuan ini semakin menarik, karena berdasarkan analisis terbaru ditemukan adanya jejak darah manusia pada cat warna merah topeng emas tersebut.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Penemuan ini semakin menarik karena berdasarkan analisis terbaru ditemukan adanya jejak darah manusia pada cat warna merah topeng emas tersebut.",
+      "explanation": "Tanda koma <i>tidak</i> digunakan jika induk kalimat mendahului anak kalimat.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Tim peneliti yang dipimpin oleh Izumi Shimada, pendiri Sicán Archaeological Project, meninjau kembali topeng dari pemakaman kuno.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Tim peneliti yang dipimpin oleh Izumi Shimada, pendiri Sicán Archaeological Project, meninjau kembali topeng dari pemakaman kuno.",
+      "explanation": "Tanda koma digunakan untuk mengapit keterangan tambahan atau keterangan aposisi.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Pada awal abad ke-21 ini dunia akan menghadapi perekonomian global.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Pada awal abad ke-21 ini dunia akan menghadapi perekonomian global.",
+      "explanation": "Tanda hubung digunakan untuk merangkaikan unsur yang berbeda, yaitu di antara huruf kapital dan nonkapital serta di antara huruf dan angka.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Kejadian kebakaran hutan dan lahan di seluruh Indonesia mencapai 1.130 kasus selama satu dekade terakhir.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Kejadian kebakaran hutan dan lahan di seluruh Indonesia mencapai 1.130 kasus selama satu dekade terakhir.",
+      "explanation": "Tanda titik digunakan untuk memisahkan bilangan ribuan atau kelipatannya yang menunjukkan jumlah.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Letusan gunung berapi modern tidak ada artinya dibanding dengan letusan Toba yang menyebarkan abu sejauh 9000 km hingga selatan Afrika.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Letusan gunung berapi modern tidak ada artinya dibanding dengan letusan Toba yang menyebarkan abu sejauh 9<span>.</span>000 km hingga selatan Afrika.",
+      "explanation": "Tanda titik dipakai untuk memisahkan bilangan ribuan atau kelipatannya yang menunjukkan jumlah.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Pada penelitian ini, para peneliti menganalisis 42 simulasi model iklim global.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Pada penelitian ini, para peneliti menganalisis 42 simulasi model iklim global.",
+      "explanation": "Tanda koma dapat digunakan di belakang keterangan yang terdapat pada awal kalimat untuk menghindari salah pengertian.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Tujuan tes skolastik adalah mengukur kemampuan logika, menganalisis dan memahami bacaan.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Tujuan tes skolastik adalah mengukur kemampuan logika, menganalisis<span>,</span> dan memahami bacaan.",
+      "explanation": "Tanda koma digunakan dalam unsur perincian yang lebih dari 2 unsur sebelum kata \"dan/atau\".",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Dirinya membutuhkan peralatan lukis: cat air, kuas, dan kanvas.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Dirinya membutuhkan peralatan lukis: cat air, kuas, dan kanvas.",
+      "explanation": "Tanda titik dua digunakan pada akhir suatu pernyataan lengkap yang langsung diikuti perincian atau penjelasan.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Penghasilan Pulau Bali berasal dari sektor pariwisata, sedangkan Jawa Barat berasal dari sektor pertanian.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Penghasilan Pulau Bali berasal dari sektor pariwisata, sedangkan Jawa Barat berasal dari sektor pertanian.",
+      "explanation": "Tanda koma digunakan sebelum kata penghubung, seperti <i>tetapi, melainkan,</i> dan <i>sedangkan,</i> dalam kalimat majemuk pertentangan.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Agar pengguna mengetahui etika dunia digital, sejak kecil para siswa harus sudah dikenalkan dengan lingkungan digital.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Agar pengguna mengetahui etika dunia digital, sejak kecil para siswa harus sudah dikenalkan dengan lingkungan digital.",
+      "explanation": "Tanda koma digunakan untuk memisahkan anak kalimat yang mendahului induk kalimat.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Surat ini dikirimkan a/n Prof. Inaricho Hermawan.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Surat ini dikirimkan <span>a.n.</span> Prof. Inaricho Hermawan.",
+      "explanation": "Penulisan singkatan atas nama yang tepat adalah a.n. bukan a/n.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Presiden direncanakan akan membuka acara pada pukul 18.30 WITA.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Presiden direncanakan akan membuka acara pada pukul 18.30 WITA.",
+      "explanation": "Tanda titik digunakan untuk memisahkan angka jam, menit, dan detik yang menunjukkan waktu atau jangka waktu.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Desa itu berpenduduk 27000 jiwa.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Desa itu berpenduduk 27<span>.</span>000 jiwa.",
+      "explanation": "Tanda titik dipakai untuk memisahkan bilangan ribuan atau kelipatannya yang menunjukkan jumlah.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Setelah masuk ke ruang operasi, dokter akan menggunakan sinar X untuk mengetahui permasalahan organ bagian dalam.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Setelah masuk ke ruang operasi, dokter akan menggunakan sinar<span>-</span>X untuk mengetahui permasalahan organ bagian dalam.",
+      "explanation": "Tanda hubung digunakan untuk memisahkan kata dengan unsur yang didahului huruf kapital.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Penyusunan RKA (Rencana Kegiatan Anggaran) dilakukan akhir tahun ini.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Penyusunan RKA (Rencana Kegiatan Anggaran) dilakukan akhir tahun ini.",
+      "explanation": "Tanda kurung digunakan untuk mengapit keterangan tambahan, seperti singkatan atau padanan kata asing.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Saya mendapatkan <i>feed-back</i> 'balikan' dari mentor di kelas.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Saya mendapatkan <i>feed-back</i> 'balikan' dari mentor di kelas.",
+      "explanation": "Tanda petik tunggal digunakan untuk mengapit makna, padanan, atau penjelasan kata atau ungkapan.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Kajian batuan ini [lihat bab 5 pertemuan sebelumnya] merupakan salah satu kajian yang masih jarang di Indonesia.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Kajian batuan ini [lihat bab 5 pertemuan sebelumnya] merupakan salah satu kajian yang masih jarang di Indonesia.",
+      "explanation": "Tanda kurung siku digunakan untuk mengapit keterangan dalam kalimat penjelas yang terdapat dalam tanda kurung.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Surat ini perlu dikirimkan ke Jalan Ganesha 10, Kecamatan Coblong, Kota Bandung, Jawa Barat 40132.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Surat ini perlu dikirimkan ke Jalan Ganesha 10, Kecamatan Coblong, Kota Bandung, Jawa Barat 40132.",
+      "explanation": "Pemakaian tanda baca benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Hari sudah malam; tugas makalah belum dapat diselesaikan.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Hari sudah malam; tugas makalah belum dapat diselesaikan.",
+      "explanation": "Tanda titik koma dapat digunakan sebagai pengganti kata penghubung untuk memisahkan kalimat setara di dalam kalimat majemuk.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Rapat ini memutuskan, bahwa Ir. Donny menjadi Ketua Satgas Pencegahan Covid-19 Indonesia.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Rapat ini <span>memutuskan bahwa</span> Ir. Donny menjadi Ketua Satgas Pencegahan Covid-19 Indonesia.",
+      "explanation": "Tanda koma tidak digunakan dalam kalimat majemuk bila anak kalimat mengikuti induk kalimat.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Direktur perusahaan tersebut akhirnya dipanggil polisi karena mem-PHK-kan karyawannya secara sepihak.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Direktur perusahaan tersebut akhirnya dipanggil polisi karena mem-PHK-kan karyawannya secara sepihak.",
+      "explanation": "Tanda hubung digunakan untuk merangkaikan unsur yang berbeda, yaitu di antara huruf kapital dan nonkapital serta di antara huruf dan angka.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Perkembangan astronomi sekarang-penemuan lubang hitam, keberangkatan ke Mars, terakhir keterlibatan perusahaan swasta ke luar angkasa-membuat masyarakat tertarik untuk menelisik lebih dalam soal luar angkasa.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Perkembangan astronomi sekarang-penemuan lubang hitam, keberangkatan ke Mars, terakhir keterlibatan perusahaan swasta ke luar angkasa-membuat masyarakat tertarik untuk menelisik lebih dalam soal luar angkasa.",
+      "explanation": "Pemakaian tanda baca benar.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Sejak tiba di Pulau Samosir (sebuah pulau di tengah Danau Toba) peneliti mulai mengumpulkan batuan dari masa lalu.",
+      "answers": ["Benar", "Salah"],
+      "correct": "Benar",
+      "correct_sentence": "Sejak tiba di Pulau Samosir (sebuah pulau di tengah Danau Toba) peneliti mulai mengumpulkan batuan dari masa lalu.",
+      "explanation": "Tanda kurung digunakan untuk mengapit keterangan atau penjelasan yang bukan bagian utama kalimat.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "PT. Sehat Bahagia",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "<span>PT</span> Sehat Bahagia",
+      "explanation": "Singkatan yang terdiri atas huruf awal setiap kata yang bukan nama diri ditulis dengan huruf kapital tanpa tanda titik.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "NIM. 13289100",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "<span>NIM</span> 13289100",
+      "explanation": "Tanda titik digunakan pada penyingkatan nama orang, gelar, jabatan, atau pangkat, sedangkan NIM bukan singkatan-singkatan di atas.",
+      "poin": 10
+    }
+  },
+  {
+    "type": "quiz-tf",
+    "title": "Pemakaian Tanda Baca",
+    "content": {
+      "question": "Benar atau salah pemakaian tanda baca berikut.",
+      "sentence": "Yusep Rosmansyah, S.T, M.Sc, Ph.D",
+      "answers": ["Benar", "Salah"],
+      "correct": "Salah",
+      "correct_sentence": "Yusep Rosmansyah<span>, S.T., M.Sc., Ph.D.</span>",
+      "explanation": "Gelar yang terdiri atas 2 huruf dipisahkan dan diakhiri dengan tanda titik.",
+      "poin": 10
+    }
+  }
+]

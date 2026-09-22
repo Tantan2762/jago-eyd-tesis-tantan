@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 38 38" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:1.5;">
+    <g transform="matrix(1,0,0,1,-1076,-2633)">
+        <g transform="matrix(0.105223,0,0,0.105223,962.747,2355.93)">
+            <rect id="avatar_2" x="1076.32" y="2633.15" width="361.138" height="361.138" style="fill:none;"/>
+            <clipPath id="_clip1">
+                <rect id="avatar_21" serif:id="avatar_2" x="1076.32" y="2633.15" width="361.138" height="361.138"/>
+            </clipPath>
+            <g clip-path="url(#_clip1)">
+                <g transform="matrix(0.661213,0,0,0.661213,564.537,2291.56)">
+                    <g id="helm">
+                        <g id="telinga-kiri" serif:id="telinga kiri" transform="matrix(1,0,0,1.02299,-19,-21.4802)">
+                            <ellipse cx="857.5" cy="791" rx="64.5" ry="87" style="fill:rgb(254,213,161);"/>
+                        </g>
+                        <g id="telinga-kanan" serif:id="telinga kanan" transform="matrix(1,0,0,1.02299,397.426,-21.4802)">
+                            <ellipse cx="857.5" cy="791" rx="64.5" ry="87" style="fill:rgb(254,213,161);"/>
+                        </g>
+                        <g id="helm1" serif:id="helm" transform="matrix(0.794783,0,0,0.794783,241.077,203.552)">
+                            <circle cx="1011.5" cy="737.5" r="287.5" style="fill:rgb(81,224,224);"/>
+                        </g>
+                        <g id="helm2" serif:id="helm" transform="matrix(0.627826,0,0,0.627826,409.954,346.682)">
+                            <circle cx="1011.5" cy="737.5" r="287.5" style="fill:white;"/>
+                        </g>
+                    </g>
+                    <g id="wajah" transform="matrix(0.57913,0,0,0.57913,459.21,382.595)">
+                        <circle cx="1011.5" cy="737.5" r="287.5" style="fill:rgb(255,211,183);"/>
+                        <clipPath id="_clip2">
+                            <circle cx="1011.5" cy="737.5" r="287.5"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip2)">
+                            <g id="hidung" transform="matrix(1.10511,0,0,1.72673,-137.751,-653.73)">
+                                <path d="M1055,837C1055,837 1055,837 1055,837C1054.92,837 1036.49,837 1031.33,837C1030.21,837.002 1029.23,837.47 1028.91,838.152C1028.59,838.835 1029,839.573 1029.92,839.971C1030,839.895 1030,839.895 1030,839.895C1030.19,840.034 1030.46,840.113 1030.75,840.113C1034.92,842 1054.92,842 1055,842C1055.02,841.998 1055.03,841.996 1055.05,841.994C1055,841.033 1055,837 1055,837Z" style="fill:rgb(255,162,150);"/>
+                            </g>
+                            <g id="mata-kiri" serif:id="mata kiri" transform="matrix(1.82266,0,0,1.82266,-888.187,-742.401)">
+                                <circle cx="975" cy="811" r="18" style="fill:rgb(113,102,99);"/>
+                            </g>
+                            <g id="mata-kanan" serif:id="mata kanan" transform="matrix(1.82266,0,0,1.82266,-639.448,-742.401)">
+                                <circle cx="975" cy="811" r="18" style="fill:rgb(113,102,99);"/>
+                            </g>
+                            <g id="mulut" transform="matrix(1.72673,0,0,1.72673,-792.929,-555.307)">
+                                <path d="M1025,808.704C1025.42,837.422 1068.27,837.425 1068.27,808.704" style="fill:none;stroke:rgb(113,102,99);stroke-width:11.98px;"/>
+                            </g>
+                            <g transform="matrix(1.72673,0,0,1.72673,-792.929,-660.637)">
+                                <path d="M1027,603C1007,615.667 765.76,807.245 1000,976.204C1017.87,989.096 814.456,1010.55 807,798.704C802.133,660.41 1070.88,575.213 1027,603Z" style="fill:rgb(243,196,166);"/>
+                            </g>
+                            <g transform="matrix(-1.72673,0,0,1.72673,2817.27,-660.637)">
+                                <path d="M1027,603C1007,615.667 765.76,807.245 1000,976.204C1017.87,989.096 814.456,1010.55 807,798.704C802.133,660.41 1070.88,575.213 1027,603Z" style="fill:rgb(243,196,166);"/>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

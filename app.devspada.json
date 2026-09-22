@@ -1,0 +1,94 @@
+{
+  "expo": {
+    "name": "Jago EYD",
+    "description": "Belajar Ejaan Bahasa Indonesia Lebih Menyenangkan!",
+    "slug": "jago-puebi",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "jagopuebi",
+    "icon": "./assets/icon.png",
+    "androidStatusBar": {
+      "barStyle": "light-content"
+    },
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.jagopuebi.couchdb",
+      "googleServicesFile": "./GoogleService-Info.plist",
+      "buildNumber": "1.0.0"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon-2.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "userInterfaceStyle": "light",
+      "package": "com.jagopuebi.couchdb",
+      "googleServicesFile": "./google-services.json",
+      "jsEngine": "hermes",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "data": [
+            {
+              "scheme": "https",
+              "host": "*.kuis.us",
+              "pathPrefix": "/play"
+            },
+            {
+              "scheme": "https",
+              "host": "kuis.us",
+              "pathPrefix": "/play"
+            }
+          ],
+          "category": [
+            "BROWSABLE",
+            "DEFAULT"
+          ]
+        }
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "@react-native-firebase/app",
+      "@react-native-firebase/perf",
+      "@react-native-firebase/crashlytics",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static"
+          },
+          "android": {
+            "firebaseBomVersion": "32.3.1"
+          }
+        }
+      ]
+    ],
+    "extra": {
+      "edunexCourseId": 49454,
+      "edunexClassId": 44465,
+      "edunexCourseToken": "ISEUX8",
+      "baseURL": "https://api-edunex.cognisia.id/",
+      "ssoEdunexURL": "https://sso-edunex.itb.ac.id/?redirect=false",
+      "baseURLEdunex": "https://api-edunex.itb.ac.id/",
+      "eas": {
+        "projectId": "6e04d5c2-8234-494a-b4e6-66693818ebbf"
+      }
+    },
+    "owner": "winnerlab"
+  }
+}

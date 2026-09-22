@@ -1,0 +1,689 @@
+[
+  {
+    "id": "172594",
+    "title": "Bagian 1 : Ejaan",
+    "description": "<p>Aturan untuk menggambarkan cara menulis kata dalam suatu bahasa</p>",
+    "icon": "IconModuleOneSvg",
+    "color": "#814DE5",
+    "data": [
+      {
+        "id": "74130",
+        "submodul": "Pemakaian Huruf Kapital dan Huruf Miring",
+        "list": [
+          {
+            "id": "356052",
+            "subtitle": "Baca Dokumen",
+            "icon": "IconActivitiesOneSvg",
+            "type": "text",
+            "content": "<h2><strong>Huruf Kapital</strong></h2><h4><strong>Huruf kapital digunakan sebagai huruf pertama awal kalimat</strong></h4><p><strong>Misalnya :</strong></p><ul><li>Apa maksudnya?</li><li>Tolong ambilkan buku itu!</li><li>Kita harus bekerja keras.</li><li>Pekerjaan itu akan selesai dalam 1 jam</li></ul><p>&nbsp;</p><h4><strong>Huruf kapital digunakan sebagai huruf pertama unsur nama orang, termasuk julukan</strong></h4><p><strong>Misalnya :</strong></p><ul><li>Amir Hamzah</li><li>Dewi Sartika</li><li>André-Marie Ampère</li><li>James Watt</li><li>Mujair</li><li>Rudolf Diesel</li><li>Bapak Koperasi</li><li>Jenderal Kancil</li></ul>"
+          },
+          {
+            "id": "356053",
+            "subtitle": "Nonton Video",
+            "icon": "IconActivitiesTwoSvg",
+            "type": "video",
+            "content": "https://www.youtube.com/embed/378L2rjKCBc"
+          },
+          {
+            "id": "11488",
+            "subtitle": "Mulai",
+            "icon": "IconActivitiesThreeSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11488"
+          },
+          {
+            "id": "11489",
+            "subtitle": "Menyelam",
+            "icon": "IconActivitiesFourSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11489"
+          },
+          {
+            "id": "11516",
+            "subtitle": "Bonus",
+            "icon": "IconActivitiesFiveSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11516"
+          },
+          {
+            "id": "11517",
+            "subtitle": "Tes Kemampuan",
+            "icon": "IconActivitiesSixSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11517"
+          }
+        ]
+      },
+      {
+        "id": "74131",
+        "submodul": "Penulisan Kata",
+        "list": [
+          {
+            "id": "356761",
+            "subtitle": "Baca Dokumen",
+            "icon": "IconActivitiesOneSvg",
+            "type": "text",
+            "content": "<h2><strong>Kata Dasar</strong></h2><h4><strong>Kata dasar ditulis secara mandiri.</strong></h4><p style=\"text-align:justify;\"><strong>Misalnya:</strong></p><ul><li>kantor</li><li>pergi</li><li>ramai</li><li>sangat</li></ul>"
+          },
+          {
+            "id": "356764",
+            "subtitle": "Nonton Video",
+            "icon": "IconActivitiesTwoSvg",
+            "type": "video",
+            "content": "https://www.youtube.com/embed/NUDRPfXG8KE"
+          },
+          {
+            "id": "11520",
+            "subtitle": "Mulai",
+            "icon": "IconActivitiesThreeSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11520"
+          },
+          {
+            "id": "11521",
+            "subtitle": "Menyelam",
+            "icon": "IconActivitiesFourSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11521"
+          },
+          {
+            "id": "11522",
+            "subtitle": "Bonus",
+            "icon": "IconActivitiesFiveSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11522"
+          },
+          {
+            "id": "11523",
+            "subtitle": "Tes Kemampuan",
+            "icon": "IconActivitiesSixSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11523"
+          }
+        ]
+      },
+      {
+        "id": "74132",
+        "submodul": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+        "list": [
+          {
+            "id": "356767",
+            "subtitle": "Baca Dokumen",
+            "icon": "IconActivitiesOneSvg",
+            "type": "text",
+            "content": "<p>Baca Dokumen</p>"
+          },
+          {
+            "id": "356768",
+            "subtitle": "Nonton Video",
+            "icon": "IconActivitiesTwoSvg",
+            "type": "video",
+            "content": "https://www.youtube.com/embed/NUDRPfXG8KE"
+          },
+          {
+            "id": "11528",
+            "subtitle": "Mulai",
+            "icon": "IconActivitiesThreeSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11528"
+          },
+          {
+            "id": "11529",
+            "subtitle": "Menyelam",
+            "icon": "IconActivitiesFourSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11529"
+          },
+          {
+            "id": "11530",
+            "subtitle": "Bonus",
+            "icon": "IconActivitiesFiveSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11530"
+          },
+          {
+            "id": "11531",
+            "subtitle": "Tes Kemampuan",
+            "icon": "IconActivitiesSixSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11531"
+          }
+        ]
+      },
+      {
+        "id": "74133",
+        "submodul": "Pemakaian Tanda Baca",
+        "list": [
+          {
+            "id": "356765",
+            "subtitle": "Baca Dokumen",
+            "icon": "IconActivitiesOneSvg",
+            "type": "text",
+            "content": "<p>Baca Dokumen</p>"
+          },
+          {
+            "id": "356766",
+            "subtitle": "Nonton Video",
+            "icon": "IconActivitiesTwoSvg",
+            "type": "video",
+            "content": "https://www.youtube.com/embed/NUDRPfXG8KE"
+          },
+          {
+            "id": "11524",
+            "subtitle": "Mulai",
+            "icon": "IconActivitiesThreeSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11524"
+          },
+          {
+            "id": "11525",
+            "subtitle": "Menyelam",
+            "icon": "IconActivitiesFourSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11525"
+          },
+          {
+            "id": "11526",
+            "subtitle": "Bonus",
+            "icon": "IconActivitiesFiveSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11526"
+          },
+          {
+            "id": "11527",
+            "subtitle": "Tes Kemampuan",
+            "icon": "IconActivitiesSixSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11527"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "172595",
+    "title": "Bagian 2 : Tata Kata",
+    "description": "<p>Aturan untuk menggambarkan cara menulis kata dalam suatu bahasa 2</p>",
+    "icon": "IconModuleTwoSvg",
+    "color": "#FF6E87",
+    "data": [
+      {
+        "id": "74134",
+        "submodul": "Bentukan Kata",
+        "list": [
+          {
+            "id": "356769",
+            "subtitle": "Baca Dokumen",
+            "icon": "IconActivitiesOneSvg",
+            "type": "text",
+            "content": "<p>Baca Dokumen</p>"
+          },
+          {
+            "id": "356770",
+            "subtitle": "Nonton Video",
+            "icon": "IconActivitiesTwoSvg",
+            "type": "video",
+            "content": "https://www.youtube.com/embed/NUDRPfXG8KE"
+          },
+          {
+            "id": "11532",
+            "subtitle": "Mulai",
+            "icon": "IconActivitiesThreeSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11532"
+          },
+          {
+            "id": "11533",
+            "subtitle": "Menyelam",
+            "icon": "IconActivitiesFourSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11533"
+          },
+          {
+            "id": "11534",
+            "subtitle": "Bonus",
+            "icon": "IconActivitiesFiveSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11534"
+          },
+          {
+            "id": "11535",
+            "subtitle": "Tes Kemampuan",
+            "icon": "IconActivitiesSixSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11535"
+          }
+        ]
+      },
+      {
+        "id": "74135",
+        "submodul": "Pemakaian Bentukan Kata dalam Kalimat",
+        "list": [
+          {
+            "id": "356771",
+            "subtitle": "Baca Dokumen",
+            "icon": "IconActivitiesOneSvg",
+            "type": "text",
+            "content": "<p>Baca Dokumen</p>"
+          },
+          {
+            "id": "356772",
+            "subtitle": "Nonton Video",
+            "icon": "IconActivitiesTwoSvg",
+            "type": "video",
+            "content": "https://www.youtube.com/embed/NUDRPfXG8KE"
+          },
+          {
+            "id": "11536",
+            "subtitle": "Mulai",
+            "icon": "IconActivitiesThreeSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11536"
+          },
+          {
+            "id": "11537",
+            "subtitle": "Menyelam",
+            "icon": "IconActivitiesFourSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11537"
+          },
+          {
+            "id": "11538",
+            "subtitle": "Bonus",
+            "icon": "IconActivitiesFiveSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11538"
+          },
+          {
+            "id": "11539",
+            "subtitle": "Tes Kemampuan",
+            "icon": "IconActivitiesSixSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11539"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "172596",
+    "title": "Bagian 3 : Tata Kalimat",
+    "description": "<p>Aturan untuk menggambarkan cara menulis kata dalam suatu bahasa 3</p>",
+    "icon": "IconModuleThreeSvg",
+    "color": "#858494",
+    "data": [
+      {
+        "id": "74136",
+        "submodul": "Kalimat Yang Terpengaruh Struktur Bahasa Asing",
+        "list": [
+          {
+            "id": "356773",
+            "subtitle": "Baca Dokumen",
+            "icon": "IconActivitiesOneSvg",
+            "type": "text",
+            "content": "<p>Baca Dokumen</p>"
+          },
+          {
+            "id": "356774",
+            "subtitle": "Nonton Video",
+            "icon": "IconActivitiesTwoSvg",
+            "type": "video",
+            "content": "https://www.youtube.com/embed/NUDRPfXG8KE"
+          },
+          {
+            "id": "11540",
+            "subtitle": "Mulai",
+            "icon": "IconActivitiesThreeSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11540"
+          },
+          {
+            "id": "11541",
+            "subtitle": "Menyelam",
+            "icon": "IconActivitiesFourSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11541"
+          },
+          {
+            "id": "11542",
+            "subtitle": "Bonus",
+            "icon": "IconActivitiesFiveSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11542"
+          },
+          {
+            "id": "11543",
+            "subtitle": "Tes Kemampuan",
+            "icon": "IconActivitiesSixSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11543"
+          }
+        ]
+      },
+      {
+        "id": "74137",
+        "submodul": "Kalimat Yang Terpengaruh Struktur Bahasa Daerah ",
+        "list": [
+          {
+            "id": "356876",
+            "subtitle": "Baca Dokumen",
+            "icon": "IconActivitiesOneSvg",
+            "type": "text",
+            "content": "<p>Baca Dokumen</p>"
+          },
+          {
+            "id": "356877",
+            "subtitle": "Nonton Video",
+            "icon": "IconActivitiesTwoSvg",
+            "type": "video",
+            "content": "https://www.youtube.com/embed/NUDRPfXG8KE"
+          },
+          {
+            "id": "11546",
+            "subtitle": "Mulai",
+            "icon": "IconActivitiesThreeSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11546"
+          },
+          {
+            "id": "11547",
+            "subtitle": "Menyelam",
+            "icon": "IconActivitiesFourSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11547"
+          },
+          {
+            "id": "11548",
+            "subtitle": "Bonus",
+            "icon": "IconActivitiesFiveSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11548"
+          },
+          {
+            "id": "11549",
+            "subtitle": "Tes Kemampuan",
+            "icon": "IconActivitiesSixSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11549"
+          }
+        ]
+      },
+      {
+        "id": "74138",
+        "submodul": "Kalimat Taksa Atau Ambigu (Memiliki Makna Ganda)",
+        "list": [
+          {
+            "id": "356878",
+            "subtitle": "Baca Dokumen",
+            "icon": "IconActivitiesOneSvg",
+            "type": "text",
+            "content": "<p>Baca Dokumen</p>"
+          },
+          {
+            "id": "356879",
+            "subtitle": "Nonton Video",
+            "icon": "IconActivitiesTwoSvg",
+            "type": "video",
+            "content": "https://www.youtube.com/embed/NUDRPfXG8KE"
+          },
+          {
+            "id": "11550",
+            "subtitle": "Mulai",
+            "icon": "IconActivitiesThreeSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11550"
+          },
+          {
+            "id": "11551",
+            "subtitle": "Menyelam",
+            "icon": "IconActivitiesFourSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11551"
+          },
+          {
+            "id": "11552",
+            "subtitle": "Bonus",
+            "icon": "IconActivitiesFiveSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11552"
+          },
+          {
+            "id": "11553",
+            "subtitle": "Tes Kemampuan",
+            "icon": "IconActivitiesSixSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11553"
+          }
+        ]
+      },
+      {
+        "id": "74139",
+        "submodul": "Kalimat Rancu (Kacau)",
+        "list": [
+          {
+            "id": "356880",
+            "subtitle": "Baca Dokumen",
+            "icon": "IconActivitiesOneSvg",
+            "type": "text",
+            "content": "<p>Baca Dokumen</p>"
+          },
+          {
+            "id": "356881",
+            "subtitle": "Nonton Video",
+            "icon": "IconActivitiesTwoSvg",
+            "type": "video",
+            "content": "https://www.youtube.com/embed/NUDRPfXG8KE"
+          },
+          {
+            "id": "11554",
+            "subtitle": "Mulai",
+            "icon": "IconActivitiesThreeSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11554"
+          },
+          {
+            "id": "11555",
+            "subtitle": "Menyelam",
+            "icon": "IconActivitiesFourSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11555"
+          },
+          {
+            "id": "11556",
+            "subtitle": "Bonus",
+            "icon": "IconActivitiesFiveSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11556"
+          },
+          {
+            "id": "11557",
+            "subtitle": "Tes Kemampuan",
+            "icon": "IconActivitiesSixSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11557"
+          }
+        ]
+      },
+      {
+        "id": "74140",
+        "submodul": "Kalimat Nirlengkap",
+        "list": [
+          {
+            "id": "356882",
+            "subtitle": "Baca Dokumen",
+            "icon": "IconActivitiesOneSvg",
+            "type": "text",
+            "content": "<p>Baca Dokumen</p>"
+          },
+          {
+            "id": "356883",
+            "subtitle": "Nonton Video",
+            "icon": "IconActivitiesTwoSvg",
+            "type": "video",
+            "content": "https://www.youtube.com/embed/NUDRPfXG8KE"
+          },
+          {
+            "id": "11558",
+            "subtitle": "Mulai",
+            "icon": "IconActivitiesThreeSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11558"
+          },
+          {
+            "id": "11559",
+            "subtitle": "Menyelam",
+            "icon": "IconActivitiesFourSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11559"
+          },
+          {
+            "id": "11560",
+            "subtitle": "Bonus",
+            "icon": "IconActivitiesFiveSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11560"
+          },
+          {
+            "id": "11561",
+            "subtitle": "Tes Kemampuan",
+            "icon": "IconActivitiesSixSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11561"
+          }
+        ]
+      },
+      {
+        "id": "74141",
+        "submodul": "Kalimat Nirlogis",
+        "list": [
+          {
+            "id": "356884",
+            "subtitle": "Baca Dokumen",
+            "icon": "IconActivitiesOneSvg",
+            "type": "text",
+            "content": "<p>Baca Dokumen</p>"
+          },
+          {
+            "id": "356885",
+            "subtitle": "Nonton Video",
+            "icon": "IconActivitiesTwoSvg",
+            "type": "video",
+            "content": "https://www.youtube.com/embed/NUDRPfXG8KE"
+          },
+          {
+            "id": "11562",
+            "subtitle": "Mulai",
+            "icon": "IconActivitiesThreeSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11562"
+          },
+          {
+            "id": "11563",
+            "subtitle": "Menyelam",
+            "icon": "IconActivitiesFourSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11563"
+          },
+          {
+            "id": "11564",
+            "subtitle": "Bonus",
+            "icon": "IconActivitiesFiveSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11564"
+          },
+          {
+            "id": "11565",
+            "subtitle": "Tes Kemampuan",
+            "icon": "IconActivitiesSixSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11565"
+          }
+        ]
+      },
+      {
+        "id": "74142",
+        "submodul": "Kalimat Mubazir",
+        "list": [
+          {
+            "id": "356886",
+            "subtitle": "Baca Dokumen",
+            "icon": "IconActivitiesOneSvg",
+            "type": "text",
+            "content": "<p>Baca Dokumen</p>"
+          },
+          {
+            "id": "356887",
+            "subtitle": "Nonton Video",
+            "icon": "IconActivitiesTwoSvg",
+            "type": "video",
+            "content": "https://www.youtube.com/embed/NUDRPfXG8KE"
+          },
+          {
+            "id": "11566",
+            "subtitle": "Mulai",
+            "icon": "IconActivitiesThreeSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11566"
+          },
+          {
+            "id": "11567",
+            "subtitle": "Menyelam",
+            "icon": "IconActivitiesFourSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11567"
+          },
+          {
+            "id": "11568",
+            "subtitle": "Bonus",
+            "icon": "IconActivitiesFiveSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11568"
+          },
+          {
+            "id": "11569",
+            "subtitle": "Tes Kemampuan",
+            "icon": "IconActivitiesSixSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11569"
+          }
+        ]
+      },
+      {
+        "id": "74143",
+        "submodul": "Kalimat Paralel",
+        "list": [
+          {
+            "id": "356888",
+            "subtitle": "Baca Dokumen",
+            "icon": "IconActivitiesOneSvg",
+            "type": "text",
+            "content": "<p>Baca Dokumen</p>"
+          },
+          {
+            "id": "356889",
+            "subtitle": "Nonton Video",
+            "icon": "IconActivitiesTwoSvg",
+            "type": "video",
+            "content": "https://www.youtube.com/embed/NUDRPfXG8KE"
+          },
+          {
+            "id": "11570",
+            "subtitle": "Mulai",
+            "icon": "IconActivitiesThreeSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11570"
+          },
+          {
+            "id": "11571",
+            "subtitle": "Menyelam",
+            "icon": "IconActivitiesFourSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11571"
+          },
+          {
+            "id": "11572",
+            "subtitle": "Bonus",
+            "icon": "IconActivitiesFiveSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11572"
+          },
+          {
+            "id": "11573",
+            "subtitle": "Tes Kemampuan",
+            "icon": "IconActivitiesSixSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11573"
+          }
+        ]
+      },
+      {
+        "id": "74144",
+        "submodul": "Kalimat Terukur (Kuantitatif-Kualitatif)",
+        "list": [
+          {
+            "id": "356890",
+            "subtitle": "Baca Dokumen",
+            "icon": "IconActivitiesOneSvg",
+            "type": "text",
+            "content": "<p>Baca Dokumen</p>"
+          },
+          {
+            "id": "356891",
+            "subtitle": "Nonton Video",
+            "icon": "IconActivitiesTwoSvg",
+            "type": "video",
+            "content": "https://www.youtube.com/embed/NUDRPfXG8KE"
+          },
+          {
+            "id": "11574",
+            "subtitle": "Mulai",
+            "icon": "IconActivitiesThreeSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11574"
+          },
+          {
+            "id": "11575",
+            "subtitle": "Menyelam",
+            "icon": "IconActivitiesFourSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11575"
+          },
+          {
+            "id": "11576",
+            "subtitle": "Bonus",
+            "icon": "IconActivitiesFiveSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11576"
+          },
+          {
+            "id": "11577",
+            "subtitle": "Tes Kemampuan",
+            "icon": "IconActivitiesSixSvg",
+            "question_bank": "http://10.240.1.251:8000/api/v2/exams/11577"
+          }
+        ]
+      }
+    ]
+  }
+]

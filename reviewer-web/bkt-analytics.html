@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analytics BKT — Jago EYD</title>
+  <meta name="description" content="Dashboard Analytics BKT (Bayesian Knowledge Tracing) Jago EYD">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="stylesheet" href="/css/style.css?v=1.9">
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    .analytics-container { max-width: 1600px; margin: 0 auto; padding: 32px 40px; }
+    .table-container { background: white; border-radius: 18px; box-shadow: var(--shadow-sm); overflow: hidden; margin-top: 24px; }
+    table { width: 100%; border-collapse: collapse; text-align: left; }
+    th, td { padding: 14px 20px; border-bottom: 1px solid var(--grey-light); font-size: 14px; }
+    th { background: var(--bg); font-weight: 600; color: var(--text-muted); text-transform: uppercase; font-size: 12px; letter-spacing: 0.5px; }
+    tbody tr:hover { background-color: var(--primary-pale); }
+    .chart-card { background: white; border-radius: 18px; padding: 24px; box-shadow: var(--shadow-sm); }
+    .filters { display: flex; gap: 16px; margin-bottom: 24px; align-items: flex-end; }
+    .filter-group { display: flex; flex-direction: column; gap: 8px; }
+    .filter-group label { font-size: 13px; font-weight: 600; color: var(--text-muted); }
+    .filter-group select, .filter-group input { padding: 10px 16px; border: 1px solid #EBEBEB; border-radius: 8px; font-family: 'Inter', sans-serif; font-size: 14px; min-width: 200px; }
+    .btn-search { background: var(--primary); color: white; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 14px; transition: opacity 0.2s; }
+    .btn-search:hover { opacity: 0.9; }
+  </style>
+</head>
+<body>
+
+  <div class="app-layout" id="appLayout">
+    <aside class="app-sidebar">
+      <div class="sidebar-brand">
+        <img src="/icon.png" alt="Logo" class="sidebar-logo">
+        <div class="sidebar-title">Jago EYD</div>
+      </div>
+            <nav class="sidebar-nav">
+        <a href="/dashboard.html" class="nav-item">📝 <span>Review Soal</span></a>
+        <a href="/overall-analytics.html" class="nav-item">📊 <span>Analisis Umum</span></a>
+        <a href="/dda-analytics.html" class="nav-item">📈 <span>Analytics DDA</span></a>
+        <a href="/bkt-analytics.html" class="nav-item active">🧠 <span>Statistik BKT</span></a>
+        <a href="/user-dashboard.html" class="nav-item">👤 <span>Profil Siswa</span></a>
+        <a href="/generate.html" class="nav-item">⚙️ <span>Generator Tes</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <button class="btn-logout-sidebar" onclick="logout()">Keluar</button>
+      </div>
+    </aside>
+
+    <main class="app-main">
+      <header class="app-header">
+        <div class="app-header-left">
+          <button class="btn-toggle-sidebar" onclick="toggleSidebar()">☰</button>
+          <div class="app-header-title">Statistik BKT (Bayesian Knowledge Tracing)</div>
+        </div>
+        <div class="app-header-right">
+          <span class="app-header-user" id="welcomeText"></span>
+        </div>
+      </header>
+
+      <div id="loadingOverlay" class="loading-overlay">
+        <div class="spinner"></div>
+      </div>
+
+      <div class="analytics-container">
+        
+        <!-- Tab 1: Global Learning Curve -->
+        <div class="section-header" style="margin-bottom: 24px;">
+          <h2 class="section-title">Kurva Belajar Global (Rata-rata Kelas)</h2>
+          <span class="section-badge" id="globalStats">Memuat...</span>
+        </div>
+        
+        <div class="chart-card" style="margin-bottom: 40px;">
+          <h3 style="margin-bottom: 16px; font-size: 16px; color: var(--primary);">Probabilitas Penguasaan P(L) per Submodul</h3>
+          <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 16px;">
+            Grafik ini menunjukkan pergerakan nilai rata-rata P(L) seluruh siswa dari soal ke-1 hingga selesai. Idealnya, kurva akan naik seiring bertambahnya interaksi.
+          </p>
+          <div style="position: relative; height: 350px;">
+            <canvas id="globalBKTChart"></canvas>
+          </div>
+        </div>
+
+        <!-- Tab 2: Individual BKT Tracker -->
+        <div class="section-header" style="margin-bottom: 24px;">
+          <h2 class="section-title">Individual BKT Tracker</h2>
+          <span class="section-badge">Analisis Kasus</span>
+        </div>
+
+        <div class="chart-card">
+          <div class="filters">
+            <div class="filter-group">
+              <label for="submoduleSelect">Pilih Submodul</label>
+              <select id="submoduleSelect">
+                <option value="74130">1.1 Pemakaian Huruf (Kapital & Miring)</option>
+                <option value="74131">1.2 Penulisan Kata</option>
+                <option value="74132">1.3 Unsur Serapan</option>
+                <option value="74133">1.4 Tanda Baca</option>
+                <option value="74134">2.1 Pembentukan Kata</option>
+                <option value="74135">2.2 Pemakaian Kata dalam Kalimat</option>
+              </select>
+            </div>
+            <button class="btn-search" onclick="searchIndividualBKT()">Tampilkan Tren Semua Siswa</button>
+          </div>
+
+          <div id="individualChartContainer" style="display: none;">
+            <h3 style="margin-bottom: 16px; font-size: 16px; color: var(--primary);" id="individualChartTitle">Kurva Belajar Individu Siswa</h3>
+            <p style="font-size: 13px; color: var(--text-muted); margin-bottom: 16px;">Setiap garis mewakili perjalanan belajar BKT satu orang siswa (User ID) pada submodul ini.</p>
+            <div style="position: relative; height: 400px;">
+              <canvas id="individualBKTChart"></canvas>
+            </div>
+          </div>
+          <div id="individualEmptyState" style="padding: 40px 20px; text-align: center; color: var(--text-muted); background: var(--bg); border-radius: 8px; font-size: 14px;">
+            Klik tombol "Tampilkan Tren Semua Siswa" untuk merender kurva belajar masing-masing siswa di submodul yang dipilih.
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Firebase Web SDK (compat version) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+  <script src="/js/firebase-init.js?v=2.6"></script>
+  <script src="/js/auth.js?v=2.6"></script>
+  <script src="/js/bkt-analytics.js?v=1.0"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+node_modules/
+.expo/
+npm-debug.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+/android
+
+# macOS
+.DS_Store
+
+*.apk
+*.aab
+
+.yarn/cache/
+
+hasipenelitian/
+
+%ProgramData%
+
+android/
+get_leaderboard.mjs
+# Firebase
+.firebase/
+.firebase
+
+# Scratch scripts and data files
+*.xlsx
+export_users_to_excel.mjs
+check_solotech.mjs
+fuzzy_match.mjs
+leaderboard_per_kampus.mjs
+kode_mermaid.txt

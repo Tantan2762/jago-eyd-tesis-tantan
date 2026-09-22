@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Siswa — Jago EYD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="/favicon.png">
+  <link rel="stylesheet" href="/css/style.css?v=1.9">
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    .analytics-container { max-width: 1600px; margin: 0 auto; padding: 32px 40px; }
+    .chart-card { background: white; border-radius: 18px; padding: 24px; box-shadow: var(--shadow-sm); margin-bottom: 24px; }
+    .filters { display: flex; gap: 16px; margin-bottom: 24px; align-items: flex-end; }
+    .filter-group { display: flex; flex-direction: column; gap: 8px; }
+    .filter-group label { font-size: 13px; font-weight: 600; color: var(--text-muted); }
+    .filter-group input { padding: 10px 16px; border: 1px solid #EBEBEB; border-radius: 8px; font-family: 'Inter', sans-serif; font-size: 14px; min-width: 250px; }
+    .btn-search { background: var(--primary); color: white; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 14px; transition: opacity 0.2s; }
+    .btn-search:hover { opacity: 0.9; }
+    
+    .profile-header { display: flex; gap: 24px; align-items: center; margin-bottom: 32px; padding: 24px; background: linear-gradient(135deg, #f8f9ff 0%, #ffffff 100%); border-radius: 18px; border: 1px solid #e0e6ed; }
+    .profile-avatar { width: 80px; height: 80px; background: var(--primary-pale); border-radius: 40px; display: flex; align-items: center; justify-content: center; font-size: 32px; font-weight: bold; color: var(--primary); }
+    .profile-info h3 { margin: 0 0 8px 0; font-size: 24px; color: var(--text); }
+    .profile-info p { margin: 0 0 4px 0; font-size: 14px; color: var(--text-muted); }
+    
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 24px; }
+    .metric-box { background: #f8f9fa; padding: 16px; border-radius: 12px; text-align: center; border: 1px solid #eee; }
+    .metric-value { font-size: 28px; font-weight: 800; color: var(--primary); margin-bottom: 4px; }
+    .metric-label { font-size: 12px; color: var(--text-muted); font-weight: 600; text-transform: uppercase; }
+    
+    .ngain-table { width: 100%; border-collapse: collapse; text-align: left; }
+    .ngain-table th, .ngain-table td { padding: 12px 16px; border-bottom: 1px solid var(--grey-light); font-size: 14px; }
+    .ngain-table th { background: var(--bg); font-weight: 600; color: var(--text-muted); font-size: 12px; }
+    .ngain-badge { display: inline-block; padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: 600; }
+    .ngain-tinggi { background: #E8F5E9; color: #2E7D32; }
+    .ngain-sedang { background: #FFF8E1; color: #F57F17; }
+    .ngain-rendah { background: #FFEBEE; color: #C62828; }
+  </style>
+</head>
+<body>
+
+  <div class="app-layout" id="appLayout">
+    <aside class="app-sidebar">
+      <div class="sidebar-brand">
+        <img src="/icon.png" alt="Logo" class="sidebar-logo">
+        <div class="sidebar-title">Jago EYD</div>
+      </div>
+            <nav class="sidebar-nav">
+        <a href="/dashboard.html" class="nav-item">📝 <span>Review Soal</span></a>
+        <a href="/overall-analytics.html" class="nav-item">📊 <span>Analisis Umum</span></a>
+        <a href="/dda-analytics.html" class="nav-item">📈 <span>Analytics DDA</span></a>
+        <a href="/bkt-analytics.html" class="nav-item">🧠 <span>Statistik BKT</span></a>
+        <a href="/user-dashboard.html" class="nav-item active">👤 <span>Profil Siswa</span></a>
+        <a href="/generate.html" class="nav-item">⚙️ <span>Generator Tes</span></a>
+      </nav>
+      <div class="sidebar-footer">
+        <button class="btn-logout-sidebar" onclick="logout()">Keluar</button>
+      </div>
+    </aside>
+
+    <main class="app-main">
+      <header class="app-header">
+        <div class="app-header-left">
+          <button class="btn-toggle-sidebar" onclick="toggleSidebar()">☰</button>
+          <div class="app-header-title">Profil Siswa & Analisis Kasus</div>
+        </div>
+        <div class="app-header-right">
+          <span class="app-header-user" id="welcomeText"></span>
+        </div>
+      </header>
+
+      <div id="loadingOverlay" class="loading-overlay" style="display: none;">
+        <div class="spinner"></div>
+      </div>
+
+      <div class="analytics-container">
+        
+        <div class="chart-card">
+          <div class="filters">
+            <div class="filter-group" style="flex: 1;">
+              <label for="userSearchInput">Cari Siswa (Ketik Nama / Email)</label>
+              <input type="text" id="userSearchInput" list="userDatalist" placeholder="Memuat daftar siswa..." disabled oninput="handleUserSelection()" autocomplete="off" />
+              <datalist id="userDatalist"></datalist>
+              <input type="hidden" id="userIdInput" />
+            </div>
+            <button class="btn-search" id="btnSearch" onclick="loadUserProfile()">Analisis Profil</button>
+          </div>
+        </div>
+
+        <div id="emptyState" style="padding: 60px 20px; text-align: center; color: var(--text-muted); background: white; border-radius: 18px; font-size: 15px; box-shadow: var(--shadow-sm);">
+          Masukkan User ID untuk melihat rapor lengkap N-Gain, Radar Penguasaan BKT, dan interaksi DDA siswa.
+        </div>
+
+        <div id="profileContent" style="display: none;">
+          
+          <!-- Header Profil -->
+          <div class="profile-header">
+            <div class="profile-avatar" id="profAvatar">U</div>
+            <div class="profile-info">
+              <h3 id="profName">-</h3>
+              <p>Email: <strong id="profEmail">-</strong></p>
+              <p>User ID: <span id="profId" style="font-family: monospace;">-</span></p>
+              <p>Waktu Belajar: <strong id="profTime">-</strong></p>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <!-- Radar Chart BKT -->
+            <div class="chart-card">
+              <h3 style="margin-bottom: 8px; font-size: 16px; color: var(--primary);">Jaring Penguasaan (Mastery Level BKT)</h3>
+              <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 16px;">Probabilitas penguasaan P(L) terkini pada tiap submodul.</p>
+              <div style="position: relative; height: 280px; display: flex; justify-content: center;">
+                <canvas id="radarChart"></canvas>
+              </div>
+            </div>
+
+            <!-- Distribusi Flow Zone -->
+            <div class="chart-card">
+              <h3 style="margin-bottom: 8px; font-size: 16px; color: var(--primary);">Distribusi Kondisi Psikologis (Flow Theory)</h3>
+              <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 16px;">Frekuensi siswa berada di zona optimal (Flow), kebosanan (Boredom), atau kecemasan (Anxiety) selama beraktivitas.</p>
+              <div style="position: relative; height: 280px; display: flex; justify-content: center;">
+                <canvas id="ddaPieChart"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <!-- Rapor N-Gain -->
+          <div class="chart-card">
+            <h3 style="margin-bottom: 8px; font-size: 16px; color: var(--primary);">Rapor Evaluasi N-Gain (Pre-test vs Post-test)</h3>
+            <p style="font-size: 12px; color: var(--text-muted); margin-bottom: 16px;">Mengevaluasi peningkatan pemahaman siswa setelah menggunakan Jago EYD.</p>
+            <div style="overflow-x: auto;">
+              <table class="ngain-table">
+                <thead>
+                  <tr>
+                    <th>Kategori Tes</th>
+                    <th>Skor Pre-Test</th>
+                    <th>Skor Post-Test</th>
+                    <th>Nilai N-Gain</th>
+                    <th>Kategori Peningkatan</th>
+                  </tr>
+                </thead>
+                <tbody id="ngainTableBody">
+                  <!-- Injected via JS -->
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+  <script src="/js/firebase-init.js?v=2.6"></script>
+  <script src="/js/auth.js?v=2.6"></script>
+  <script src="/js/user-dashboard.js?v=1.0"></script>
+</body>
+</html>

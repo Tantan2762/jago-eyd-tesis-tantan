@@ -1,0 +1,79 @@
+{
+  "expo": {
+    "name": "Jago EYD",
+    "description": "Belajar Ejaan Bahasa Indonesia Lebih Menyenangkan!",
+    "slug": "jago-puebi-couchdb",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "jagopuebi",
+    "icon": "./assets/icon.png",
+    "androidStatusBar": {
+      "barStyle": "light-content"
+    },
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.jagopuebi.couchdb",
+      "googleServicesFile": "./GoogleService-Info.plist"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#FFFFFF"
+      },
+      "userInterfaceStyle": "light",
+      "package": "com.jagopuebi.couchdb",
+      "googleServicesFile": "./google-services.json",
+      "jsEngine": "hermes",
+      "intentFilters": [
+        {
+          "action": "VIEW",
+          "data": [
+            {
+              "scheme": "https",
+              "host": "*.kuis.us",
+              "pathPrefix": "/play"
+            },
+            {
+              "scheme": "https",
+              "host": "kuis.us",
+              "pathPrefix": "/play"
+            }
+          ],
+          "category": ["BROWSABLE", "DEFAULT"]
+        }
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "config": {
+        "firebase": {
+          "apiKey": "AIzaSyBNwIn3RkBm5L5GcDGAXuY1ZAsqgU7jEvM",
+          "authDomain": "puebi-dev.firebaseapp.com",
+          "projectId": "puebi-dev",
+          "storageBucket": "puebi-dev.appspot.com",
+          "messagingSenderId": "1043289716670",
+          "appId": "1:1043289716670:web:42790f1bc78873c5eeabef",
+          "measurementId": "G-J6ZZV0LZZN"
+        }
+      }
+    },
+    "plugins": [
+      "@react-native-firebase/app",
+      "@react-native-firebase/perf",
+      "@react-native-firebase/crashlytics"
+    ],
+    "extra": {
+      "baseURL": "https://api-dev-edunex.itb.ac.id/"
+    }
+  }
+}

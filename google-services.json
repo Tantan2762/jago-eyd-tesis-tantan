@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "1043289716670",
+    "project_id": "puebi-dev",
+    "storage_bucket": "puebi-dev.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043289716670:android:997a6ed77fc33c40eeabef",
+        "android_client_info": {
+          "package_name": "com.jagopuebi.couchdb"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1043289716670-vidk96rtbaiimtmekcoeqpbh9hoaitc9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAZKbwZhSZjLKoAw-SJy5RJiKtvC5lymU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1043289716670-mqgm3agc94ubq013roe484jssefh67k4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1043289716670-jopbec34b293r12i1n95qpc66bmbsief.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ydatech.jagopuebi"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043289716670:android:adee1680288d38faeeabef",
+        "android_client_info": {
+          "package_name": "com.ydatech.jagopuebi"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1043289716670-vidk96rtbaiimtmekcoeqpbh9hoaitc9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAZKbwZhSZjLKoAw-SJy5RJiKtvC5lymU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1043289716670-mqgm3agc94ubq013roe484jssefh67k4.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1043289716670-jopbec34b293r12i1n95qpc66bmbsief.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ydatech.jagopuebi"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

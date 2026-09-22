@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Sync Tes Awal & Akhir</title>
+  <style>
+    body { font-family: sans-serif; padding: 40px; text-align: center; }
+    button { padding: 12px 24px; font-size: 16px; background: #6366f1; color: white; border: none; border-radius: 8px; cursor: pointer; }
+    button:disabled { background: #9ca3af; }
+    #log { margin-top: 24px; text-align: left; background: #f3f4f6; padding: 16px; border-radius: 8px; font-family: monospace; white-space: pre-wrap; min-height: 200px; }
+  </style>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+  <script src="js/firebase-init.js"></script>
+</head>
+<body>
+  <h2>Sinkronisasi Format Baru ke Tes Awal & Akhir</h2>
+  <p>Halaman ini akan menyalin format <code>|</code> yang sudah kamu buat di modul asli ke dokumen Tes Awal (166628) dan Tes Akhir (166629) tanpa mengocok ulang susunan soal.</p>
+  <button id="btnSync">Mulai Sinkronisasi</button>
+  <div id="log">Status: Menunggu...</div>
+
+  <script>
+    const logEl = document.getElementById('log');
+    function log(msg) { logEl.innerText += '\n' + msg; }
+
+    document.getElementById('btnSync').addEventListener('click', async () => {
+      const btn = document.getElementById('btnSync');
+      btn.disabled = true;
+      log('Memeriksa autentikasi...');
+
+      firebase.auth().onAuthStateChanged(async (user) => {
+        if (!user) {
+          log('❌ Anda belum login. Silakan login di dashboard utama dulu.');
+          return;
+        }
+        log('✅ Autentikasi berhasil: ' + user.email);
+        
+        try {
+          // 1. Ambil semua soal dari submodul sumber (Bagian 3)
+          const sourceIds = ['74136', '74137', '74138', '74139', '74140', '74141', '74142', '74143', '74144'];
+          const sourceMap = {};
+          log('Mengunduh soal-soal asli...');
+          for (const sid of sourceIds) {
+            const doc = await db.collection('question_bank').doc(sid).get();
+            if (doc.exists && doc.data().soal) {
+              doc.data().soal.forEach(q => { sourceMap[q.id] = q; });
+            }
+          }
+          log('✅ Berhasil memuat ' + Object.keys(sourceMap).length + ' soal asli.');
+
+          // 2. Update dokumen target
+          const targetIds = ['166628', '166629'];
+          for (const tid of targetIds) {
+            log('\nMemproses dokumen ' + tid + '...');
+            const doc = await db.collection('question_bank').doc(tid).get();
+            if (!doc.exists || !doc.data().soal) {
+              log('⚠️ Dokumen ' + tid + ' kosong atau tidak ada.');
+              continue;
+            }
+
+            const oldSoal = doc.data().soal;
+            let updatedCount = 0;
+            const newSoal = oldSoal.map(q => {
+              if (sourceMap[q.id]) {
+                const sourceQ = sourceMap[q.id];
+                updatedCount++;
+                return {
+                  ...q, // pertahankan metadata generate (activity_id dll)
+                  content: sourceQ.content // timpa kontennya (word_pool, correct_sentence, dll)
+                };
+              }
+              return q;
+            });
+
+            await db.collection('question_bank').doc(tid).update({ soal: newSoal });
+            log('✅ Dokumen ' + tid + ' berhasil di-update. (' + updatedCount + ' soal disinkronkan)');
+          }
+
+          log('\n🎉 SINKRONISASI SELESAI!');
+          log('Format baru sudah diterapkan ke Tes Awal dan Akhir. Kamu boleh menutup halaman ini.');
+        } catch (e) {
+          log('❌ ERROR: ' + e.message);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

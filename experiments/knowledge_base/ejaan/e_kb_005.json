@@ -1,0 +1,256 @@
+[
+  {
+    "id": "E023",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Tanda Baca",
+    "topic": "Tanda Koma",
+    "rule": "Tanda koma digunakan di antara unsur-unsur dalam perincian berupa kata, frasa, atau bilangan.",
+    "explanation": "Tanda koma memisahkan unsur-unsur dalam perincian. Dalam contoh yang diakhiri kata hubung, tanda koma digunakan sebelum kata hubung tersebut.",
+    "examples": [
+      {
+        "correct": "Telepon seluler, komputer, atau internet bukan barang mewah lagi.",
+        "incorrect": "Telepon seluler, komputer atau internet bukan barang mewah lagi."
+      },
+      {
+        "correct": "Buku, majalah, dan jurnal termasuk sumber kepustakaan.",
+        "incorrect": "Buku, majalah dan jurnal termasuk sumber kepustakaan."
+      },
+      {
+        "correct": "Pelamar harus melengkapi berkas lamarannya dengan melampirkan (1) akta kelahiran, (2) ijazah terakhir, dan (3) surat keterangan kesehatan.",
+        "incorrect": "Pelamar harus melengkapi berkas lamarannya dengan melampirkan (1) akta kelahiran, (2) ijazah terakhir dan (3) surat keterangan kesehatan."
+      },
+      {
+        "correct": "Satu, dua, ... tiga!",
+        "incorrect": "Satu, dua ... tiga!"
+      }
+    ],
+    "source": {
+      "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V",
+      "section": "Pemakaian Tanda Baca - Tanda Koma dalam Perincian"
+    },
+    "retrieval_text": "Ejaan | Pemakaian Tanda Baca | Tanda Koma dalam Perincian. Tanda koma digunakan di antara unsur-unsur dalam perincian berupa kata, frasa, atau bilangan. Contoh: Telepon seluler, komputer, atau internet bukan barang mewah lagi. Buku, majalah, dan jurnal termasuk sumber kepustakaan. Dalam perincian, tanda koma memisahkan unsur-unsur dan dapat digunakan sebelum kata hubung pada unsur terakhir."
+  },
+  {
+    "id": "E024",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Tanda Baca",
+    "topic": "Tanda Kurung",
+    "rule": "Tanda kurung digunakan untuk mengapit keterangan tambahan, seperti singkatan atau padanan kata asing; keterangan atau penjelasan yang bukan bagian utama kalimat; kata yang keberadaannya di dalam teks dapat dimunculkan atau dihilangkan; serta huruf atau angka sebagai penanda perincian.",
+    "explanation": "Tanda kurung dapat mengapit informasi tambahan atau penjelasan yang bukan bagian utama kalimat, termasuk singkatan, padanan kata asing, keterangan yang dapat dihilangkan, dan penanda perincian.",
+    "examples": [
+      {
+        "correct": "Bahasa Indonesia mempunyai tes standar yang disebut Uji Kemahiran Berbahasa Indonesia (UKBI).",
+        "incorrect": "Bahasa Indonesia mempunyai tes standar yang disebut Uji Kemahiran Berbahasa Indonesia UKBI."
+      },
+      {
+        "correct": "Banyak pemengaruh (influencer) yang mendapat apresiasi karena konten yang membangun.",
+        "incorrect": "Banyak pemengaruh influencer yang mendapat apresiasi karena konten yang membangun."
+      },
+      {
+        "correct": "Puisi Tranggono yang berjudul \"Ubud\" (nama tempat yang terkenal di Bali) ditulis pada tahun 1962.",
+        "incorrect": "Puisi Tranggono yang berjudul \"Ubud\" 'nama tempat yang terkenal di Bali' ditulis pada tahun 1962."
+      },
+      {
+        "correct": "Keterangan itu (lihat Tabel 10) menunjukkan arus perkembangan baru pasar dalam negeri.",
+        "incorrect": "Keterangan itu 'lihat Tabel 10' menunjukkan arus perkembangan baru pasar dalam negeri."
+      },
+      {
+        "correct": "Dia berangkat ke kantor dengan (bus) Transjakarta.",
+        "incorrect": "Dia berangkat ke kantor dengan 'bus' Transjakarta."
+      },
+      {
+        "correct": "Pesepak bola kenamaan itu berasal dari (Kota) Padang.",
+        "incorrect": "Pesepak bola kenamaan itu berasal dari 'Kota' Padang."
+      },
+      {
+        "correct": "Faktor produksi menyangkut (a) bahan baku, (b) biaya produksi, dan (c) tenaga kerja.",
+        "incorrect": "Faktor produksi menyangkut 'a' bahan baku, 'b' biaya produksi, dan 'c' tenaga kerja."
+      },
+      {
+        "correct": "Pelamar harus melengkapi berkas lamarannya dengan melampirkan (1) daftar riwayat hidup, (2) ijazah terakhir, dan (3) surat keterangan kesehatan.",
+        "incorrect": "Pelamar harus melengkapi berkas lamarannya dengan melampirkan '1' daftar riwayat hidup, '2' ijazah terakhir, dan '3' surat keterangan kesehatan."
+      }
+    ],
+    "source": {
+      "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V",
+      "section": "Pemakaian Tanda Baca - Tanda Kurung"
+    },
+    "retrieval_text": "Ejaan | Pemakaian Tanda Baca | Tanda Kurung. Tanda kurung digunakan untuk mengapit keterangan tambahan seperti singkatan atau padanan kata asing, keterangan atau penjelasan yang bukan bagian utama kalimat, kata yang dapat dimunculkan atau dihilangkan, serta huruf atau angka sebagai penanda perincian. Contoh: Puisi Tranggono yang berjudul \"Ubud\" (nama tempat yang terkenal di Bali) ditulis pada tahun 1962. Keterangan itu (lihat Tabel 10) menunjukkan arus perkembangan baru pasar dalam negeri."
+  },
+  {
+    "id": "E025",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Tanda Baca",
+    "topic": "Tanda Petik Tunggal",
+    "rule": "Tanda petik tunggal digunakan untuk mengapit petikan yang terdapat dalam petikan lain serta untuk mengapit makna, padanan, atau penjelasan kata atau ungkapan.",
+    "explanation": "Tanda petik tunggal digunakan di dalam petikan lain, atau untuk menandai makna, padanan, maupun penjelasan suatu kata atau ungkapan.",
+    "examples": [
+      {
+        "correct": "Tanya dia, \"Kaudengar bunyi 'kring-kring' tadi?\"",
+        "incorrect": "Tanya dia, \"Kaudengar bunyi kring-kring tadi?\""
+      },
+      {
+        "correct": "\"Kudengar teriak anakku, 'Ibu, Bapak pulang!', dan rasa letihku lenyap seketika,\" ujar Pak Hamdan.",
+        "incorrect": "\"Kudengar teriak anakku, Ibu, Bapak pulang!, dan rasa letihku lenyap seketika,\" ujar Pak Hamdan."
+      },
+      {
+        "correct": "\"Kita bangga karena lagu 'Indonesia Raya' berkumandang di arena Asian Games,\" kata Ketua KONI.",
+        "incorrect": "\"Kita bangga karena lagu Indonesia Raya berkumandang di arena Asian Games,\" kata Ketua KONI."
+      },
+      {
+        "correct": "tergugat 'yang digugat'",
+        "incorrect": "tergugat yang digugat"
+      },
+      {
+        "correct": "retina 'dinding mata sebelah dalam'",
+        "incorrect": "retina dinding mata sebelah dalam"
+      },
+      {
+        "correct": "noken 'tas khas Papua'",
+        "incorrect": "noken tas khas Papua"
+      },
+      {
+        "correct": "self quarantine 'karantina mandiri'",
+        "incorrect": "self quarantine karantina mandiri"
+      },
+      {
+        "correct": "lockdown 'karantina wilayah'",
+        "incorrect": "lockdown karantina wilayah"
+      }
+    ],
+    "source": {
+      "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V",
+      "section": "Pemakaian Tanda Baca - Tanda Petik Tunggal"
+    },
+    "retrieval_text": "Ejaan | Pemakaian Tanda Baca | Tanda Petik Tunggal. Tanda petik tunggal digunakan untuk mengapit petikan yang terdapat dalam petikan lain. Tanda petik tunggal juga digunakan untuk mengapit makna, padanan, atau penjelasan kata atau ungkapan. Contoh: self quarantine 'karantina mandiri'; lockdown 'karantina wilayah'; tergugat 'yang digugat'."
+  },
+  {
+    "id": "E026",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Unsur Serapan",
+    "topic": "Penulisan Unsur Serapan Umum",
+    "rule": "Huruf śa, sin, dan ṣad (ث, س, dan ص Arab) menjadi s dalam penyerapan ke bahasa Indonesia.",
+    "explanation": "Dalam contoh penyerapan unsur dari bahasa Arab yang diberikan pada materi, huruf śa, sin, dan ṣad dialihkan menjadi huruf s dalam bahasa Indonesia.",
+    "examples": [
+      {
+        "correct": "asiri",
+        "incorrect": "atsiri"
+      },
+      {
+        "correct": "waris",
+        "incorrect": "warist"
+      },
+      {
+        "correct": "asas",
+        "incorrect": "azas"
+      },
+      {
+        "correct": "silsilah",
+        "incorrect": "zilzilah"
+      },
+      {
+        "correct": "khusus",
+        "incorrect": "kusus"
+      },
+      {
+        "correct": "sah",
+        "incorrect": "saḥḥ"
+      }
+    ],
+    "source": {
+      "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V",
+      "section": "Penulisan Unsur Serapan - Penulisan Unsur Serapan Umum"
+    },
+    "retrieval_text": "Ejaan | Penulisan Unsur Serapan | Penulisan Unsur Serapan Umum. Huruf śa, sin, dan ṣad dari bahasa Arab menjadi s dalam bahasa Indonesia. Contoh bentuk serapan yang dicantumkan: asiri, waris, asas, silsilah, khusus, dan sah."
+  },
+  {
+    "id": "E027",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Kata",
+    "topic": "Penulisan Gabungan Kata",
+    "rule": "Unsur gabungan kata, termasuk istilah khusus, ditulis terpisah.",
+    "explanation": "Gabungan kata ditulis sebagai dua kata yang terpisah, termasuk beberapa gabungan kata yang umum digunakan dan istilah khusus.",
+    "examples": [
+      {
+        "correct": "cendera mata",
+        "incorrect": "cenderamata"
+      },
+      {
+        "correct": "model linear",
+        "incorrect": "modellinear"
+      },
+      {
+        "correct": "duta besar",
+        "incorrect": "dutabesar"
+      },
+      {
+        "correct": "orang tua",
+        "incorrect": "orangtua"
+      },
+      {
+        "correct": "ibu kota",
+        "incorrect": "ibukota"
+      },
+      {
+        "correct": "rumah sakit",
+        "incorrect": "rumahsakit"
+      },
+      {
+        "correct": "kambing hitam",
+        "incorrect": "kambinghitam"
+      },
+      {
+        "correct": "segi empat",
+        "incorrect": "segiempat"
+      },
+      {
+        "correct": "mata acara",
+        "incorrect": "mataacara"
+      },
+      {
+        "correct": "simpang lima",
+        "incorrect": "simpanglima"
+      },
+      {
+        "correct": "meja tulis",
+        "incorrect": "mejatulis"
+      },
+      {
+        "correct": "wali kota",
+        "incorrect": "walikota"
+      }
+    ],
+    "source": {
+      "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V",
+      "section": "Penulisan Kata - Gabungan Kata"
+    },
+    "retrieval_text": "Ejaan | Penulisan Kata | Penulisan Gabungan Kata. Unsur gabungan kata, termasuk istilah khusus, ditulis terpisah. Contoh: cendera mata, model linear, duta besar, orang tua, ibu kota, rumah sakit, kambing hitam, segi empat, mata acara, simpang lima, meja tulis, dan wali kota."
+  },
+  {
+    "id": "E028",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Unsur Serapan",
+    "topic": "Penulisan Unsur Serapan Umum",
+    "rule": "Huruf wau (و Arab) yang tidak terletak pada akhir kata tetap ditulis dengan huruf w dalam bahasa Indonesia.",
+    "explanation": "Dalam penyesuaian unsur serapan dari bahasa Arab, huruf wau (و) yang tidak berada pada akhir kata tetap dilambangkan dengan huruf w. Contoh pada sumber mencakup jadwal, takwa, dan wujud.",
+    "examples": [
+      {
+        "correct": "jadwal",
+        "incorrect": "jadual"
+      },
+      {
+        "correct": "takwa",
+        "incorrect": "taqwa"
+      },
+      {
+        "correct": "wujud",
+        "incorrect": "wujuh"
+      }
+    ],
+    "source": {
+      "title": "Ejaan Bahasa Indonesia yang Disempurnakan (EYD) Edisi V",
+      "section": "Penulisan Unsur Serapan - Huruf wau (و Arab)"
+    },
+    "retrieval_text": "Ejaan | Penulisan Unsur Serapan | Penyesuaian huruf wau (و Arab). Huruf wau (و Arab) yang tidak terletak pada akhir kata tetap ditulis dengan huruf w dalam bahasa Indonesia. Contoh: jadwal (bukan jadual), takwa, dan wujud. Chunk ini relevan untuk pertanyaan tentang bentuk baku kata jadwal dan bentuk tidak baku jadual."
+  }
+]

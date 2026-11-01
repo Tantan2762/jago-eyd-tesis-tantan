@@ -1,0 +1,198 @@
+[
+  {
+    "index": 0,
+    "id": "E001",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Huruf",
+    "topic": "Huruf Kapital"
+  },
+  {
+    "index": 1,
+    "id": "E002",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Huruf",
+    "topic": "Huruf Kapital"
+  },
+  {
+    "index": 2,
+    "id": "E003",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Huruf",
+    "topic": "Huruf Kapital"
+  },
+  {
+    "index": 3,
+    "id": "E004",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Huruf",
+    "topic": "Huruf Kapital"
+  },
+  {
+    "index": 4,
+    "id": "E005",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Huruf",
+    "topic": "Huruf Miring"
+  },
+  {
+    "index": 5,
+    "id": "E006",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Huruf",
+    "topic": "Huruf Miring"
+  },
+  {
+    "index": 6,
+    "id": "E007",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Huruf",
+    "topic": "Huruf Miring"
+  },
+  {
+    "index": 7,
+    "id": "E008",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Huruf",
+    "topic": "Huruf Tebal"
+  },
+  {
+    "index": 8,
+    "id": "E009",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Huruf",
+    "topic": "Huruf Tebal"
+  },
+  {
+    "index": 9,
+    "id": "E010",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Kata",
+    "topic": "Penulisan Gabungan Kata"
+  },
+  {
+    "index": 10,
+    "id": "E011",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Kata",
+    "topic": "Penulisan Gabungan Kata"
+  },
+  {
+    "index": 11,
+    "id": "E012",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Kata",
+    "topic": "Penulisan Gabungan Kata"
+  },
+  {
+    "index": 12,
+    "id": "E013",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Kata",
+    "topic": "Penulisan Kata Depan"
+  },
+  {
+    "index": 13,
+    "id": "E014",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Kata",
+    "topic": "Penulisan Partikel"
+  },
+  {
+    "index": 14,
+    "id": "E015",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Kata",
+    "topic": "Penulisan Partikel"
+  },
+  {
+    "index": 15,
+    "id": "E016",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Unsur Serapan",
+    "topic": "Penyerapan Berdasarkan Pola Tulisan dan Lafal"
+  },
+  {
+    "index": 16,
+    "id": "E017",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Unsur Serapan",
+    "topic": "Acuan Bahasa Serapan (Bahasa Inggris)"
+  },
+  {
+    "index": 17,
+    "id": "E018",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Unsur Serapan",
+    "topic": "Penyerapan Utuh Utamanya Berakhiran -ation"
+  },
+  {
+    "index": 18,
+    "id": "E019",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Tanda Baca",
+    "topic": "Tanda Koma"
+  },
+  {
+    "index": 19,
+    "id": "E020",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Tanda Baca",
+    "topic": "Tanda Koma"
+  },
+  {
+    "index": 20,
+    "id": "E021",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Tanda Baca",
+    "topic": "Tanda Koma"
+  },
+  {
+    "index": 21,
+    "id": "E022",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Tanda Baca",
+    "topic": "Tanda Koma"
+  },
+  {
+    "index": 22,
+    "id": "E023",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Tanda Baca",
+    "topic": "Tanda Koma"
+  },
+  {
+    "index": 23,
+    "id": "E024",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Tanda Baca",
+    "topic": "Tanda Kurung"
+  },
+  {
+    "index": 24,
+    "id": "E025",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Tanda Baca",
+    "topic": "Tanda Petik Tunggal"
+  },
+  {
+    "index": 25,
+    "id": "E026",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Unsur Serapan",
+    "topic": "Penulisan Unsur Serapan Umum"
+  },
+  {
+    "index": 26,
+    "id": "E027",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Kata",
+    "topic": "Penulisan Gabungan Kata"
+  },
+  {
+    "index": 27,
+    "id": "E028",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Unsur Serapan",
+    "topic": "Penulisan Unsur Serapan Umum"
+  }
+]

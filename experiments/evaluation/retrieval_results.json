@@ -1,0 +1,722 @@
+[
+  {
+    "query_id": "pk_1_c1",
+    "query": "Identifikasilah kaidah ejaan berikut! Apakah penulisan 'di mana pun' harus dipisah? Pilihan jawaban: Benar | Salah",
+    "relevant_chunks": ["E013", "E014"],
+    "top_1": ["E014"],
+    "top_3": ["E014", "E011", "E013"],
+    "top_5": ["E014", "E011", "E013", "E012", "E027"],
+    "scores": [
+      0.8549313545227051, 0.8412659168243408, 0.8407506346702576,
+      0.8378466367721558, 0.8319337964057922
+    ]
+  },
+  {
+    "query_id": "hkm_1_c1",
+    "query": "Identifikasi penulisan yang benar! Bagaimanakah penulisan istilah asing yang belum diserap ke dalam bahasa Indonesia? Pilihan jawaban: Ditulis dengan huruf miring | Ditulis dengan huruf tegak biasa",
+    "relevant_chunks": ["E007"],
+    "top_1": ["E005"],
+    "top_3": ["E005", "E007", "E006"],
+    "top_5": ["E005", "E007", "E006", "E027", "E008"],
+    "scores": [
+      0.856803297996521, 0.8504163026809692, 0.8487637042999268,
+      0.8421918749809265, 0.8414632678031921
+    ]
+  },
+  {
+    "query_id": "us_3_c1",
+    "query": "Identifikasi penulisan yang benar! Bagaimanakah penulisan baku kata serapan dari istilah asing 'hypothesis'? Pilihan jawaban: Berakhiran '-is' (hipotesis) | Berakhiran '-a' (hipotesa)",
+    "relevant_chunks": ["E017"],
+    "top_1": ["E018"],
+    "top_3": ["E018", "E017", "E011"],
+    "top_5": ["E018", "E017", "E011", "E028", "E006"],
+    "scores": [
+      0.8656460642814636, 0.8600724935531616, 0.845727264881134,
+      0.8428411483764648, 0.840361475944519
+    ]
+  },
+  {
+    "query_id": "tb_1_c1",
+    "query": "Identifikasi penulisan yang benar! Bagaimanakah pemakaian tanda koma pada perincian tiga unsur atau lebih sebelum kata hubung 'dan'? Pilihan jawaban: Wajib dibubuhi tanda koma | Tidak perlu dibubuhi tanda koma",
+    "relevant_chunks": ["E023"],
+    "top_1": ["E023"],
+    "top_3": ["E023", "E019", "E021"],
+    "top_5": ["E023", "E019", "E021", "E022", "E020"],
+    "scores": [
+      0.8860113620758057, 0.8777191042900085, 0.8737119436264038,
+      0.8690848350524902, 0.8526533842086792
+    ]
+  },
+  {
+    "query_id": "hkm_2_c1",
+    "query": "Identifikasi penulisan yang benar! Bagaimanakah penulisan judul buku yang dikutip dalam tulisan? Pilihan jawaban: Ditulis dengan huruf miring | Ditulis menggunakan tanda petik dua",
+    "relevant_chunks": ["E005"],
+    "top_1": ["E005"],
+    "top_3": ["E005", "E006", "E027"],
+    "top_5": ["E005", "E006", "E027", "E023", "E011"],
+    "scores": [
+      0.8822899460792542, 0.8537460565567017, 0.8424533009529114,
+      0.8410396575927734, 0.8401459455490112
+    ]
+  },
+  {
+    "query_id": "hkm_3_c1",
+    "query": "Identifikasi penulisan yang benar! Bagaimanakah penulisan unsur geografi 'benua' yang diikuti nama diri geografi spesifik? Pilihan jawaban: Diawali dengan huruf kapital | Diawali dengan huruf kecil",
+    "relevant_chunks": ["E004"],
+    "top_1": ["E004"],
+    "top_3": ["E004", "E001", "E003"],
+    "top_5": ["E004", "E001", "E003", "E010", "E002"],
+    "scores": [
+      0.88043612241745, 0.8535690307617188, 0.8499932289123535,
+      0.8387724161148071, 0.8386855721473694
+    ]
+  },
+  {
+    "query_id": "pk_2_c1",
+    "query": "Identifikasi penulisan yang benar! Bagaimanakah penulisan yang tepat untuk unsur terikat 'multi-' yang melekat pada kata 'fungsi'? Pilihan jawaban: Ditulis serangkai (multifungsi) | Ditulis terpisah (multi fungsi)",
+    "relevant_chunks": ["E010"],
+    "top_1": ["E011"],
+    "top_3": ["E011", "E010", "E014"],
+    "top_5": ["E011", "E010", "E014", "E027", "E012"],
+    "scores": [
+      0.8548871278762817, 0.8543214201927185, 0.8468369245529175,
+      0.8383315205574036, 0.8310220241546631
+    ]
+  },
+  {
+    "query_id": "pk_3_c1",
+    "query": "Identifikasi penulisan yang benar! Bagaimanakah penulisan yang tepat untuk unsur terikat 'infra-' yang melekat pada kata 'merah'? Pilihan jawaban: Ditulis serangkai (inframerah) | Ditulis terpisah (infra merah)",
+    "relevant_chunks": ["E010"],
+    "top_1": ["E010"],
+    "top_3": ["E010", "E014", "E011"],
+    "top_5": ["E010", "E014", "E011", "E027", "E016"],
+    "scores": [
+      0.8534295558929443, 0.8513208627700806, 0.8426140546798706,
+      0.8361973166465759, 0.8346970081329346
+    ]
+  },
+  {
+    "query_id": "us_16_c1",
+    "query": "Identifikasi penulisan yang benar! Bagaimanakah penulisan baku kata serapan dari istilah 'jadwal'? Pilihan jawaban: Menggunakan huruf 'w' (jadwal) | Menggunakan huruf 'u' (jadual)",
+    "relevant_chunks": ["E028"],
+    "top_1": ["E028"],
+    "top_3": ["E028", "E017", "E016"],
+    "top_5": ["E028", "E017", "E016", "E003", "E006"],
+    "scores": [
+      0.8648288249969482, 0.8481396436691284, 0.8411915302276611,
+      0.8399012684822083, 0.8393495082855225
+    ]
+  },
+  {
+    "query_id": "tb_10_c1",
+    "query": "Identifikasi penulisan yang benar! Bagaimanakah penulisan terjemahan frasa asing 'sangat bersih' yang menjelaskan frasa '*so clean*'? Pilihan jawaban: Diapit dengan tanda petik tunggal | Diapit dengan tanda petik ganda",
+    "relevant_chunks": ["E025"],
+    "top_1": ["E025"],
+    "top_3": ["E025", "E014", "E011"],
+    "top_5": ["E025", "E014", "E011", "E027", "E012"],
+    "scores": [
+      0.8442261219024658, 0.8358839750289917, 0.8331736326217651,
+      0.8238914012908936, 0.822663426399231
+    ]
+  },
+  {
+    "query_id": "pk_4_c2",
+    "query": "Pilihlah bentuk penulisan kata yang benar! Manakah penulisan frasa 'terima kasih' yang tepat? Pilihan jawaban: terimakasih | terima kasih | terima-kasih | terima - kasih",
+    "relevant_chunks": ["E011"],
+    "top_1": ["E014"],
+    "top_3": ["E014", "E011", "E015"],
+    "top_5": ["E014", "E011", "E015", "E023", "E010"],
+    "scores": [
+      0.8294072151184082, 0.8249596357345581, 0.8202462196350098,
+      0.8199869990348816, 0.8175907135009766
+    ]
+  },
+  {
+    "query_id": "pk_20_c2",
+    "query": "Bedakan penulisan yang benar! Manakah penulisan bentuk terikat 'swa-' yang baku? Pilihan jawaban: swasembada | swa sembada | swa-sembada | swa_sembada",
+    "relevant_chunks": ["E010"],
+    "top_1": ["E010"],
+    "top_3": ["E010", "E028", "E023"],
+    "top_5": ["E010", "E028", "E023", "E011", "E012"],
+    "scores": [
+      0.8261986970901489, 0.8204392194747925, 0.8200982809066772,
+      0.8197129964828491, 0.8193860650062561
+    ]
+  },
+  {
+    "query_id": "pk_19_c2",
+    "query": "Bedakan penulisan yang benar! Manakah penulisan bentuk terikat 'audio-' yang baku? Pilihan jawaban: audiograf | audio graf | audio-graf | audio_graf",
+    "relevant_chunks": ["E010"],
+    "top_1": ["E005"],
+    "top_3": ["E005", "E016", "E023"],
+    "top_5": ["E005", "E016", "E023", "E010", "E027"],
+    "scores": [
+      0.8071305751800537, 0.805422306060791, 0.8037821650505066,
+      0.8004112243652344, 0.7995858192443848
+    ]
+  },
+  {
+    "query_id": "hkm_1_c2",
+    "query": "Bedakan penulisan yang benar! Manakah penulisan kata 'bully' sebagai istilah asing yang tepat? Pilihan jawaban: *bully* | bully | “bully” | ‘bully’",
+    "relevant_chunks": ["E007"],
+    "top_1": ["E012"],
+    "top_3": ["E012", "E024", "E027"],
+    "top_5": ["E012", "E024", "E027", "E013", "E014"],
+    "scores": [
+      0.8125339150428772, 0.8063153028488159, 0.8051162958145142,
+      0.803019642829895, 0.8027197122573853
+    ]
+  },
+  {
+    "query_id": "hkm_20_c2",
+    "query": "Bedakan penulisan yang benar! Manakah penulisan frasa nama objek wisata alam spesifik yang tepat? Pilihan jawaban: Taman Wisata Alam Gunung Rinjani | taman wisata alam gunung Rinjani | Taman wisata alam Gunung Rinjani | taman Wisata Alam Gunung Rinjani",
+    "relevant_chunks": ["E004"],
+    "top_1": ["E007"],
+    "top_3": ["E007", "E025", "E024"],
+    "top_5": ["E007", "E025", "E024", "E010", "E014"],
+    "scores": [
+      0.8293311595916748, 0.8279696702957153, 0.8192114233970642,
+      0.8149737119674683, 0.8136693239212036
+    ]
+  },
+  {
+    "query_id": "hkm_19_c2",
+    "query": "Bedakan penulisan yang benar! Manakah penulisan judul artikel 'Bahasa Indonesia di Ruang Publik' yang tepat? Pilihan jawaban: “Bahasa Indonesia di Ruang Publik” | *Bahasa Indonesia di Ruang Publik* | Bahasa Indonesia di Ruang Publik | ‘Bahasa Indonesia di Ruang Publik’",
+    "relevant_chunks": ["E005"],
+    "top_1": ["E025"],
+    "top_3": ["E025", "E007", "E024"],
+    "top_5": ["E025", "E007", "E024", "E016", "E014"],
+    "scores": [
+      0.8291622996330261, 0.822031557559967, 0.8197441101074219,
+      0.8178108930587769, 0.8176467418670654
+    ]
+  },
+  {
+    "query_id": "us_3_c2",
+    "query": "Bedakan penulisan yang benar! Manakah penulisan kata serapan baku dari istilah asing 'hypothesis'? Pilihan jawaban: hipotesis | hipotesa | hipotesiss | hipotesaz",
+    "relevant_chunks": ["E017"],
+    "top_1": ["E017"],
+    "top_3": ["E017", "E018", "E016"],
+    "top_5": ["E017", "E018", "E016", "E011", "E024"],
+    "scores": [
+      0.8475167751312256, 0.8421251773834229, 0.8362842798233032,
+      0.8194229602813721, 0.8164374828338623
+    ]
+  },
+  {
+    "query_id": "us_16_c2",
+    "query": "Bedakan penulisan yang benar! Manakah bentuk kata serapan baku penunjuk agenda kegiatan? Pilihan jawaban: jadwal | jadual | jawal | dzadwal",
+    "relevant_chunks": ["E028"],
+    "top_1": ["E016"],
+    "top_3": ["E016", "E017", "E028"],
+    "top_5": ["E016", "E017", "E028", "E012", "E011"],
+    "scores": [
+      0.8271160125732422, 0.8270869255065918, 0.8246911764144897,
+      0.818523645401001, 0.8165600299835205
+    ]
+  },
+  {
+    "query_id": "tb_1_c2",
+    "query": "Bedakan penulisan yang benar! Manakah penulisan perincian empat cabang matematika yang tepat? Pilihan jawaban: aljabar, geometri, matematika terapan, dan statistika | aljabar, geometri, matematika terapan dan statistika | aljabar geometri matematika terapan dan statistika | aljabar, geometri, matematika terapan, dan, statistika",
+    "relevant_chunks": ["E023"],
+    "top_1": ["E027"],
+    "top_3": ["E027", "E011", "E016"],
+    "top_5": ["E027", "E011", "E016", "E012", "E014"],
+    "scores": [
+      0.8311848640441895, 0.8305988907814026, 0.8287615776062012,
+      0.8287415504455566, 0.8243440389633179
+    ]
+  },
+  {
+    "query_id": "tb_20_c2",
+    "query": "Bedakan penulisan yang benar! Manakah penulisan rujukan tabel dalam kalimat yang tepat? Pilihan jawaban: (lihat tabel 12) | “lihat tabel 12” | ‘lihat tabel 12’ | [lihat tabel 12]",
+    "relevant_chunks": ["E024"],
+    "top_1": ["E023"],
+    "top_3": ["E023", "E024", "E022"],
+    "top_5": ["E023", "E024", "E022", "E014", "E012"],
+    "scores": [
+      0.8200863599777222, 0.8195165991783142, 0.8169446587562561,
+      0.8160862922668457, 0.8159665465354919
+    ]
+  },
+  {
+    "query_id": "pk_1_c3",
+    "query": "Isilah bagian yang kosong dengan penulisan kata yang baku! Kita harus tetap menjaga kebersihan [BLANK] kita berada. Pilihan jawaban: di mana pun | dimanapun | di manapun | dimana pun",
+    "relevant_chunks": ["E013", "E014"],
+    "top_1": ["E014"],
+    "top_3": ["E014", "E024", "E025"],
+    "top_5": ["E014", "E024", "E025", "E012", "E011"],
+    "scores": [
+      0.8196965456008911, 0.8065062761306763, 0.8041566610336304,
+      0.7999072074890137, 0.7980719804763794
+    ]
+  },
+  {
+    "query_id": "pk_20_c3",
+    "query": "Tentukan kata yang tepat! Indonesia berupaya mencapai [BLANK] pangan pada tahun ini. Pilihan jawaban: swasembada | swa sembada | swa-sembada | swa_sembada",
+    "relevant_chunks": ["E010"],
+    "top_1": ["E024"],
+    "top_3": ["E024", "E012", "E023"],
+    "top_5": ["E024", "E012", "E023", "E010", "E016"],
+    "scores": [
+      0.7823001146316528, 0.778564989566803, 0.7785206437110901,
+      0.7783897519111633, 0.7767850160598755
+    ]
+  },
+  {
+    "query_id": "pk_19_c3",
+    "query": "Tentukan kata yang tepat! Alat [BLANK] digunakan untuk merekam gelombang suara secara presisi. Pilihan jawaban: audiograf | audio graf | audio-graf | audio_graf",
+    "relevant_chunks": ["E010"],
+    "top_1": ["E023"],
+    "top_3": ["E023", "E005", "E016"],
+    "top_5": ["E023", "E005", "E016", "E025", "E022"],
+    "scores": [
+      0.7933781743049622, 0.7930667400360107, 0.7885031700134277,
+      0.7842533588409424, 0.7838019132614136
+    ]
+  },
+  {
+    "query_id": "hkm_1_c3",
+    "query": "Tentukan kata yang tepat! Kata *risak* merupakan padanan kata [BLANK]. Pilihan jawaban: *bully* | bully | “bully” | ‘bully’",
+    "relevant_chunks": ["E007"],
+    "top_1": ["E012"],
+    "top_3": ["E012", "E011", "E014"],
+    "top_5": ["E012", "E011", "E014", "E010", "E027"],
+    "scores": [
+      0.7836644649505615, 0.7719354033470154, 0.7713849544525146,
+      0.7691147327423096, 0.768592357635498
+    ]
+  },
+  {
+    "query_id": "hkm_20_c3",
+    "query": "Tentukan kata yang tepat! Saat ini aktivitas vulkanik Gunung Baru di [BLANK] Pulau Lombok sedang meningkat. Pilihan jawaban: Taman Wisata Alam Gunung Rinjani | taman wisata alam gunung Rinjani | Taman wisata alam Gunung Rinjani | taman Wisata Alam Gunung Rinjani",
+    "relevant_chunks": ["E004"],
+    "top_1": ["E007"],
+    "top_3": ["E007", "E025", "E024"],
+    "top_5": ["E007", "E025", "E024", "E012", "E010"],
+    "scores": [
+      0.8019992709159851, 0.7989619970321655, 0.792474627494812,
+      0.786834716796875, 0.7865920066833496
+    ]
+  },
+  {
+    "query_id": "hkm_19_c3",
+    "query": "Tentukan kata yang tepat! Artikel [BLANK] dimuat dalam harian *Pikiran Rakyat*. Pilihan jawaban: “Bahasa Indonesia di Ruang Publik” | *Bahasa Indonesia di Ruang Publik* | Bahasa Indonesia di Ruang Publik | ‘Bahasa Indonesia di Ruang Publik’",
+    "relevant_chunks": ["E005"],
+    "top_1": ["E025"],
+    "top_3": ["E025", "E012", "E014"],
+    "top_5": ["E025", "E012", "E014", "E024", "E010"],
+    "scores": [
+      0.826431930065155, 0.8170714974403381, 0.8164348602294922,
+      0.8157247304916382, 0.8127095103263855
+    ]
+  },
+  {
+    "query_id": "us_1_c3",
+    "query": "Tentukan kata yang tepat! Keadilan merupakan [BLANK] utama dalam penegakan hukum. Pilihan jawaban: asas | azas | assas | asaz",
+    "relevant_chunks": ["E026"],
+    "top_1": ["E003"],
+    "top_3": ["E003", "E022", "E012"],
+    "top_5": ["E003", "E022", "E012", "E023", "E006"],
+    "scores": [
+      0.81132972240448, 0.8078137636184692, 0.8067405819892883,
+      0.8059059977531433, 0.8052777647972107
+    ]
+  },
+  {
+    "query_id": "us_16_c3",
+    "query": "Tentukan kata yang tepat! Rapat koordinasi dilaksanakan sesuai dengan [BLANK] kegiatan. Pilihan jawaban: jadwal | jadual | jawal | dzadwal",
+    "relevant_chunks": ["E028"],
+    "top_1": ["E012"],
+    "top_3": ["E012", "E003", "E014"],
+    "top_5": ["E012", "E003", "E014", "E011", "E028"],
+    "scores": [
+      0.8033978343009949, 0.7933440804481506, 0.7885773777961731,
+      0.7879575490951538, 0.7860450744628906
+    ]
+  },
+  {
+    "query_id": "tb_20_c3",
+    "query": "Tentukan kata yang tepat! Keterangan itu [BLANK] menunjukkan arus perkembangan baru. Pilihan jawaban: (lihat tabel 12) | “lihat tabel 12” | ‘lihat tabel 12’ | lihat tabel 12",
+    "relevant_chunks": ["E024"],
+    "top_1": ["E024"],
+    "top_3": ["E024", "E022", "E012"],
+    "top_5": ["E024", "E022", "E012", "E009", "E014"],
+    "scores": [
+      0.8077260255813599, 0.8028407096862793, 0.8021420240402222,
+      0.7997866272926331, 0.7977845668792725
+    ]
+  },
+  {
+    "query_id": "tb_19_c3",
+    "query": "Tentukan kata yang tepat! Sajak Tranggono yang berjudul “Ubud” [BLANK] ditulis pada tahun 1962. Pilihan jawaban: (nama tempat terkenal di Bali) | “nama tempat terkenal di Bali” | ‘nama tempat terkenal di Bali’ | nama tempat terkenal di Bali",
+    "relevant_chunks": ["E024"],
+    "top_1": ["E024"],
+    "top_3": ["E024", "E010", "E012"],
+    "top_5": ["E024", "E010", "E012", "E007", "E005"],
+    "scores": [
+      0.8660512566566467, 0.7960739135742188, 0.7951701879501343,
+      0.794255256652832, 0.793257474899292
+    ]
+  },
+  {
+    "query_id": "pk_1_c4",
+    "query": "Tandai kata yang salah penulisan ejaannya pada kalimat berikut! Manakah kata yang salah penulisannya dalam kalimat berikut? Kalimat/token yang diuji: Anak-anak belajar dimanapun mereka berada. Indeks token yang benar menurut dataset: 2",
+    "relevant_chunks": ["E013", "E014"],
+    "top_1": ["E025"],
+    "top_3": ["E025", "E011", "E019"],
+    "top_5": ["E025", "E011", "E019", "E022", "E012"],
+    "scores": [
+      0.8534399271011353, 0.8533316850662231, 0.85230553150177,
+      0.8512992262840271, 0.8507779240608215
+    ]
+  },
+  {
+    "query_id": "pk_20_c4",
+    "query": "Deteksi kata yang salah! Manakah kata yang salah penulisannya dalam kalimat berikut? Kalimat/token yang diuji: Indonesia berupaya mencapai swa-sembada pangan pada tahun ini. Indeks token yang benar menurut dataset: 3",
+    "relevant_chunks": ["E010"],
+    "top_1": ["E025"],
+    "top_3": ["E025", "E024", "E019"],
+    "top_5": ["E025", "E024", "E019", "E012", "E011"],
+    "scores": [
+      0.8486772179603577, 0.8437955379486084, 0.8427488803863525,
+      0.840296745300293, 0.8400372266769409
+    ]
+  },
+  {
+    "query_id": "pk_19_c4",
+    "query": "Deteksi kata yang salah! Manakah kata yang salah penulisannya dalam kalimat berikut? Kalimat/token yang diuji: Alat audio-graf digunakan untuk merekam gelombang suara secara presisi. Indeks token yang benar menurut dataset: 1",
+    "relevant_chunks": ["E010"],
+    "top_1": ["E025"],
+    "top_3": ["E025", "E023", "E021"],
+    "top_5": ["E025", "E023", "E021", "E019", "E022"],
+    "scores": [
+      0.8456370234489441, 0.8397929072380066, 0.8378671407699585,
+      0.8369624614715576, 0.8358070850372314
+    ]
+  },
+  {
+    "query_id": "hkm_1_c4",
+    "query": "Deteksi kata yang salah! Manakah kata yang salah penulisannya dalam kalimat berikut? Kalimat/token yang diuji: Kata *risak* merupakan padanan kata bully . Indeks token yang benar menurut dataset: 5",
+    "relevant_chunks": ["E007"],
+    "top_1": ["E012"],
+    "top_3": ["E012", "E011", "E025"],
+    "top_5": ["E012", "E011", "E025", "E010", "E022"],
+    "scores": [
+      0.8428620100021362, 0.8398519158363342, 0.8376814126968384,
+      0.8333233594894409, 0.8303784132003784
+    ]
+  },
+  {
+    "query_id": "hkm_20_c4",
+    "query": "Deteksi kata yang salah! Manakah kata yang salah penulisannya dalam kalimat berikut? Kalimat/token yang diuji: Saat ini aktivitas vulkanik Gunung Baru di taman wisata alam Gunung Rinjani Pulau Lombok sedang meningkat . Indeks token yang benar menurut dataset: 7",
+    "relevant_chunks": ["E004"],
+    "top_1": ["E025"],
+    "top_3": ["E025", "E024", "E011"],
+    "top_5": ["E025", "E024", "E011", "E007", "E012"],
+    "scores": [
+      0.8460731506347656, 0.8387938737869263, 0.8367652297019958,
+      0.8345854878425598, 0.8343075513839722
+    ]
+  },
+  {
+    "query_id": "hkm_19_c4",
+    "query": "Deteksi kata yang salah! Manakah bagian yang salah penulisannya dalam kalimat berikut? Kalimat/token yang diuji: Artikel *Bahasa Indonesia di Ruang Publik* dimuat dalam Harian *Pikiran Rakyat* . Indeks token yang benar menurut dataset: 1",
+    "relevant_chunks": ["E005"],
+    "top_1": ["E025"],
+    "top_3": ["E025", "E012", "E024"],
+    "top_5": ["E025", "E012", "E024", "E011", "E019"],
+    "scores": [
+      0.8544775247573853, 0.8422279357910156, 0.8415940999984741,
+      0.839344322681427, 0.8383944034576416
+    ]
+  },
+  {
+    "query_id": "us_1_c4",
+    "query": "Deteksi kata yang salah! Manakah kata yang tidak baku dalam kalimat berikut? Kalimat/token yang diuji: Keadilan merupakan azas utama dalam penegakan hukum. Indeks token yang benar menurut dataset: 2",
+    "relevant_chunks": ["E026"],
+    "top_1": ["E022"],
+    "top_3": ["E022", "E011", "E019"],
+    "top_5": ["E022", "E011", "E019", "E012", "E023"],
+    "scores": [
+      0.8433823585510254, 0.8430894017219543, 0.8425477743148804,
+      0.8421931266784668, 0.840418815612793
+    ]
+  },
+  {
+    "query_id": "us_16_c4",
+    "query": "Deteksi kata yang salah! Manakah kata yang tidak baku dalam kalimat berikut? Kalimat/token yang diuji: Rapat koordinasi dilaksanakan sesuai dengan jadual kegiatan . Indeks token yang benar menurut dataset: 5",
+    "relevant_chunks": ["E028"],
+    "top_1": ["E012"],
+    "top_3": ["E012", "E011", "E025"],
+    "top_5": ["E012", "E011", "E025", "E019", "E021"],
+    "scores": [
+      0.8441964387893677, 0.8379998207092285, 0.8376210927963257,
+      0.8375709056854248, 0.8307791352272034
+    ]
+  },
+  {
+    "query_id": "tb_20_c4",
+    "query": "Deteksi kata yang salah! Manakah bagian yang salah penggunaan tanda bacanya dalam kalimat berikut? Kalimat/token yang diuji: Keterangan itu “lihat tabel 12” menunjukkan arus perkembangan baru. Indeks token yang benar menurut dataset: 2",
+    "relevant_chunks": ["E024"],
+    "top_1": ["E022"],
+    "top_3": ["E022", "E024", "E019"],
+    "top_5": ["E022", "E024", "E019", "E021", "E025"],
+    "scores": [
+      0.8506282567977905, 0.8491626977920532, 0.8478147983551025,
+      0.8433324694633484, 0.8429700136184692
+    ]
+  },
+  {
+    "query_id": "tb_19_c4",
+    "query": "Deteksi kata yang salah! Manakah bagian yang salah penggunaan tanda bacanya dalam kalimat berikut? Kalimat/token yang diuji: Sajak Tranggono yang berjudul “Ubud” “nama tempat terkenal di Bali” ditulis pada tahun 1962. Indeks token yang benar menurut dataset: 5",
+    "relevant_chunks": ["E024"],
+    "top_1": ["E024"],
+    "top_3": ["E024", "E025", "E019"],
+    "top_5": ["E024", "E025", "E019", "E023", "E010"],
+    "scores": [
+      0.8962584733963013, 0.8462221622467041, 0.8388086557388306,
+      0.8384146690368652, 0.8376443386077881
+    ]
+  },
+  {
+    "query_id": "pk_2_c5",
+    "query": "Evaluasilah dan pilihlah kalimat dengan penulisan ejaan yang paling tepat! Manakah versi kalimat dengan penulisan ejaan yang paling tepat? Pilihan jawaban: Keputusan tersebut dibuat oleh walikota. | Keputusan tersebut dibuat oleh wali kota. | Keputusan tersebut dibuat oleh wali-kota. | Keputusan tersebut dibuat oleh Wali-kota.",
+    "relevant_chunks": ["E027"],
+    "top_1": ["E001"],
+    "top_3": ["E001", "E027", "E010"],
+    "top_5": ["E001", "E027", "E010", "E012", "E024"],
+    "scores": [
+      0.8202837705612183, 0.8085274696350098, 0.806656539440155,
+      0.8056533336639404, 0.8042459487915039
+    ]
+  },
+  {
+    "query_id": "pk_20_c5",
+    "query": "Nilai kalimat yang tepat! Manakah versi kalimat dengan penulisan kata yang paling tepat? Pilihan jawaban: Indonesia berupaya mencapai swasembada pangan pada tahun ini. | Indonesia berupaya mencapai swa sembada pangan pada tahun ini. | Indonesia berupaya mencapai swa-sembada pangan pada tahun ini. | Indonesia berupaya mencapai swa_sembada pangan pada tahun ini.",
+    "relevant_chunks": ["E010"],
+    "top_1": ["E025"],
+    "top_3": ["E025", "E024", "E016"],
+    "top_5": ["E025", "E024", "E016", "E015", "E019"],
+    "scores": [
+      0.8157494068145752, 0.8156956434249878, 0.8106263279914856,
+      0.8064844608306885, 0.8061208724975586
+    ]
+  },
+  {
+    "query_id": "pk_19_c5",
+    "query": "Nilai kalimat yang tepat! Manakah versi kalimat dengan penulisan kata yang paling tepat? Pilihan jawaban: Alat audiograf digunakan untuk merekam gelombang suara secara presisi. | Alat audio graf digunakan untuk merekam gelombang suara secara presisi. | Alat audio-graf digunakan untuk merekam gelombang suara secara presisi. | Alat audio_graf digunakan untuk merekam gelombang suara secara presisi.",
+    "relevant_chunks": ["E010"],
+    "top_1": ["E015"],
+    "top_3": ["E015", "E006", "E005"],
+    "top_5": ["E015", "E006", "E005", "E016", "E007"],
+    "scores": [
+      0.8173487782478333, 0.8122597932815552, 0.8114303350448608,
+      0.8091517686843872, 0.8085719347000122
+    ]
+  },
+  {
+    "query_id": "hkm_2_c5",
+    "query": "Nilai kalimat yang tepat! Manakah versi kalimat dengan penulisan ejaan yang paling tepat? Pilihan jawaban: Prof. Rhenald Kasali menerbitkan buku yang berjudul *Mutasi DNA Powerhouse*. | Prof. Rhenald Kasali menerbitkan buku yang berjudul “Mutasi DNA Powerhouse”. | Prof. Rhenald Kasali menerbitkan buku yang berjudul Mutasi DNA Powerhouse. | Prof. Rhenald Kasali menerbitkan buku yang berjudul ‘Mutasi DNA Powerhouse’.",
+    "relevant_chunks": ["E005"],
+    "top_1": ["E014"],
+    "top_3": ["E014", "E024", "E012"],
+    "top_5": ["E014", "E024", "E012", "E015", "E011"],
+    "scores": [
+      0.8293120265007019, 0.8272967338562012, 0.8218379020690918,
+      0.8174153566360474, 0.8143742680549622
+    ]
+  },
+  {
+    "query_id": "hkm_20_c5",
+    "query": "Nilai kalimat yang tepat! Manakah versi kalimat dengan penulisan ejaan yang paling tepat? Pilihan jawaban: Saat ini aktivitas vulkanik Gunung Baru di Taman Wisata Alam Gunung Rinjani Pulau Lombok sedang meningkat. | Saat ini aktivitas vulkanik gunung Baru di taman wisata alam Gunung Rinjani pulau Lombok sedang meningkat. | Saat ini aktivitas vulkanik Gunung baru di Taman wisata alam Gunung Rinjani Pulau lombok sedang meningkat. | Saat ini aktivitas vulkanik Gunung Baru di taman Wisata Alam Gunung Rinjani Pulau Lombok sedang meningkat.",
+    "relevant_chunks": ["E004"],
+    "top_1": ["E007"],
+    "top_3": ["E007", "E025", "E024"],
+    "top_5": ["E007", "E025", "E024", "E014", "E011"],
+    "scores": [
+      0.8320242166519165, 0.8300769329071045, 0.8265323638916016,
+      0.8197917938232422, 0.8163295984268188
+    ]
+  },
+  {
+    "query_id": "hkm_19_c5",
+    "query": "Nilai kalimat yang tepat! Manakah versi kalimat dengan penulisan ejaan yang paling tepat? Pilihan jawaban: Artikel “Bahasa Indonesia di Ruang Publik” dimuat dalam harian *Pikiran Rakyat*. | Artikel *Bahasa Indonesia di Ruang Publik* dimuat dalam Harian *Pikiran Rakyat*. | Artikel Bahasa Indonesia di Ruang Publik dimuat dalam harian *Pikiran Rakyat*. | Artikel “Bahasa Indonesia di Ruang Publik” dimuat dalam harian Pikiran Rakyat.",
+    "relevant_chunks": ["E005"],
+    "top_1": ["E025"],
+    "top_3": ["E025", "E014", "E024"],
+    "top_5": ["E025", "E014", "E024", "E012", "E016"],
+    "scores": [
+      0.8386406302452087, 0.827846884727478, 0.8266802430152893,
+      0.8253606557846069, 0.8230853080749512
+    ]
+  },
+  {
+    "query_id": "us_1_c5",
+    "query": "Nilai kalimat yang tepat! Manakah versi kalimat dengan kata serapan baku yang paling tepat? Pilihan jawaban: Keadilan merupakan asas utama dalam penegakan hukum. | Keadilan merupakan azas utama dalam penegakan hukum. | Keadilan merupakan assas utama dalam penegakan hukum. | Keadilan merupakan asaz utama dalam penegakan hukum.",
+    "relevant_chunks": ["E026"],
+    "top_1": ["E017"],
+    "top_3": ["E017", "E003", "E018"],
+    "top_5": ["E017", "E003", "E018", "E026", "E024"],
+    "scores": [
+      0.8323068022727966, 0.8256843090057373, 0.8201351761817932,
+      0.8162803649902344, 0.8156848549842834
+    ]
+  },
+  {
+    "query_id": "us_16_c5",
+    "query": "Nilai kalimat yang tepat! Manakah versi kalimat dengan kata serapan baku yang paling tepat? Pilihan jawaban: Rapat koordinasi dilaksanakan sesuai dengan jadwal kegiatan. | Rapat koordinasi dilaksanakan sesuai dengan jadual kegiatan. | Rapat koordinasi dilaksanakan sesuai dengan jawal kegiatan. | Rapat koordinasi dilaksanakan sesuai dengan dzadwal kegiatan.",
+    "relevant_chunks": ["E028"],
+    "top_1": ["E028"],
+    "top_3": ["E028", "E012", "E018"],
+    "top_5": ["E028", "E012", "E018", "E003", "E017"],
+    "scores": [
+      0.8092136979103088, 0.8091238141059875, 0.8085838556289673,
+      0.8081701993942261, 0.806357741355896
+    ]
+  },
+  {
+    "query_id": "tb_20_c5",
+    "query": "Nilai kalimat yang tepat! Manakah versi kalimat dengan penulisan ejaan dan tanda baca yang paling tepat? Pilihan jawaban: Keterangan itu (lihat tabel 12) menunjukkan arus perkembangan baru. | Keterangan itu “lihat tabel 12” menunjukkan arus perkembangan baru. | Keterangan itu ‘lihat tabel 12’ menunjukkan arus perkembangan baru. | Keterangan itu, lihat tabel 12, menunjukkan arus perkembangan baru.",
+    "relevant_chunks": ["E024"],
+    "top_1": ["E024"],
+    "top_3": ["E024", "E022", "E011"],
+    "top_5": ["E024", "E022", "E011", "E025", "E012"],
+    "scores": [
+      0.8368488550186157, 0.8195786476135254, 0.8123169541358948,
+      0.810600221157074, 0.8102260828018188
+    ]
+  },
+  {
+    "query_id": "tb_19_c5",
+    "query": "Nilai kalimat yang tepat! Manakah versi kalimat dengan penulisan ejaan dan tanda baca yang paling tepat? Pilihan jawaban: Sajak Tranggono yang berjudul “Ubud” (nama tempat terkenal di Bali) ditulis pada tahun 1962. | Sajak Tranggono yang berjudul “Ubud” “nama tempat terkenal di Bali” ditulis pada tahun 1962. | Sajak Tranggono yang berjudul ‘Ubud’ (nama tempat terkenal di Bali) ditulis pada tahun 1962. | Sajak Tranggono yang berjudul “Ubud” ‘nama tempat terkenal di Bali’ ditulis pada tahun 1962.",
+    "relevant_chunks": ["E024"],
+    "top_1": ["E024"],
+    "top_3": ["E024", "E010", "E011"],
+    "top_5": ["E024", "E010", "E011", "E012", "E016"],
+    "scores": [
+      0.891453206539154, 0.8278658390045166, 0.8237300515174866,
+      0.8226131200790405, 0.8209356069564819
+    ]
+  },
+  {
+    "query_id": "pk_2_c6",
+    "query": "Rangkailah potongan kata berikut menjadi kalimat baku yang utuh! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: walikota | oleh | dibuat | wali | Keputusan | . | kota | tersebut | wali-kota",
+    "relevant_chunks": ["E027"],
+    "top_1": ["E012"],
+    "top_3": ["E012", "E010", "E027"],
+    "top_5": ["E012", "E010", "E027", "E014", "E024"],
+    "scores": [
+      0.8372601270675659, 0.8356651067733765, 0.8303295373916626,
+      0.8270726203918457, 0.825336217880249
+    ]
+  },
+  {
+    "query_id": "pk_20_c6",
+    "query": "Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Indonesia | berupaya | mencapai | swasembada | swa | sembada | pangan | pada | tahun | ini.",
+    "relevant_chunks": ["E010"],
+    "top_1": ["E012"],
+    "top_3": ["E012", "E010", "E024"],
+    "top_5": ["E012", "E010", "E024", "E011", "E019"],
+    "scores": [
+      0.8392117619514465, 0.8368481397628784, 0.8351001739501953,
+      0.8312417268753052, 0.829407811164856
+    ]
+  },
+  {
+    "query_id": "pk_19_c6",
+    "query": "Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Alat | audiograf | audio | graf | digunakan | untuk | merekam | gelombang | suara | secara | presisi.",
+    "relevant_chunks": ["E010"],
+    "top_1": ["E012"],
+    "top_3": ["E012", "E023", "E027"],
+    "top_5": ["E012", "E023", "E027", "E006", "E010"],
+    "scores": [
+      0.836033821105957, 0.8357716798782349, 0.8334321975708008,
+      0.8292689919471741, 0.8287293910980225
+    ]
+  },
+  {
+    "query_id": "hkm_12_c6",
+    "query": "Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: *Azab dan Sengsara* | Azab dan Sengsara | “Azab dan Sengsara” | merupakan | roman | karya | Merari | Siregar | .",
+    "relevant_chunks": ["E005"],
+    "top_1": ["E012"],
+    "top_3": ["E012", "E010", "E027"],
+    "top_5": ["E012", "E010", "E027", "E011", "E014"],
+    "scores": [
+      0.8452311754226685, 0.8436672687530518, 0.8424023985862732,
+      0.835777997970581, 0.8292089700698853
+    ]
+  },
+  {
+    "query_id": "hkm_20_c6",
+    "query": "Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Saat | ini | aktivitas | vulkanik | Gunung | Baru | di | Taman | taman | Wisata | Alam | Rinjani | Pulau | Lombok | sedang | meningkat | . | Gunung",
+    "relevant_chunks": ["E004"],
+    "top_1": ["E012"],
+    "top_3": ["E012", "E010", "E011"],
+    "top_5": ["E012", "E010", "E011", "E014", "E007"],
+    "scores": [
+      0.8490554094314575, 0.8461981415748596, 0.8401128649711609,
+      0.8364985585212708, 0.8349910378456116
+    ]
+  },
+  {
+    "query_id": "hkm_19_c6",
+    "query": "Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Artikel | “Bahasa Indonesia di Ruang Publik” | *Bahasa Indonesia di Ruang Publik* | dimuat | dalam | harian | Harian | *Pikiran Rakyat* | .",
+    "relevant_chunks": ["E005"],
+    "top_1": ["E012"],
+    "top_3": ["E012", "E010", "E027"],
+    "top_5": ["E012", "E010", "E027", "E014", "E025"],
+    "scores": [
+      0.8524999618530273, 0.8486853837966919, 0.845352053642273,
+      0.8410005569458008, 0.8399665355682373
+    ]
+  },
+  {
+    "query_id": "us_9_c6",
+    "query": "Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Pemerintah | sedang | mengurus | legalisasi | legalisir | dokumen | resmi | tersebut.",
+    "relevant_chunks": ["E018"],
+    "top_1": ["E012"],
+    "top_3": ["E012", "E010", "E011"],
+    "top_5": ["E012", "E010", "E011", "E023", "E027"],
+    "scores": [
+      0.8402594327926636, 0.8382213115692139, 0.837632417678833,
+      0.8371570110321045, 0.8364850282669067
+    ]
+  },
+  {
+    "query_id": "us_16_c6",
+    "query": "Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Rapat | koordinasi | dilaksanakan | sesuai | dengan | jadwal | jadual | kegiatan | .",
+    "relevant_chunks": ["E028"],
+    "top_1": ["E012"],
+    "top_3": ["E012", "E011", "E010"],
+    "top_5": ["E012", "E011", "E010", "E027", "E014"],
+    "scores": [
+      0.8583213090896606, 0.8427226543426514, 0.8418834209442139,
+      0.8393569588661194, 0.8346810340881348
+    ]
+  },
+  {
+    "query_id": "tb_20_c6",
+    "query": "Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Keterangan | itu | (lihat tabel 12) | “lihat tabel 12” | menunjukkan | arus | perkembangan | baru.",
+    "relevant_chunks": ["E024"],
+    "top_1": ["E024"],
+    "top_3": ["E024", "E012", "E027"],
+    "top_5": ["E024", "E012", "E027", "E022", "E011"],
+    "scores": [
+      0.8498334884643555, 0.8465376496315002, 0.8415865898132324,
+      0.8409780859947205, 0.839768648147583
+    ]
+  },
+  {
+    "query_id": "tb_19_c6",
+    "query": "Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Sajak | Tranggono | yang | berjudul | “Ubud” | (nama tempat terkenal di Bali) | “nama tempat terkenal di Bali” | ditulis | pada | tahun | 1962.",
+    "relevant_chunks": ["E024"],
+    "top_1": ["E024"],
+    "top_3": ["E024", "E010", "E012"],
+    "top_5": ["E024", "E010", "E012", "E011", "E027"],
+    "scores": [
+      0.8843392133712769, 0.848002552986145, 0.8462586402893066,
+      0.8364360332489014, 0.8355807065963745
+    ]
+  }
+]

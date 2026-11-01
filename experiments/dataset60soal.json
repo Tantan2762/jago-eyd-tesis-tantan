@@ -1,0 +1,1659 @@
+{
+  "soal": [
+    {
+      "difficulty": "mudah",
+      "activity_name": "Penulisan Kata",
+      "module_id": "172594",
+      "activity_id": "74131",
+      "id": "pk_1_c1",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 1,
+      "type": "true_false",
+      "content": {
+        "poin": 10,
+        "instruction": "Identifikasilah kaidah ejaan berikut!",
+        "question": "Apakah penulisan 'di mana pun' harus dipisah?",
+        "correct": "Benar",
+        "answers": ["Benar", "Salah"],
+        "hint": "Kata 'di' di sini adalah kata depan penanda tempat, sedangkan 'pun' pada kata tanya ditulis terpisah.",
+        "feedback_correct": "Jawaban Anda benar",
+        "feedback_lv1": "Jawaban Anda salah",
+        "feedback_lv2": "Kata depan & partikel pun ditulis terpisah",
+        "feedback_lv3": "Kata 'mana' menyatakan tempat sehingga kata depan 'di' harus dipisah, dan partikel 'pun' yang bukan kata hubung juga harus ditulis terpisah."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Pemakaian Huruf Kapital dan Huruf Miring",
+      "module_id": "172594",
+      "activity_id": "74130",
+      "id": "hkm_1_c1",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 1,
+      "type": "true_false",
+      "content": {
+        "poin": 10,
+        "instruction": "Identifikasi penulisan yang benar!",
+        "question": "Bagaimanakah penulisan istilah asing yang belum diserap ke dalam bahasa Indonesia?",
+        "correct": "Ditulis dengan huruf miring",
+        "answers": [
+          "Ditulis dengan huruf miring",
+          "Ditulis dengan huruf tegak biasa"
+        ],
+        "hint": "Perhatikan status penyerapan kata asing tersebut ke dalam Bahasa Indonesia.",
+        "feedback_correct": "Tepat! Istilah asing yang belum diserap wajib ditulis dengan huruf miring.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Istilah asing yang belum diserap secara resmi harus dibedakan penulisannya dari kata bahasa Indonesia.",
+        "feedback_lv3": "Jawaban yang benar adalah 'Ditulis dengan huruf miring'. Menurut EYD V, kata atau ungkapan asing yang belum sepenuhnya terserap ke dalam Bahasa Indonesia ditulis menggunakan huruf miring (misalnya kata *bully*)."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+      "module_id": "172594",
+      "activity_id": "74132",
+      "id": "us_3_c1",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 1,
+      "type": "true_false",
+      "content": {
+        "poin": 10,
+        "instruction": "Identifikasi penulisan yang benar!",
+        "question": "Bagaimanakah penulisan baku kata serapan dari istilah asing 'hypothesis'?",
+        "correct": "Berakhiran '-is' (hipotesis)",
+        "answers": [
+          "Berakhiran '-is' (hipotesis)",
+          "Berakhiran '-a' (hipotesa)"
+        ],
+        "hint": "Perhatikan akhiran penyerapan istilah ilmiah bersuara '-sis'.",
+        "feedback_correct": "Tepat! Istilah serapan berakhiran '-thesis' diserap menjadi '-tesis' (hipotesis).",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Penyerapan istilah ilmiah berakhiran '-sis', bukan '-sa'.",
+        "feedback_lv3": "Jawaban yang benar adalah 'Berakhiran '-is' (hipotesis)'. Menurut KBBI dan kaidah penyerapan istilah EYD V, akhiran '-thesis' diserap menjadi '-tesis' sehingga bentuk bakunya adalah 'hipotesis'."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Pemakaian Tanda Baca",
+      "module_id": "172594",
+      "activity_id": "74133",
+      "id": "tb_1_c1",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 1,
+      "type": "true_false",
+      "content": {
+        "poin": 10,
+        "instruction": "Identifikasi penulisan yang benar!",
+        "question": "Bagaimanakah pemakaian tanda koma pada perincian tiga unsur atau lebih sebelum kata hubung 'dan'?",
+        "correct": "Wajib dibubuhi tanda koma",
+        "answers": [
+          "Wajib dibubuhi tanda koma",
+          "Tidak perlu dibubuhi tanda koma"
+        ],
+        "hint": "Perhatikan aturan serial comma untuk pemerincian tiga unsur atau lebih.",
+        "feedback_correct": "Tepat! Tanda koma wajib digunakan sebelum kata 'dan' pada rincian tiga unsur atau lebih.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Pemerincian lebih dari dua unsur memerlukan tanda koma sebelum konjungsi penutup.",
+        "feedback_lv3": "Jawaban yang benar adalah 'Wajib dibubuhi tanda koma'. Menurut EYD V, tanda koma digunakan di antara unsur-unsur dalam suatu pemerincian atau pembilangan (misalnya 'aljabar, geometri, matematika terapan, dan statistika')."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Penulisan Kata",
+      "module_id": "172594",
+      "activity_id": "74131",
+      "id": "pk_4_c2",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 2,
+      "type": "quiz-mc",
+      "content": {
+        "poin": 10,
+        "instruction": "Pilihlah bentuk penulisan kata yang benar!",
+        "question": "Manakah penulisan frasa 'terima kasih' yang tepat?",
+        "correct": "terima kasih",
+        "answers": [
+          "terimakasih",
+          "terima kasih",
+          "terima-kasih",
+          "terima - kasih"
+        ],
+        "hint": "Gabungan kata dasar tanpa imbuhan apit ditulis terpisah dengan spasi.",
+        "feedback_correct": "Jawaban Anda benar",
+        "feedback_lv1": "Jawaban Anda salah",
+        "feedback_lv2": "Kata majemuk ditulis terpisah dengan spasi",
+        "feedback_lv3": "Penulisan yang benar adalah \"terima kasih\" secara terpisah menggunakan spasi."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Pemakaian Huruf Kapital dan Huruf Miring",
+      "module_id": "172594",
+      "activity_id": "74130",
+      "id": "hkm_1_c2",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 2,
+      "type": "quiz-mc",
+      "content": {
+        "poin": 10,
+        "instruction": "Bedakan penulisan yang benar!",
+        "question": "Manakah penulisan kata 'bully' sebagai istilah asing yang tepat?",
+        "correct": "*bully*",
+        "answers": ["*bully*", "bully", "“bully”", "‘bully’"],
+        "hint": "Istilah asing yang belum diserap wajib dicetak miring tanpa tanda petik.",
+        "feedback_correct": "Tepat! Kata '*bully*' dicetak miring karena merupakan istilah asing yang belum diserap.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Cari opsi yang menggunakan format cetak miring.",
+        "feedback_lv3": "Penulisan yang tepat adalah '*bully*'. Berdasarkan EYD V, kata atau ungkapan asing yang belum terserap ke dalam Bahasa Indonesia harus dicetak miring."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+      "module_id": "172594",
+      "activity_id": "74132",
+      "id": "us_3_c2",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 2,
+      "type": "quiz-mc",
+      "content": {
+        "poin": 10,
+        "instruction": "Bedakan penulisan yang benar!",
+        "question": "Manakah penulisan kata serapan baku dari istilah asing 'hypothesis'?",
+        "correct": "hipotesis",
+        "answers": ["hipotesis", "hipotesa", "hipotesiss", "hipotesaz"],
+        "hint": "Cari opsi yang berakhiran '-is'.",
+        "feedback_correct": "Tepat! Bentuk baku kata serapan tersebut adalah 'hipotesis'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Bentuk 'hipotesa' merupakan bentuk tidak baku.",
+        "feedback_lv3": "Penulisan yang tepat adalah 'hipotesis'. Berdasarkan KBBI dan EYD V, akhiran '-sis' dipakai untuk kata 'hipotesis'."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Pemakaian Tanda Baca",
+      "module_id": "172594",
+      "activity_id": "74133",
+      "id": "tb_1_c2",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 2,
+      "type": "quiz-mc",
+      "content": {
+        "poin": 10,
+        "instruction": "Bedakan penulisan yang benar!",
+        "question": "Manakah penulisan perincian empat cabang matematika yang tepat?",
+        "correct": "aljabar, geometri, matematika terapan, dan statistika",
+        "answers": [
+          "aljabar, geometri, matematika terapan, dan statistika",
+          "aljabar, geometri, matematika terapan dan statistika",
+          "aljabar geometri matematika terapan dan statistika",
+          "aljabar, geometri, matematika terapan, dan, statistika"
+        ],
+        "hint": "Cari opsi yang membubuhi tanda koma sebelum kata 'dan'.",
+        "feedback_correct": "Tepat! Penulisan rincian baku dibubuhi tanda koma sebelum kata 'dan'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Pastikan terdapat tanda koma sebelum konjungsi 'dan'.",
+        "feedback_lv3": "Penulisan yang tepat adalah 'aljabar, geometri, matematika terapan, dan statistika'. Berdasarkan EYD V, tanda koma digunakan sebelum kata hubung 'dan' pada rincian tiga unsur atau lebih."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Penulisan Kata",
+      "module_id": "172594",
+      "activity_id": "74131",
+      "id": "pk_1_c3",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 3,
+      "type": "fill_in_blank",
+      "content": {
+        "poin": 10,
+        "instruction": "Isilah bagian yang kosong dengan penulisan kata yang baku!",
+        "question": "Kita harus tetap menjaga kebersihan [BLANK] kita berada.",
+        "answers": ["di mana pun", "dimanapun", "di manapun", "dimana pun"],
+        "correct": "di mana pun",
+        "hint": "Kata depan 'di' dan partikel 'pun' yang bukan kata hubung ditulis terpisah.",
+        "feedback_correct": "Sempurna! Penulisan 'di mana pun' harus dipisah menjadi tiga kata.",
+        "feedback_lv1": "Jawaban Anda kurang tepat",
+        "feedback_lv2": "Kata 'mana' menyatakan tempat sehingga 'di' dan 'pun' ditulis terpisah.",
+        "feedback_lv3": "Penulisan yang benar adalah \"di mana pun\". Kata \"mana\" menyatakan tempat sehingga kata depan \"di\" harus dipisah, dan kata \"pun\" (bukan konjungsi) juga dipisah."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Pemakaian Huruf Kapital dan Huruf Miring",
+      "module_id": "172594",
+      "activity_id": "74130",
+      "id": "hkm_1_c3",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 3,
+      "type": "fill_in_blank",
+      "content": {
+        "poin": 10,
+        "instruction": "Tentukan kata yang tepat!",
+        "question": "Kata *risak* merupakan padanan kata [BLANK].",
+        "answers": ["*bully*", "bully", "“bully”", "‘bully’"],
+        "correct": "*bully*",
+        "hint": "Pilihlah bentuk penulisan istilah asing yang tepat sesuai EYD V.",
+        "feedback_correct": "Sempurna! Kata '*bully*' ditulis miring karena merupakan istilah asing.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Istilah asing yang belum diserap dicetak miring, bukan diberi tanda petik atau ditulis tegak.",
+        "feedback_lv3": "Jawaban yang benar adalah '*bully*'. Penulisan kalimat yang baku adalah 'Kata *risak* merupakan padanan kata *bully*.' karena kata asing yang belum diserap wajib dicetak miring."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+      "module_id": "172594",
+      "activity_id": "74132",
+      "id": "us_1_c3",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 3,
+      "type": "fill_in_blank",
+      "content": {
+        "poin": 10,
+        "instruction": "Tentukan kata yang tepat!",
+        "question": "Keadilan merupakan [BLANK] utama dalam penegakan hukum.",
+        "answers": ["asas", "azas", "assas", "asaz"],
+        "correct": "asas",
+        "hint": "Pilihlah bentuk kata baku berunsur huruf 's'.",
+        "feedback_correct": "Sempurna! Kata 'asas' tepat dan baku.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Gunakan bentuk 'asas' dengan huruf 's'.",
+        "feedback_lv3": "Jawaban yang benar adalah 'asas'. Kalimat bakunya adalah 'Keadilan merupakan asas utama dalam penegakan hukum.'."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Penulisan Kata",
+      "module_id": "172594",
+      "activity_id": "74131",
+      "id": "pk_1_c4",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 4,
+      "type": "highlight_error",
+      "content": {
+        "poin": 10,
+        "instruction": "Tandai kata yang salah penulisan ejaannya pada kalimat berikut!",
+        "question": "Manakah kata yang salah penulisannya dalam kalimat berikut?",
+        "tokens": ["Anak-anak", "belajar", "dimanapun", "mereka", "berada."],
+        "correct_token_index": 2,
+        "error_word": "dimanapun",
+        "fix_word": "di mana pun",
+        "hint": "Cari kata depan tempat dan partikel 'pun' yang ditulis menyatu.",
+        "feedback_correct": "Tepat sekali! Kata 'dimanapun' seharusnya ditulis terpisah menjadi 'di mana pun'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat",
+        "feedback_lv2": "Perhatikan kata yang menyatakan posisi/tempat dan partikel 'pun'",
+        "feedback_lv3": "Penulisan yang salah adalah 'dimanapun'. Penulisan yang baku adalah 'di mana pun'."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Pemakaian Huruf Kapital dan Huruf Miring",
+      "module_id": "172594",
+      "activity_id": "74130",
+      "id": "hkm_1_c4",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 4,
+      "type": "highlight_error",
+      "content": {
+        "poin": 10,
+        "instruction": "Deteksi kata yang salah!",
+        "question": "Manakah kata yang salah penulisannya dalam kalimat berikut?",
+        "tokens": [
+          "Kata",
+          "*risak*",
+          "merupakan",
+          "padanan",
+          "kata",
+          "bully",
+          "."
+        ],
+        "correct_token_index": 5,
+        "error_word": "bully",
+        "fix_word": "*bully*",
+        "hint": "Cari istilah asing yang ditulis dengan huruf tegak biasa.",
+        "feedback_correct": "Tepat sekali! Kata 'bully' seharusnya ditulis miring (*bully*).",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Perhatikan kata bahasa Inggris di akhir kalimat yang masih ditulis tegak.",
+        "feedback_lv3": "Penulisan yang salah adalah 'bully'. Jawaban yang benar adalah '*bully*' sehingga kalimat bakunya menjadi 'Kata *risak* merupakan padanan kata *bully*.'."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+      "module_id": "172594",
+      "activity_id": "74132",
+      "id": "us_1_c4",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 4,
+      "type": "highlight_error",
+      "content": {
+        "poin": 10,
+        "instruction": "Deteksi kata yang salah!",
+        "question": "Manakah kata yang tidak baku dalam kalimat berikut?",
+        "tokens": [
+          "Keadilan",
+          "merupakan",
+          "azas",
+          "utama",
+          "dalam",
+          "penegakan",
+          "hukum."
+        ],
+        "correct_token_index": 2,
+        "error_word": "azas",
+        "fix_word": "asas",
+        "hint": "Cari kata yang menggunakan huruf 'z'.",
+        "feedback_correct": "Tepat sekali! Kata 'azas' merupakan bentuk tidak baku dan seharusnya 'asas'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Kata 'azas' tergolong bentuk tidak baku.",
+        "feedback_lv3": "Penulisan yang salah adalah 'azas'. Jawaban yang benar adalah 'asas' sehingga kalimat bakunya menjadi 'Keadilan merupakan asas utama dalam penegakan hukum.'."
+      }
+    },
+    {
+      "difficulty": "sukar",
+      "activity_name": "Penulisan Kata",
+      "module_id": "172594",
+      "activity_id": "74131",
+      "id": "pk_2_c5",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 5,
+      "type": "choose_best_version",
+      "content": {
+        "poin": 10,
+        "instruction": "Evaluasilah dan pilihlah kalimat dengan penulisan ejaan yang paling tepat!",
+        "question": "Manakah versi kalimat dengan penulisan ejaan yang paling tepat?",
+        "correct": "Keputusan tersebut dibuat oleh wali kota.",
+        "answers": [
+          "Keputusan tersebut dibuat oleh walikota.",
+          "Keputusan tersebut dibuat oleh wali kota.",
+          "Keputusan tersebut dibuat oleh wali-kota.",
+          "Keputusan tersebut dibuat oleh Wali-kota."
+        ],
+        "hint": "Kata 'wali' bukan merupakan bentuk terikat.",
+        "feedback_correct": "Tepat sekali! Penulisan sebutan jabatan 'wali kota' yang baku ditulis terpisah dengan spasi.",
+        "feedback_lv1": "Jawaban Anda kurang tepat",
+        "feedback_lv2": "Kata 'wali' bukan unsur terikat sehingga gabungan katanya harus dipisah",
+        "feedback_lv3": "Penulisan yang baku adalah 'wali kota' menggunakan spasi."
+      }
+    },
+    {
+      "difficulty": "sukar",
+      "activity_name": "Pemakaian Huruf Kapital dan Huruf Miring",
+      "module_id": "172594",
+      "activity_id": "74130",
+      "id": "hkm_2_c5",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 5,
+      "type": "choose_best_version",
+      "content": {
+        "poin": 10,
+        "instruction": "Nilai kalimat yang tepat!",
+        "question": "Manakah versi kalimat dengan penulisan ejaan yang paling tepat?",
+        "correct": "Prof. Rhenald Kasali menerbitkan buku yang berjudul *Mutasi DNA Powerhouse*.",
+        "answers": [
+          "Prof. Rhenald Kasali menerbitkan buku yang berjudul *Mutasi DNA Powerhouse*.",
+          "Prof. Rhenald Kasali menerbitkan buku yang berjudul “Mutasi DNA Powerhouse”.",
+          "Prof. Rhenald Kasali menerbitkan buku yang berjudul Mutasi DNA Powerhouse.",
+          "Prof. Rhenald Kasali menerbitkan buku yang berjudul ‘Mutasi DNA Powerhouse’."
+        ],
+        "hint": "Perhatikan penulisan judul buku di dalam kalimat.",
+        "feedback_correct": "Tepat sekali! Judul buku ditulis miring (*Mutasi DNA Powerhouse*).",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Judul buku dicetak miring tanpa tanda petik.",
+        "feedback_lv3": "Versi kalimat yang tepat adalah 'Prof. Rhenald Kasali menerbitkan buku yang berjudul *Mutasi DNA Powerhouse*.' karena judul buku dicetak miring."
+      }
+    },
+    {
+      "difficulty": "sukar",
+      "activity_name": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+      "module_id": "172594",
+      "activity_id": "74132",
+      "id": "us_1_c5",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 5,
+      "type": "choose_best_version",
+      "content": {
+        "poin": 10,
+        "instruction": "Nilai kalimat yang tepat!",
+        "question": "Manakah versi kalimat dengan kata serapan baku yang paling tepat?",
+        "correct": "Keadilan merupakan asas utama dalam penegakan hukum.",
+        "answers": [
+          "Keadilan merupakan asas utama dalam penegakan hukum.",
+          "Keadilan merupakan azas utama dalam penegakan hukum.",
+          "Keadilan merupakan assas utama dalam penegakan hukum.",
+          "Keadilan merupakan asaz utama dalam penegakan hukum."
+        ],
+        "hint": "Cermati penulisan kata baku 'asas'.",
+        "feedback_correct": "Tepat sekali! Kalimat tersebut baku menggunakan kata 'asas'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Bentuk kata serapan yang baku adalah 'asas'.",
+        "feedback_lv3": "Versi kalimat yang tepat adalah 'Keadilan merupakan asas utama dalam penegakan hukum.' karena menggunakan kata serapan baku 'asas'."
+      }
+    },
+    {
+      "difficulty": "sukar",
+      "activity_name": "Penulisan Kata",
+      "module_id": "172594",
+      "activity_id": "74131",
+      "id": "pk_2_c6",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 6,
+      "type": "construct_from_tokens",
+      "content": {
+        "poin": 10,
+        "instruction": "Rangkailah potongan kata berikut menjadi kalimat baku yang utuh!",
+        "question": "Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut?",
+        "word_pool": [
+          "walikota",
+          "oleh",
+          "dibuat",
+          "wali",
+          "Keputusan",
+          ".",
+          "kota",
+          "tersebut",
+          "wali-kota"
+        ],
+        "correct": "Keputusan tersebut dibuat oleh wali kota.",
+        "hint": "Sebutan jabatan 'wali kota' bukan bentuk terikat sehingga ditulis terpisah dan diakhiri tanda titik.",
+        "feedback_correct": "Sempurna! Kamu berhasil merangkai kalimat baku beserta tanda bacanya.",
+        "feedback_lv1": "Jawaban Anda kurang tepat",
+        "feedback_lv2": "Pilihlah 'wali' dan 'kota' secara terpisah dengan spasi, lalu tambahkan tanda titik di akhir",
+        "feedback_lv3": "Penulisan yang baku adalah 'Keputusan tersebut dibuat oleh wali kota.' menggunakan spasi dan tanda titik."
+      }
+    },
+    {
+      "difficulty": "sukar",
+      "activity_name": "Pemakaian Huruf Kapital dan Huruf Miring",
+      "module_id": "172594",
+      "activity_id": "74130",
+      "id": "hkm_12_c6",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 6,
+      "type": "construct_from_tokens",
+      "content": {
+        "poin": 10,
+        "instruction": "Kombinasikan potongan kata!",
+        "question": "Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut?",
+        "word_pool": [
+          "*Azab dan Sengsara*",
+          "Azab dan Sengsara",
+          "“Azab dan Sengsara”",
+          "merupakan",
+          "roman",
+          "karya",
+          "Merari",
+          "Siregar",
+          "."
+        ],
+        "correct": "*Azab dan Sengsara* merupakan roman karya Merari Siregar.",
+        "hint": "Pilih token judul roman '*Azab dan Sengsara*' yang dicetak miring.",
+        "feedback_correct": "Sempurna! Kamu berhasil menyusun kalimat baku beserta ejaan judul roman yang tepat.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Pastikan memilih token '*Azab dan Sengsara*' dengan huruf miring.",
+        "feedback_lv3": "Penulisan yang baku adalah '*Azab dan Sengsara* merupakan roman karya Merari Siregar.' dengan huruf miring pada judul roman."
+      }
+    },
+    {
+      "difficulty": "sukar",
+      "activity_name": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+      "module_id": "172594",
+      "activity_id": "74132",
+      "id": "us_9_c6",
+      "module_name": "Materi: Ejaan",
+      "bloom_level": 6,
+      "type": "construct_from_tokens",
+      "content": {
+        "poin": 10,
+        "instruction": "Kombinasikan potongan kata!",
+        "question": "Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut?",
+        "word_pool": [
+          "Pemerintah",
+          "sedang",
+          "mengurus",
+          "legalisasi",
+          "legalisir",
+          "dokumen",
+          "resmi",
+          "tersebut."
+        ],
+        "correct": "Pemerintah sedang mengurus legalisasi dokumen resmi tersebut.",
+        "hint": "Pilih token kata baku 'legalisasi'.",
+        "feedback_correct": "Sempurna! Kamu berhasil menyusun kalimat baku dengan kata serapan 'legalisasi'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Pastikan memilih token kata 'legalisasi'.",
+        "feedback_lv3": "Penulisan yang baku adalah 'Pemerintah sedang mengurus legalisasi dokumen resmi tersebut.' dengan kata baku 'legalisasi'."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Pembentukan Kata",
+      "module_id": "172595",
+      "activity_id": "74134",
+      "id": "bk_11_c1",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 1,
+      "type": "true_false",
+      "content": {
+        "poin": 10,
+        "instruction": "Identifikasi pembentukan kata yang benar!",
+        "question": "Apakah bentukan kata meN- dari kata dasar 'produksi' yang tepat adalah 'memproduksi'?",
+        "correct": "Benar",
+        "answers": ["Benar", "Salah"],
+        "hint": "Perhatikan aturan pengimbuhan meN- pada kata dasar yang diawali gugus konsonan (kluster 'pr').",
+        "feedback_correct": "Tepat! Awalan meN- + produksi tidak meluluhkan huruf 'p' karena diikuti konsonan 'r', sehingga menjadi 'memproduksi'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Kata 'memproduksi' dinyatakan BENAR.",
+        "feedback_lv3": "Jawaban yang benar adalah 'Benar'. Pengimbuhan meN- pada kata dasar berawalan kluster 'pr' tidak meluluhkan konsonan awal 'p'."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Pembentukan Kata",
+      "module_id": "172595",
+      "activity_id": "74134",
+      "id": "bk_12_c1",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 1,
+      "type": "true_false",
+      "content": {
+        "poin": 10,
+        "instruction": "Identifikasi pembentukan kata yang benar!",
+        "question": "Bagaimanakah bentukan kata verba baku dari kata dasar 'samping' dengan konfiks meN-...-kan?",
+        "correct": "Huruf 's' luluh menjadi 'menyampingkan'",
+        "answers": [
+          "Huruf 's' luluh menjadi 'menyampingkan'",
+          "Menggunakan prefiks ganda menjadi 'mengenyampingkan'"
+        ],
+        "hint": "Perhatikan peluluhan konsonan 's' awal pada kata dasar 'samping'.",
+        "feedback_correct": "Tepat! Bentukan verba baku langsung dari kata dasar 'samping' adalah 'menyampingkan'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Konsonan 's' pada kata dasar 'samping' luluh menjadi 'ny' saat diimbuhi meN-...-kan.",
+        "feedback_lv3": "Jawaban yang benar adalah 'Huruf 's' luluh menjadi 'menyampingkan''. Menurut kaidah Tata Bahasa Baku Bahasa Indonesia, bentukan verba langsung dari kata dasar 'samping' + meN-...-kan yang baku adalah 'menyampingkan'."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Pemakaian Pembentukan Kata dalam Kalimat",
+      "module_id": "172595",
+      "activity_id": "74135",
+      "id": "pbk_1_c1",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 1,
+      "type": "true_false",
+      "content": {
+        "poin": 10,
+        "instruction": "Identifikasi pembentukan kata yang benar!",
+        "question": "Bagaimanakah penggunaan kata verba 'mengajari' jika diikuti langsung oleh objek penderita/penerima (orang)?",
+        "correct": "Tepat jika diikuti objek penerima (orang)",
+        "answers": [
+          "Tepat jika diikuti objek penerima (orang)",
+          "Harus diganti menjadi 'mengajarkan'"
+        ],
+        "hint": "Perhatikan objek yang mengikuti verba mengajari (penerima/orang) dan mengajarkan (materi/hal).",
+        "feedback_correct": "Tepat! Verba 'mengajari' digunakan jika diikuti langsung oleh objek penderita/penerima (orang).",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Verba 'mengajari' diikuti objek orang, sedangkan 'mengajarkan' diikuti objek hal/materi.",
+        "feedback_lv3": "Jawaban yang benar adalah 'Tepat jika diikuti objek penerima (orang)'. Menurut Tata Bahasa Baku Bahasa Indonesia, verba 'mengajari' berarti memberi pelajaran kepada seseorang (misalnya 'mengajari mahasiswa')."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Pemakaian Pembentukan Kata dalam Kalimat",
+      "module_id": "172595",
+      "activity_id": "74135",
+      "id": "pbk_2_c1",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 1,
+      "type": "true_false",
+      "content": {
+        "poin": 10,
+        "instruction": "Identifikasi pembentukan kata yang benar!",
+        "question": "Bagaimanakah penulisan verba yang tepat untuk menyatakan membebaskan atau memecat orang dari pekerjaan/jabatan?",
+        "correct": "Menggunakan kata 'memberhentikan'",
+        "answers": [
+          "Menggunakan kata 'memberhentikan'",
+          "Menggunakan kata 'menghentikan'"
+        ],
+        "hint": "Bedakan kata 'memberhentikan' (untuk orang/jabatan) dengan 'menghentikan' (untuk benda/gerakan).",
+        "feedback_correct": "Tepat! Kata 'memberhentikan' digunakan untuk membebastugaskan atau memecat pegawai.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Kata 'menghentikan' berarti membuat sesuatu berhenti bergerak, bukan memecat orang.",
+        "feedback_lv3": "Jawaban yang benar adalah 'Menggunakan kata 'memberhentikan''. Menurut KBBI dan Tata Bahasa Baku Bahasa Indonesia, kata yang tepat untuk memecat pegawai dari jabatannya adalah 'memberhentikan'."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Pembentukan Kata",
+      "module_id": "172595",
+      "activity_id": "74134",
+      "id": "bk_11_c2",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 2,
+      "type": "quiz-mc",
+      "content": {
+        "poin": 10,
+        "instruction": "Bedakan penulisan yang benar!",
+        "question": "Manakah bentukan kata berimbuhan meN- dari kata dasar 'produksi' yang baku?",
+        "correct": "memproduksi",
+        "answers": [
+          "memproduksi",
+          "memroduksi",
+          "memproduksikan",
+          "mem-produksi"
+        ],
+        "hint": "Cari opsi yang tidak meluluhkan huruf 'p' awal karena merupakan kluster (pr).",
+        "feedback_correct": "Tepat! Penulisan baku adalah 'memproduksi'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Bentuk yang tidak luluh 'memproduksi' ditetapkan sebagai jawaban benar.",
+        "feedback_lv3": "Penulisan yang tepat adalah 'memproduksi'. meN- + produksi menjadi 'memproduksi'."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Pembentukan Kata",
+      "module_id": "172595",
+      "activity_id": "74134",
+      "id": "bk_12_c2",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 2,
+      "type": "quiz-mc",
+      "content": {
+        "poin": 10,
+        "instruction": "Bedakan penulisan yang benar!",
+        "question": "Manakah bentukan kata verba baku dari kata dasar 'samping'?",
+        "correct": "menyampingkan",
+        "answers": [
+          "menyampingkan",
+          "mengenyampingkan",
+          "mensampingkan",
+          "mengsampingkan"
+        ],
+        "hint": "Cari opsi yang meluluhkan huruf 's' awal menjadi 'ny'.",
+        "feedback_correct": "Tepat! Penulisan baku adalah 'menyampingkan'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Bentukan kata dari kata dasar 'samping' meluluhkan konsonan 's' menjadi 'ny'.",
+        "feedback_lv3": "Penulisan yang tepat adalah 'menyampingkan'. Berdasarkan kaidah pembentukan kata, meN- + samping + -kan menjadi 'menyampingkan'."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Pemakaian Pembentukan Kata dalam Kalimat",
+      "module_id": "172595",
+      "activity_id": "74135",
+      "id": "pbk_1_c2",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 2,
+      "type": "quiz-mc",
+      "content": {
+        "poin": 10,
+        "instruction": "Bedakan penulisan yang benar!",
+        "question": "Manakah penggunaan bentukan kata verba yang tepat dalam struktur kalimat berobjek ganda berikut?",
+        "correct": "mengajari mahasiswa ilmu komputer",
+        "answers": [
+          "mengajari mahasiswa ilmu komputer",
+          "mengajarkan mahasiswa ilmu komputer",
+          "mengajari ilmu komputer mahasiswa",
+          "mengajarkan ke mahasiswa ilmu komputer"
+        ],
+        "hint": "Cari opsi yang menggunakan verba 'mengajari' sebelum objek orang.",
+        "feedback_correct": "Tepat! Penulisan baku adalah 'mengajari mahasiswa ilmu komputer'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Gunakan 'mengajari' jika objek langsungnya adalah penerima (mahasiswa).",
+        "feedback_lv3": "Penulisan yang tepat adalah 'mengajari mahasiswa ilmu komputer'. Berdasarkan kaidah pembentukan kata, verba 'mengajari' berpasangan dengan objek orang."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Pemakaian Pembentukan Kata dalam Kalimat",
+      "module_id": "172595",
+      "activity_id": "74135",
+      "id": "pbk_2_c2",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 2,
+      "type": "quiz-mc",
+      "content": {
+        "poin": 10,
+        "instruction": "Bedakan penulisan yang benar!",
+        "question": "Manakah bentukan kata verba yang tepat untuk memecat atau membebastugaskan pegawai?",
+        "correct": "memberhentikan pegawai",
+        "answers": [
+          "memberhentikan pegawai",
+          "menghentikan pegawai",
+          "terhentikan pegawai",
+          "penghentian pegawai"
+        ],
+        "hint": "Cari opsi verba yang berimbuhan meN-ber-hentikan.",
+        "feedback_correct": "Tepat! Penulisan baku untuk memecat pegawai adalah 'memberhentikan pegawai'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Gunakan kata 'memberhentikan' untuk konteks pemecatan pegawai.",
+        "feedback_lv3": "Penulisan yang tepat adalah 'memberhentikan pegawai'. Berdasarkan kaidah pembentukan kata, verba yang baku untuk memecat pegawai adalah 'memberhentikan'."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Pembentukan Kata",
+      "module_id": "172595",
+      "activity_id": "74134",
+      "id": "bk_11_c3",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 3,
+      "type": "fill_in_blank",
+      "content": {
+        "poin": 10,
+        "instruction": "Tentukan kata yang tepat!",
+        "question": "Pabrik itu [BLANK] ribuan unit pakaian setiap hari.",
+        "answers": [
+          "memproduksi",
+          "memroduksi",
+          "memproduksikan",
+          "mem-produksi"
+        ],
+        "correct": "memproduksi",
+        "hint": "Pilihlah bentuk kata baku 'memproduksi'.",
+        "feedback_correct": "Sempurna! Kata 'memproduksi' tepat dan baku.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Gunakan bentuk baku 'memproduksi'.",
+        "feedback_lv3": "Jawaban yang benar adalah 'memproduksi'. Kalimat bakunya adalah 'Pabrik itu memproduksi ribuan unit pakaian setiap hari.'."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Pemakaian Pembentukan Kata dalam Kalimat",
+      "module_id": "172595",
+      "activity_id": "74135",
+      "id": "pbk_1_c3",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 3,
+      "type": "fill_in_blank",
+      "content": {
+        "poin": 10,
+        "instruction": "Tentukan kata yang tepat!",
+        "question": "Pendiri Microsoft, Bill Gates, [BLANK] mahasiswa Indonesia ilmu jaringan komputer di Institut Teknologi Bandung.",
+        "answers": ["mengajari", "mengajarkan", "pengajaran", "terajari"],
+        "correct": "mengajari",
+        "hint": "Pilihlah bentuk kata verba yang tepat diikuti objek orang 'mahasiswa'.",
+        "feedback_correct": "Sempurna! Kata 'mengajari' tepat dan baku.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Gunakan bentuk 'mengajari' karena objek langsungnya adalah orang.",
+        "feedback_lv3": "Jawaban yang benar adalah 'mengajari'. Kalimat bakunya adalah 'Pendiri Microsoft, Bill Gates, mengajari mahasiswa Indonesia ilmu jaringan komputer di Institut Teknologi Bandung.'."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Pembentukan Kata",
+      "module_id": "172595",
+      "activity_id": "74134",
+      "id": "bk_12_c3",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 3,
+      "type": "fill_in_blank",
+      "content": {
+        "poin": 10,
+        "instruction": "Tentukan kata yang tepat!",
+        "question": "Kita tidak boleh [BLANK] pendapat orang lain saat bermusyawarah.",
+        "answers": [
+          "menyampingkan",
+          "mengenyampingkan",
+          "mensampingkan",
+          "mengsampingkan"
+        ],
+        "correct": "menyampingkan",
+        "hint": "Pilihlah bentuk kata baku yang luluh konsonan 's'-nya.",
+        "feedback_correct": "Sempurna! Kata 'menyampingkan' tepat dan baku.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Gunakan bentuk 'menyampingkan' yang luluh dari kata 'samping'.",
+        "feedback_lv3": "Jawaban yang benar adalah 'menyampingkan'. Kalimat bakunya adalah 'Kita tidak boleh menyampingkan pendapat orang lain saat bermusyawarah.'."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Pemakaian Pembentukan Kata dalam Kalimat",
+      "module_id": "172595",
+      "activity_id": "74135",
+      "id": "pbk_2_c3",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 3,
+      "type": "fill_in_blank",
+      "content": {
+        "poin": 10,
+        "instruction": "Tentukan kata yang tepat!",
+        "question": "Bill Gates [BLANK] dua pegawainya akibat kebocoran data perusahaan.",
+        "answers": [
+          "memberhentikan",
+          "menghentikan",
+          "penghentian",
+          "terhenti"
+        ],
+        "correct": "memberhentikan",
+        "hint": "Pilihlah bentuk kata verba yang bermakna memecat pegawai.",
+        "feedback_correct": "Sempurna! Kata 'memberhentikan' tepat dan baku.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Gunakan bentuk 'memberhentikan' untuk pemecatan pegawai.",
+        "feedback_lv3": "Jawaban yang benar adalah 'memberhentikan'. Kalimat bakunya adalah 'Bill Gates memberhentikan dua pegawainya akibat kebocoran data perusahaan.'."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Pembentukan Kata",
+      "module_id": "172595",
+      "activity_id": "74134",
+      "id": "bk_11_c4",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 4,
+      "type": "highlight_error",
+      "content": {
+        "poin": 10,
+        "instruction": "Deteksi kata yang salah!",
+        "question": "Manakah kata yang tidak baku pembentukannya dalam kalimat berikut?",
+        "tokens": [
+          "Pabrik",
+          "itu",
+          "memroduksi",
+          "ribuan",
+          "unit",
+          "pakaian",
+          "setiap",
+          "hari."
+        ],
+        "correct_token_index": 2,
+        "error_word": "memroduksi",
+        "fix_word": "memproduksi",
+        "hint": "Cari kata berimbuhan meN- yang meluluhkan huruf 'p' padahal diawali kluster.",
+        "feedback_correct": "Tepat sekali! Kata 'memroduksi' tidak baku dan perlu disesuaikan menjadi 'memproduksi'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Bentuk yang tepat adalah 'memproduksi'.",
+        "feedback_lv3": "Penulisan yang perlu disesuaikan adalah 'memroduksi'. Jawaban yang benar adalah 'memproduksi' sehingga kalimat bakunya menjadi 'Pabrik itu memproduksi ribuan unit pakaian setiap hari.'."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Pembentukan Kata",
+      "module_id": "172595",
+      "activity_id": "74134",
+      "id": "bk_12_c4",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 4,
+      "type": "highlight_error",
+      "content": {
+        "poin": 10,
+        "instruction": "Deteksi kata yang salah!",
+        "question": "Manakah kata yang tidak baku pembentukannya dalam kalimat berikut?",
+        "tokens": [
+          "Kita",
+          "tidak",
+          "boleh",
+          "mengenyampingkan",
+          "pendapat",
+          "orang",
+          "lain."
+        ],
+        "correct_token_index": 3,
+        "error_word": "mengenyampingkan",
+        "fix_word": "menyampingkan",
+        "hint": "Cari kata verba dari kata dasar 'samping' yang diberi imbuhan berlebihan.",
+        "feedback_correct": "Tepat sekali! Kata 'mengenyampingkan' kurang tepat dan sebaiknya diganti 'menyampingkan'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Bentukan baku dari kata 'samping' adalah 'menyampingkan'.",
+        "feedback_lv3": "Penulisan yang kurang tepat adalah 'mengenyampingkan'. Jawaban yang benar adalah 'menyampingkan' sehingga kalimat bakunya menjadi 'Kita tidak boleh menyampingkan pendapat orang lain.'."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Pemakaian Pembentukan Kata dalam Kalimat",
+      "module_id": "172595",
+      "activity_id": "74135",
+      "id": "pbk_1_c4",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 4,
+      "type": "highlight_error",
+      "content": {
+        "poin": 10,
+        "instruction": "Deteksi kata yang salah!",
+        "question": "Manakah kata yang salah pembentukannya dalam kalimat berikut?",
+        "tokens": [
+          "Pendiri",
+          "Microsoft,",
+          "Bill",
+          "Gates,",
+          "mengajarkan",
+          "mahasiswa",
+          "Indonesia",
+          "ilmu",
+          "jaringan",
+          "komputer",
+          "di",
+          "ITB."
+        ],
+        "correct_token_index": 4,
+        "error_word": "mengajarkan",
+        "fix_word": "mengajari",
+        "hint": "Cari kata verba berakhiran '-kan' yang diikuti langsung oleh objek orang.",
+        "feedback_correct": "Tepat sekali! Kata 'mengajarkan' tidak tepat dan seharusnya 'mengajari'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Verba sebelum objek orang 'mahasiswa' harus menggunakan 'mengajari'.",
+        "feedback_lv3": "Penulisan yang salah adalah 'mengajarkan'. Jawaban yang benar adalah 'mengajari' sehingga kalimat bakunya menjadi 'Pendiri Microsoft, Bill Gates, mengajari mahasiswa Indonesia ilmu jaringan komputer di ITB.'."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Pemakaian Pembentukan Kata dalam Kalimat",
+      "module_id": "172595",
+      "activity_id": "74135",
+      "id": "pbk_2_c4",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 4,
+      "type": "highlight_error",
+      "content": {
+        "poin": 10,
+        "instruction": "Deteksi kata yang salah!",
+        "question": "Manakah kata yang salah pembentukannya dalam kalimat berikut?",
+        "tokens": [
+          "Bill",
+          "Gates",
+          "menghentikan",
+          "dua",
+          "pegawainya",
+          "akibat",
+          "kebocoran",
+          "data",
+          "perusahaan",
+          "."
+        ],
+        "correct_token_index": 2,
+        "error_word": "menghentikan",
+        "fix_word": "memberhentikan",
+        "hint": "Cari kata verba pemecatan pegawai yang ditulis 'menghentikan'.",
+        "feedback_correct": "Tepat sekali! Kata 'menghentikan' tidak tepat dan seharusnya 'memberhentikan'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Untuk memecat pegawai, kata yang tepat adalah 'memberhentikan'.",
+        "feedback_lv3": "Penulisan yang salah adalah 'menghentikan'. Jawaban yang benar adalah 'memberhentikan' sehingga kalimat bakunya menjadi 'Bill Gates memberhentikan dua pegawainya akibat kebocoran data perusahaan.'."
+      }
+    },
+    {
+      "difficulty": "sukar",
+      "activity_name": "Pembentukan Kata",
+      "module_id": "172595",
+      "activity_id": "74134",
+      "id": "bk_11_c5",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 5,
+      "type": "choose_best_version",
+      "content": {
+        "poin": 10,
+        "instruction": "Nilai kalimat yang tepat!",
+        "question": "Manakah versi kalimat dengan pembentukan kata yang paling tepat dan baku?",
+        "correct": "Pabrik itu memproduksi ribuan unit pakaian setiap hari.",
+        "answers": [
+          "Pabrik itu memproduksi ribuan unit pakaian setiap hari.",
+          "Pabrik itu memroduksi ribuan unit pakaian setiap hari.",
+          "Pabrik itu memproduksikan ribuan unit pakaian setiap hari.",
+          "Pabrik itu mem-produksi ribuan unit pakaian setiap hari."
+        ],
+        "hint": "Cermati pembentukan kata 'memproduksi'.",
+        "feedback_correct": "Tepat sekali! Kalimat tersebut baku menggunakan kata 'memproduksi'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Bentuk kata berimbuhan baku adalah 'memproduksi'.",
+        "feedback_lv3": "Versi kalimat yang tepat adalah 'Pabrik itu memproduksi ribuan unit pakaian setiap hari.' karena menggunakan pembentukan kata 'memproduksi'."
+      }
+    },
+    {
+      "difficulty": "sukar",
+      "activity_name": "Pemakaian Pembentukan Kata dalam Kalimat",
+      "module_id": "172595",
+      "activity_id": "74135",
+      "id": "pbk_1_c5",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 5,
+      "type": "choose_best_version",
+      "content": {
+        "poin": 10,
+        "instruction": "Nilai kalimat yang tepat!",
+        "question": "Manakah versi kalimat dengan pembentukan kata yang paling tepat?",
+        "correct": "Pendiri Microsoft, Bill Gates, mengajari mahasiswa Indonesia ilmu jaringan komputer di Institut Teknologi Bandung.",
+        "answers": [
+          "Pendiri Microsoft, Bill Gates, mengajari mahasiswa Indonesia ilmu jaringan komputer di Institut Teknologi Bandung.",
+          "Pendiri Microsoft, Bill Gates, mengajarkan mahasiswa Indonesia ilmu jaringan komputer di Institut Teknologi Bandung.",
+          "Pendiri Microsoft, Bill Gates, pengajaran mahasiswa Indonesia ilmu jaringan komputer di Institut Teknologi Bandung.",
+          "Pendiri Microsoft, Bill Gates, terajari mahasiswa Indonesia ilmu jaringan komputer di Institut Teknologi Bandung."
+        ],
+        "hint": "Cermati penggunaan kata 'mengajari' sebelum objek mahasiswa.",
+        "feedback_correct": "Tepat sekali! Kalimat tersebut baku menggunakan kata 'mengajari'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Bentuk kata berimbuhan yang baku sebelum objek orang adalah 'mengajari'.",
+        "feedback_lv3": "Versi kalimat yang tepat adalah 'Pendiri Microsoft, Bill Gates, mengajari mahasiswa Indonesia ilmu jaringan komputer di Institut Teknologi Bandung.' karena menggunakan kata baku 'mengajari'."
+      }
+    },
+    {
+      "difficulty": "sukar",
+      "activity_name": "Pembentukan Kata",
+      "module_id": "172595",
+      "activity_id": "74134",
+      "id": "bk_11_c6",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 6,
+      "type": "construct_from_tokens",
+      "content": {
+        "poin": 10,
+        "instruction": "Kombinasikan potongan kata!",
+        "question": "Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut?",
+        "word_pool": [
+          "Pabrik",
+          "itu",
+          "memproduksi",
+          "memroduksi",
+          "ribuan",
+          "unit",
+          "pakaian",
+          "setiap",
+          "hari."
+        ],
+        "correct": "Pabrik itu memproduksi ribuan unit pakaian setiap hari.",
+        "hint": "Pilih token kata 'memproduksi'.",
+        "feedback_correct": "Sempurna! Kamu berhasil menyusun kalimat baku dengan kata 'memproduksi'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Pastikan memilih token 'memproduksi'.",
+        "feedback_lv3": "Penulisan yang baku adalah 'Pabrik itu memproduksi ribuan unit pakaian setiap hari.' dengan kata 'memproduksi'."
+      }
+    },
+    {
+      "difficulty": "sukar",
+      "activity_name": "Pemakaian Pembentukan Kata dalam Kalimat",
+      "module_id": "172595",
+      "activity_id": "74135",
+      "id": "pbk_1_c6",
+      "module_name": "Materi: Tata Kata",
+      "bloom_level": 6,
+      "type": "construct_from_tokens",
+      "content": {
+        "poin": 10,
+        "instruction": "Kombinasikan potongan kata!",
+        "question": "Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut?",
+        "word_pool": [
+          "Pendiri",
+          "Microsoft,",
+          "Bill",
+          "Gates,",
+          "mengajari",
+          "mengajarkan",
+          "mahasiswa",
+          "Indonesia",
+          "ilmu",
+          "jaringan",
+          "komputer",
+          "di",
+          "Institut",
+          "Teknologi",
+          "Bandung."
+        ],
+        "correct": "Pendiri Microsoft, Bill Gates, mengajari mahasiswa Indonesia ilmu jaringan komputer di Institut Teknologi Bandung.",
+        "hint": "Pilih token kata baku 'mengajari'.",
+        "feedback_correct": "Sempurna! Kamu berhasil menyusun kalimat baku dengan kata 'mengajari'.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Pastikan memilih token 'mengajari'.",
+        "feedback_lv3": "Penulisan yang baku adalah 'Pendiri Microsoft, Bill Gates, mengajari mahasiswa Indonesia ilmu jaringan komputer di Institut Teknologi Bandung.' dengan kata baku 'mengajari'."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Kalimat yang Terpengaruh Struktur Bahasa Daerah",
+      "module_id": "172596",
+      "activity_id": "74137",
+      "id": "ktsbd_1_c1",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 1,
+      "type": "true_false",
+      "content": {
+        "poin": 10,
+        "instruction": "Identifikasi kalimat efektif!",
+        "question": "Kalimat 'Pemerintah Kota Yokohama berusaha mengikuti perkembangan zaman, tetapi tetap menghormati seni tradisional Jepang.' merupakan contoh kalimat efektif.",
+        "correct": "Benar",
+        "answers": ["Benar", "Salah"],
+        "hint": "Cermati kesepadanan struktur dan ketepatan pilihan kata (diksi) yang digunakan dalam kalimat.",
+        "feedback_correct": "Jawaban Anda benar! Kalimat tersebut menggunakan diksi yang lugas dan struktur baku.",
+        "feedback_lv1": "Jawaban Anda salah.",
+        "feedback_lv2": "Penggunaan frasa 'berusaha mengikuti perkembangan zaman' lebih lugas dan efektif.",
+        "feedback_lv3": "Kalimat tersebut bernilai 'Benar' karena sudah memenuhi kaidah keefektifan kalimat, yaitu mengonstruksi gagasan secara lugas dengan pilihan kata yang baku serta struktur hemat."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Kalimat yang Terpengaruh Struktur Bahasa Daerah",
+      "module_id": "172596",
+      "activity_id": "74137",
+      "id": "ktsbd_2_c1",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 1,
+      "type": "true_false",
+      "content": {
+        "poin": 10,
+        "instruction": "Identifikasi kalimat efektif!",
+        "question": "Kalimat 'Jadi, bisa dibilang asteroid 2024 PT5 ini seperti seorang pengunjung yang mampir sebentar ke Bumi.' merupakan contoh kalimat baku dan efektif.",
+        "correct": "Salah",
+        "answers": ["Benar", "Salah"],
+        "hint": "Perhatikan penggunaan ragam lisan 'bisa dibilang' dan pilihan kata 'mampir sebentar'.",
+        "feedback_correct": "Jawaban Anda benar! Kalimat tersebut memang tidak efektif karena terpengaruh ragam lisan/informal.",
+        "feedback_lv1": "Jawaban Anda salah.",
+        "feedback_lv2": "Kalimat tersebut menggunakan ungkapan informal 'bisa dibilang' dan kata lisan 'mampir' yang tidak sesuai dengan kaidah baku.",
+        "feedback_lv3": "Pernyataan bernilai 'Salah' karena kalimat tersebut terpengaruh ragam lisan/daerah. Bentuk bakunya menggunakan ungkapan 'Dengan demikian' untuk menggantikan 'jadi, bisa dibilang' serta kata 'singgah sejenak' untuk menggantikan 'mampir sebentar'."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Kalimat Mubazir",
+      "module_id": "172596",
+      "activity_id": "74142",
+      "id": "km_1_c1",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 1,
+      "type": "true_false",
+      "content": {
+        "poin": 10,
+        "instruction": "Identifikasi pemakaian kata mubazir!",
+        "question": "Apakah penggunaan gabungan kata 'adalah merupakan' secara bersamaan dalam satu kalimat tergolong mubazir?",
+        "correct": "Benar",
+        "answers": ["Benar", "Salah"],
+        "hint": "Perhatikan dua kata perangkai definisi yang digunakan secara berderetan.",
+        "feedback_correct": "Tepat! Penggunaan 'adalah merupakan' secara bersamaan tergolong mubazir karena keduanya bermakna sama.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Kata 'adalah' dan 'merupakan' memiliki fungsi/makna definisi yang sama.",
+        "feedback_lv3": "Penggunaan kata bermakna sama seperti 'adalah merupakan' tergolong mubazir sehingga cukup pilih salah satu saja."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Kalimat Mubazir",
+      "module_id": "172596",
+      "activity_id": "74142",
+      "id": "km_2_c1",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 1,
+      "type": "true_false",
+      "content": {
+        "poin": 10,
+        "instruction": "Identifikasi pemakaian kata mubazir!",
+        "question": "Apakah penggunaan gabungan kata 'disebabkan karena' secara bersamaan dalam satu kalimat tergolong mubazir?",
+        "correct": "Benar",
+        "answers": ["Benar", "Salah"],
+        "hint": "Perhatikan dua kata penunjuk hubungan sebab-akibat yang digunakan secara berderetan.",
+        "feedback_correct": "Tepat! Penggunaan 'disebabkan karena' secara bersamaan tergolong mubazir.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Kata 'disebabkan' dan 'karena' sama-sama menunjukkan hubungan sebab-akibat.",
+        "feedback_lv3": "Penggunaan kata bermakna sama seperti 'disebabkan karena' tergolong mubazir sehingga cukup pilih salah satu saja."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Kalimat Mubazir",
+      "module_id": "172596",
+      "activity_id": "74142",
+      "id": "km_3_c1",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 1,
+      "type": "true_false",
+      "content": {
+        "poin": 10,
+        "instruction": "Identifikasi pemakaian kata mubazir!",
+        "question": "Apakah penambahan frasa 'dengan kakinya' setelah kata 'menendang' tergolong mubazir?",
+        "correct": "Benar",
+        "answers": ["Benar", "Salah"],
+        "hint": "Perhatikan bahwa tindakan menendang secara alamiah sudah menggunakan kaki.",
+        "feedback_correct": "Tepat! Tindakan menendang sudah pasti menggunakan kaki sehingga frasa 'dengan kakinya' tergolong mubazir.",
+        "feedback_lv1": "Jawaban Anda kurang tepat.",
+        "feedback_lv2": "Kata 'menendang' sudah mengandung arti menggunakan kaki.",
+        "feedback_lv3": "Penambahan frasa 'dengan kakinya' setelah kata 'menendang' tergolong mubazir karena tindakan menendang secara otomatis dilakukan dengan kaki."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Kalimat yang Terpengaruh Struktur Bahasa Asing",
+      "module_id": "172596",
+      "activity_id": "74136",
+      "id": "ktba_1_c2",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 2,
+      "type": "quiz-mc",
+      "content": {
+        "poin": 10,
+        "instruction": "Bedakan penulisan yang benar!",
+        "question": "Manakah pengganti kata 'di mana' yang paling tepat dan baku untuk memperbaiki struktur kalimat yang terpengaruh bahasa asing berikut?\n'Aturan ekspor pasir laut ini tertuang dalam PP Nomor 26 Tahun 2023 tentang Pengelolaan Hasil Sedimentasi di Laut [di mana] negara memegang peran kunci perlindungan dan pelestarian laut.'",
+        "correct": "tempat",
+        "answers": ["tempat", "yang mana", "hal mana", "di mana"],
+        "hint": "Cari kata penanda hubungan tempat/lokasi yang alami dan sesuai kaidah bahasa Indonesia untuk menggantikan 'where' asing.",
+        "feedback_correct": "Tepat sekali! Kata 'tempat' merupakan padanan baku untuk menggantikan 'di mana' yang merujuk pada objek/lokasi peraturan/wadah.",
+        "feedback_lv1": "Jawaban Anda salah.",
+        "feedback_lv2": "Kata 'yang mana' dan 'hal mana' juga merupakan bentuk serapan struktur asing yang tidak baku dalam kalimat berita.",
+        "feedback_lv3": "Penulisan baku yang benar adalah 'tempat'. Kata 'di mana', 'yang mana', dan 'hal mana' dalam kalimat penyataan merupakan bentuk interferensi bahasa asing (seperti 'where' atau 'which') yang wajib dihindari dalam kalimat efektif ragam ilmiah."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Kalimat yang Terpengaruh Struktur Bahasa Asing",
+      "module_id": "172596",
+      "activity_id": "74136",
+      "id": "ktba_2_c2",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 2,
+      "type": "quiz-mc",
+      "content": {
+        "poin": 10,
+        "instruction": "Pilihlah bentuk pasangan konjungsi yang baku!",
+        "question": "Manakah bentuk kalimat yang tidak efektif dan terpengaruh struktur bahasa asing (seperti terjemahan 'not only... but also...') dari pilihan di bawah ini?",
+        "correct": "Bagi pemerintah, pelestarian Candi Borobudur bukan hanya berfokus pada bangunan itu sendiri, tetapi juga kawasan sekitarnya.",
+        "answers": [
+          "Bagi pemerintah, pelestarian Candi Borobudur bukan hanya berfokus pada bangunan itu sendiri, tetapi juga kawasan sekitarnya.",
+          "Bagi pemerintah, pelestarian Candi Borobudur tak sekadar berfokus pada bangunan itu sendiri, tetapi juga kawasan sekitarnya.",
+          "Bagi pemerintah, pelestarian Candi Borobudur tidak hanya berfokus pada bangunan itu sendiri, melainkan juga kawasan sekitarnya.",
+          "Bagi pemerintah, pelestarian Candi Borobudur bukan hanya berfokus pada bangunan itu sendiri, melainkan juga kawasan sekitarnya."
+        ],
+        "hint": "Cari penggunaan pasangan 'bukan hanya' yang dipasangkan secara salah dengan 'tetapi juga' (interferensi rancu).",
+        "feedback_correct": "Tepat sekali! Menggabungkan 'bukan hanya' dengan 'tetapi juga' merupakan bentuk perancuan struktur yang terpengaruh bahasa asing.",
+        "feedback_lv1": "Jawaban Anda salah.",
+        "feedback_lv2": "Ingat pasangannya: 'tidak hanya' dipasangkan dengan 'tetapi juga' / 'melainkan juga', sedangkan 'bukan hanya' dipasangkan dengan 'melainkan juga'.",
+        "feedback_lv3": "Jawaban yang tepat adalah opsi pertama. Penggunaan 'bukan hanya ... tetapi juga ...' merupakan kesalahan perancuan (kontaminasi) akibat pengaruh terjemahan harfiah bahasa asing. Pasangan yang baku adalah 'tidak hanya/tak sekadar ... tetapi juga ...' atau 'bukan hanya ... melainkan juga ...'."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Kalimat Nirlogis",
+      "module_id": "172596",
+      "activity_id": "74141",
+      "id": "knl_11_c2",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 2,
+      "type": "quiz-mc",
+      "content": {
+        "poin": 10,
+        "instruction": "Bedakan penulisan yang benar!",
+        "question": "Mengapa konstruksi kalimat tersebut dinilai nirlogis atau rancu secara struktur tata bahasa?",
+        "correct": "Frasa 'jawaban atas pertanyaan' tidak dihubungkan dengan kata tanya 'apakah' untuk menjelaskan objek pertanyaan yang dimaksud secara logis",
+        "answers": [
+          "Frasa 'jawaban atas pertanyaan' tidak dihubungkan dengan kata tanya 'apakah' untuk menjelaskan objek pertanyaan yang dimaksud secara logis",
+          "Nama jurnal 'Science of the Total Environment' seharusnya diterjemahkan secara harfiah ke dalam bahasa Indonesia",
+          "Tahun '2020' wajib ditulis dengan huruf Latin penuh di dalam karya ilmiah",
+          "Kata 'pohon' tidak boleh disandingkan dengan nama tanaman 'mangrove'"
+        ],
+        "hint": "Cermati kelengkapan kata tugas interogatif setelah frasa 'pertanyaan'.",
+        "feedback_correct": "Tepat sekali! Kata 'pertanyaan' memerlukan kata penghubung 'apakah' agar klausa berikutnya terhubung sebagai isi pertanyaan yang logis.",
+        "feedback_lv1": "Jawaban Anda salah.",
+        "feedback_lv2": "Pahami bahwa frasa 'pertanyaan' menuntut adanya konjungsi/kata tanya 'apakah' sebelum masuk ke klausa masalah yang diteliti.",
+        "feedback_lv3": "Kalimat ini nirlogis karena tanpa kata 'apakah', klausa 'pohon mangrove juga bisa mati...' berdiri sebagai klausa berita biasa yang tidak padu dengan frasa 'jawaban atas pertanyaan'."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Kalimat Nirlogis",
+      "module_id": "172596",
+      "activity_id": "74141",
+      "id": "knl_12_c2",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 2,
+      "type": "quiz-mc",
+      "content": {
+        "poin": 10,
+        "instruction": "Bedakan penulisan yang benar!",
+        "question": "Mengapa penggunaan kata 'sebagai' dalam kalimat tersebut dinilai tidak logis atau rancu secara struktur tata bahasa?",
+        "correct": "Kata 'sebagai' tidak dapat berfungsi langsung sebagai perangkai pewatas/penjelas yang mengikat frasa nominal 'tiga bakteri' dengan 'ancaman kritis'",
+        "answers": [
+          "Kata 'sebagai' tidak dapat berfungsi langsung sebagai perangkai pewatas/penjelas yang mengikat frasa nominal 'tiga bakteri' dengan 'ancaman kritis'",
+          "Singkatan 'WHO' wajib dipanjangkan menjadi World Health Organization dalam kalimat berita",
+          "Kata 'bakteri' seharusnya diubah menjadi bentuk jamak 'bakteri-bakteri'",
+          "Penggunaan tanda koma setelah kata 'mengatakan' dilarang dalam semua jenis kalimat baku"
+        ],
+        "hint": "Cermati kelayakan kata depan 'sebagai' dalam menjelaskan sifat atau predikasi dari objek 'bakteri'.",
+        "feedback_correct": "Tepat sekali! Kata 'sebagai' menggantung dan perlu diganti dengan kata penjelas seperti 'yang menjadi' agar maknanya logis.",
+        "feedback_lv1": "Jawaban Anda salah.",
+        "feedback_lv2": "Pahami bahwa kata 'sebagai' kurang pas dijadikan perangkai sifat/kategori dari kata 'bakteri'. Perlu kata hubung penjelas yang tepat.",
+        "feedback_lv3": "Kalimat ini nirlogis karena tanpa frasa penjelas 'yang menjadi', frasa 'tiga bakteri sebagai ancaman kritis' menjadi rumpang secara makna."
+      }
+    },
+    {
+      "difficulty": "mudah",
+      "activity_name": "Kalimat Nirlogis",
+      "module_id": "172596",
+      "activity_id": "74141",
+      "id": "knl_13_c2",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 2,
+      "type": "quiz-mc",
+      "content": {
+        "poin": 10,
+        "instruction": "Bedakan penulisan yang benar!",
+        "question": "Mengapa penggunaan frasa 'sistem kekebalan ... telah belajar mengenali' dinilai kurang logis dalam konteks ilmiah baku?",
+        "correct": "Terdapat ketidaksesuaian makna antara subjek 'sistem kekebalan' dengan tindakan 'belajar' yang merupakan aktivitas kognitif subjek bernyawa",
+        "answers": [
+          "Terdapat ketidaksesuaian makna antara subjek 'sistem kekebalan' dengan tindakan 'belajar' yang merupakan aktivitas kognitif subjek bernyawa",
+          "Penulisan nama ilmiah 'SARS-CoV-2' seharusnya ditulis menggunakan huruf cetak miring penuh",
+          "Frasa 'sebagian besar manusia' menyebabkan kata 'sistem' harus diubah menjadi bentuk jamak",
+          "Kata 'melalui' dilarang digunakan untuk mengawali keterangan cara dalam kalimat ilmiah"
+        ],
+        "hint": "Cermati hubungan nalar antara 'sistem kekebalan' dan ungkapan 'belajar'.",
+        "feedback_correct": "Tepat sekali! 'Belajar' adalah proses kognitif manusia. Untuk sistem biologis, penggunaan frasa seperti 'terbentuk untuk mengenali' atau 'mampu mengenali' jauh lebih logis.",
+        "feedback_lv1": "Jawaban Anda salah.",
+        "feedback_lv2": "Pahami bahwa atribusi kata 'belajar' pada objek sistem biologis menciptakan kerancuan makna (personifikasi yang tidak pada tempatnya dalam ragam ilmiah).",
+        "feedback_lv3": "Kalimat tersebut tidak logis karena 'sistem kekebalan' tidak 'belajar', melainkan 'terbentuk', 'terlatih', atau 'mampu mengenali' virus tersebut."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Kalimat Efektif",
+      "module_id": "172596",
+      "activity_id": "74138",
+      "id": "KTT_7_c3",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 3,
+      "type": "fill_in_blank",
+      "content": {
+        "poin": 10,
+        "instruction": "Tentukan kata yang tepat!",
+        "question": "Sebuah penelitian baru menemukan bahwa kecemasan dan stres yang terkait langsung dengan COVID-19 [BLANK] wanita dapat menyebabkan sejumlah masalah citra tubuh.",
+        "correct": "pada",
+        "answers": ["pada", "untuk", "kepada", "terhadap"],
+        "hint": "Isikan kata depan penunjuk sasaran kondisi psikologis.",
+        "feedback_correct": "Sempurna! Penempatan kata 'pada' di posisi ini melenyapkan ketaksaan.",
+        "feedback_lv1": "Jawaban Anda salah.",
+        "feedback_lv2": "Gunakan kata depan 'pada'.",
+        "feedback_lv3": "Kata 'pada' diletakkan langsung setelah topik gangguan untuk menegaskan subjek sasaran wanita."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Kalimat Efektif",
+      "module_id": "172596",
+      "activity_id": "74138",
+      "id": "KTT_5_c3",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 3,
+      "type": "fill_in_blank",
+      "content": {
+        "poin": 10,
+        "instruction": "Tentukan kata yang tepat!",
+        "question": "Upaya Ukrainisasi ini diperkuat dengan undang-undang [BLANK] tentang bahasa.",
+        "correct": "baru",
+        "answers": ["baru", "terbaru", "yang baru", "teranyar"],
+        "hint": "Masukkan kata sifat pewatas langsung setelah 'undang-undang'.",
+        "feedback_correct": "Sempurna! Makna kalimat menjadi fokus dan tidak bercabang.",
+        "feedback_lv1": "Jawaban Anda salah.",
+        "feedback_lv2": "Letakkan kata 'baru' sebelum kata 'tentang'.",
+        "feedback_lv3": "Kata 'baru' tepat ditempatkan langsung setelah 'undang-undang' untuk menandaskan bahwa undang-undangnya yang baru disahkan."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Kalimat Efektif",
+      "module_id": "172596",
+      "activity_id": "74144",
+      "id": "KTKK_1_c3",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 3,
+      "type": "fill_in_blank",
+      "content": {
+        "poin": 10,
+        "instruction": "Tentukan kata yang tepat!",
+        "question": "Banyak konser diselenggarakan di Jakarta [BLANK] tahun 2023 setelah pemerintah menyatakan PPKM selesai.",
+        "correct": "sepanjang",
+        "answers": [
+          "sepanjang",
+          "pada sepanjang",
+          "dalam sepanjang",
+          "di sepanjang pada"
+        ],
+        "hint": "Gunakan kata penanda waktu tunggal yang efektif.",
+        "feedback_correct": "Sempurna! Kata 'sepanjang' tepat untuk melengkapi penanda waktu tersebut.",
+        "feedback_lv1": "Jawaban Anda salah.",
+        "feedback_lv2": "Gunakan penanda waktu yang lugas tanpa menambahkan kata depan tambahan.",
+        "feedback_lv3": "Penulisan yang benar adalah 'sepanjang'. Kata ini sudah cukup menunjuk rentang waktu tanpa perlu tambahan kata 'pada' atau 'dalam'."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Kalimat Efektif",
+      "module_id": "172596",
+      "activity_id": "74144",
+      "id": "KTKK_3_c3",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 3,
+      "type": "fill_in_blank",
+      "content": {
+        "poin": 10,
+        "instruction": "Tentukan kata yang tepat!",
+        "question": "Saat ini, sudah banyak influencer yang [BLANK] ratusan miliar rupiah dari hasil membuat konten di media sosial.",
+        "correct": "berpenghasilan",
+        "answers": [
+          "berpenghasilan",
+          "kaya jumlahnya",
+          "berkaya total",
+          "kekayaan kaya"
+        ],
+        "hint": "Gunakan kata kerja berimbuhan ber- yang menyatakan memiliki pendapatan/penghasilan terukur.",
+        "feedback_correct": "Sempurna! Kata 'berpenghasilan' menjadikan kalimat terukur dan lugas.",
+        "feedback_lv1": "Jawaban Anda salah.",
+        "feedback_lv2": "Isi dengan kata kerja yang tepat untuk nominal angka pendapatan.",
+        "feedback_lv3": "Kata 'berpenghasilan' adalah pilihan paling efektif untuk menyatakan jumlah kuantitatif pendapatan secara logis."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Kalimat Efektif",
+      "module_id": "172596",
+      "activity_id": "74139",
+      "id": "KR_1_c4",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 4,
+      "type": "highlight_error",
+      "content": {
+        "poin": 10,
+        "instruction": "Deteksi kata yang salah!",
+        "question": "Manakah kata yang membuat kalimat berikut menjadi rancu karena menghalangi fungsi subjek?",
+        "tokens": [
+          "Dalam",
+          "sebuah",
+          "proyek",
+          "penelitian",
+          "baru",
+          "dimulai",
+          "untuk",
+          "menyelidiki",
+          "dampak",
+          "polusi",
+          "plastik",
+          "terhadap",
+          "monyet",
+          "hitam",
+          "sulawesi",
+          "alias",
+          "yaki",
+          "."
+        ],
+        "correct_token_index": 0,
+        "error_word": "Dalam",
+        "fix_word": "Sebuah",
+        "hint": "Cari kata depan di awal kalimat yang menyebabkan frasa 'sebuah proyek' menjadi keterangan, bukan subjek.",
+        "feedback_correct": "Tepat sekali! Kata 'Dalam' harus dihilangkan agar kalimat memiliki subjek yang jelas.",
+        "feedback_lv1": "Jawaban Anda salah.",
+        "feedback_lv2": "Kata depan di awal kalimat sering kali menjadi penyebab utama kerancuan struktur subjek.",
+        "feedback_lv3": "Kata yang salah adalah 'Dalam'. Menempatkan preposisi 'Dalam' di awal kalimat membuat frasa 'sebuah proyek penelitian baru' berfungsi sebagai Keterangan, sehingga kalimat tidak memiliki Subjek."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Kalimat Efektif",
+      "module_id": "172596",
+      "activity_id": "74139",
+      "id": "KR_2_c4",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 4,
+      "type": "highlight_error",
+      "content": {
+        "poin": 10,
+        "instruction": "Deteksi kata yang salah!",
+        "question": "Manakah kata yang posisinya tidak tepat sehingga menyebabkan kerancuan makna pada kalimat berikut?",
+        "tokens": [
+          "Penyuluh",
+          "menerangkan",
+          "cara",
+          "beternak",
+          "ayam",
+          "baru",
+          "kepada",
+          "para",
+          "petani",
+          "."
+        ],
+        "correct_token_index": 5,
+        "error_word": "baru",
+        "fix_word": "baru (dipindahkan setelah kata 'cara')",
+        "hint": "Cari kata yang berada di belakang 'ayam' padahal seharusnya menerangkan 'cara'.",
+        "feedback_correct": "Tepat sekali! Kata 'baru' salah posisi sehingga menimbulkan tafsiran 'ayam yang baru'.",
+        "feedback_lv1": "Jawaban Anda salah.",
+        "feedback_lv2": "Posisi kata 'baru' di akhir frasa menyebabkan salah penafsiran.",
+        "feedback_lv3": "Kata yang bermasalah adalah 'baru' pada indeks ke-5. Posisinya yang menyatu dengan 'ayam' membuat makna kalimat rancu. Kata 'baru' seharusnya dipindahkan ke setelah kata 'cara'."
+      }
+    },
+    {
+      "difficulty": "sedang",
+      "activity_name": "Kalimat Nirlengkap",
+      "module_id": "172596",
+      "activity_id": "74140",
+      "id": "knl_5_c4",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 4,
+      "type": "highlight_error",
+      "content": {
+        "poin": 10,
+        "instruction": "Deteksi kata yang salah!",
+        "question": "Deteksi kata tugas berlebih/perusak Induk Kalimat yang menyebabkan kalimat berikut menjadi nirlengkap!",
+        "tokens": [
+          "Jika",
+          "jarak",
+          "dan",
+          "kecepatannya",
+          "pas",
+          ",",
+          "maka",
+          "asteroid",
+          "tersebut",
+          "akan",
+          "terikat",
+          "sementara",
+          "oleh",
+          "gravitasi",
+          "Bumi",
+          "."
+        ],
+        "correct_token_index": 6,
+        "error_word": "maka",
+        "fix_word": "[HAPUS]",
+        "hint": "Cari kata tugas pada klausa kedua setelah tanda koma yang mengawali kata 'asteroid'.",
+        "feedback_correct": "Tepat sekali! Kata 'maka' harus dihapus agar klausa kedua menjadi Induk Kalimat.",
+        "feedback_lv1": "Jawaban Anda salah.",
+        "feedback_lv2": "Perhatikan kata penghubung setelah tanda koma. Kata ini menyebabkan klausa kedua gagal menjadi Induk Kalimat.",
+        "feedback_lv3": "Kata yang salah adalah 'maka'. Menghapus kata 'maka' akan memulihkan fungsi klausa kedua sebagai Induk Kalimat yang utuh."
+      }
+    },
+    {
+      "difficulty": "sukar",
+      "activity_name": "Kalimat Nirlengkap",
+      "module_id": "172596",
+      "activity_id": "74140",
+      "id": "knl_2_c5",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 5,
+      "type": "choose_best_version",
+      "content": {
+        "poin": 10,
+        "instruction": "Nilai kalimat yang tepat!",
+        "question": "Manakah versi kalimat yang paling lengkap, baku, dan memiliki Predikat utama yang jelas?",
+        "correct": "Adapun peninggalan megalitik Bale Timbang berada di kawasan sungai dekat empat desa yang masih mewariskan tradisi.",
+        "answers": [
+          "Adapun peninggalan megalitik Bale Timbang yang berada di kawasan sungai dekat empat desa yang masih mewariskan tradisi.",
+          "Adapun peninggalan megalitik Bale Timbang berada di kawasan sungai dekat empat desa yang masih mewariskan tradisi.",
+          "Adapun peninggalan megalitik Bale Timbang yang mana berada di kawasan sungai dekat empat desa yang masih mewariskan tradisi.",
+          "Bahwasanya peninggalan megalitik Bale Timbang yang berada di kawasan sungai dekat empat desa yang masih mewariskan tradisi."
+        ],
+        "hint": "Pilih kalimat yang menghapus kata 'yang' pertama sehingga frasa 'berada di...' langsung menjadi predikat.",
+        "feedback_correct": "Tepat sekali! Versi ini memiliki struktur lengkap (Subjek: peninggalan megalitik Bale Timbang; Predikat: berada).",
+        "feedback_lv1": "Jawaban Anda salah!",
+        "feedback_lv2": "Pilih kalimat yang menempatkan 'berada' sebagai predikat utama tanpa halangan kata 'yang'.",
+        "feedback_lv3": "Kalimat efektif yang benar adalah opsi kedua. Dengan menghapus kata 'yang' setelah 'Bale Timbang', verba 'berada' resmi berfungsi sebagai Predikat utama."
+      }
+    },
+    {
+      "difficulty": "sukar",
+      "activity_name": "Kalimat Nirlogis",
+      "module_id": "172596",
+      "activity_id": "74141",
+      "id": "knl_15_c6",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 6,
+      "type": "construct_from_tokens",
+      "content": {
+        "poin": 10,
+        "instruction": "Kombinasikan potongan kata!",
+        "question": "Susunlah potongan kata berikut menjadi kalimat baku, logis, dan efektif!",
+        "word_pool": [
+          "Dalam",
+          "makalah",
+          "penelitian",
+          "ini",
+          "disebutkan",
+          "bahwa",
+          "jumlah",
+          "limbah",
+          "industri",
+          "lebih",
+          "banyak",
+          "daripada",
+          "limbah",
+          "rumah",
+          "tangga",
+          "mengatakan",
+          "."
+        ],
+        "correct": "Dalam makalah penelitian ini disebutkan bahwa jumlah limbah industri lebih banyak daripada limbah rumah tangga.",
+        "hint": "Gunakan token 'Dalam' di awal dan 'disebutkan bahwa' setelah kata 'ini' (abaikan token perusak 'mengatakan').",
+        "feedback_correct": "Sempurna! Anda berhasil menyusun potongan kata menjadi kalimat ilmiah yang logis, tepat ejaan, dan efektif.",
+        "feedback_lv1": "Jawaban Anda salah.",
+        "feedback_lv2": "Abaikan token 'mengatakan'. Awali dengan keterangan 'Dalam makalah penelitian ini' lalu diikuti 'disebutkan bahwa'.",
+        "feedback_lv3": "Susunan kalimat logis dan efektif yang benar adalah 'Dalam makalah penelitian ini disebutkan bahwa jumlah limbah industri lebih banyak daripada limbah rumah tangga.'."
+      }
+    },
+    {
+      "difficulty": "sukar",
+      "activity_name": "Kalimat Nirlogis",
+      "module_id": "172596",
+      "activity_id": "74141",
+      "id": "knl_16_c6",
+      "module_name": "Materi: Tata Kalimat",
+      "bloom_level": 6,
+      "type": "construct_from_tokens",
+      "content": {
+        "poin": 10,
+        "instruction": "Kombinasikan potongan kata!",
+        "question": "Susunlah potongan kata berikut menjadi kalimat baku, logis, dan efektif!",
+        "word_pool": [
+          "Dari",
+          "100",
+          "angket",
+          "yang",
+          "disebarkan",
+          ",",
+          "hanya",
+          "20",
+          "responden",
+          "yang",
+          "bersedia",
+          "diwawancarai",
+          "untuk",
+          "."
+        ],
+        "correct": "Dari 100 angket yang disebarkan, hanya 20 responden yang bersedia diwawancarai.",
+        "hint": "Urutkan kata dengan menyisipkan token 'responden' tepat setelah angka '20' (abaikan kata 'untuk').",
+        "feedback_correct": "Sempurna! Anda berhasil menyusun potongan kata menjadi kalimat yang baku, hemat kata, dan logis.",
+        "feedback_lv1": "Jawaban Anda salah.",
+        "feedback_lv2": "Letakkan token 'responden' setelah '20' dan abaikan token 'untuk' agar kalimat lebih efektif.",
+        "feedback_lv3": "Susunan kalimat logis dan efektif yang benar adalah 'Dari 100 angket yang disebarkan, hanya 20 responden yang bersedia diwawancarai.'."
+      }
+    }
+  ]
+}

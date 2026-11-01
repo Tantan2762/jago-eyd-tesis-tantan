@@ -1,0 +1,104 @@
+[
+  {
+    "id": "E016",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Unsur Serapan",
+    "topic": "Penyerapan Berdasarkan Pola Tulisan dan Lafal",
+    "rule": "Penulisan unsur serapan didasarkan pada dua pola, yaitu tulisan dan lafal. Bahasa Indonesia merupakan bahasa yang penulisan dan pelafalannya sama sehingga kata-kata serapan dilafalkan sesuai dengan tulisannya.",
+    "explanation": "Secara umum bahasa Indonesia adalah bahasa yang menulis bunyi. Pelafalan terhadap sebuah kata asing ditulis dalam bahasa Indonesia dan setelah diserap dilafalkan sesuai dengan tulisannya.",
+    "examples": [
+      {
+        "correct": "akses",
+        "incorrect": "access"
+      },
+      {
+        "correct": "kosmetik",
+        "incorrect": "cosmetic"
+      },
+      {
+        "correct": "intermeso",
+        "incorrect": "intermezzo"
+      },
+      {
+        "correct": "biologi",
+        "incorrect": "biolohi / bioloji"
+      },
+      {
+        "correct": "alergi",
+        "incorrect": "alerji"
+      },
+      {
+        "correct": "proyek",
+        "incorrect": "projek"
+      },
+      {
+        "correct": "unik",
+        "incorrect": "yunik"
+      }
+    ],
+    "source": {
+      "title": "Materi Ejaan",
+      "section": "2.4 Penulisan Unsur Serapan - Pola Tulisan dan Lafal"
+    }
+  },
+  {
+    "id": "E017",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Unsur Serapan",
+    "topic": "Acuan Bahasa Serapan (Bahasa Inggris)",
+    "rule": "Acuan utama penyerapan kata asing ke dalam bahasa Indonesia adalah bahasa Inggris, yaitu pelafalan kata yang ditulis diserap dari pelafalan bahasa Inggris meskipun kata yang sama ditemukan dalam bahasa lain.",
+    "explanation": "Bentuk baku kata serapan dipilih dari padanan bahasa Inggris (misalnya berakhiran -is/-al), bukan dari bahasa Belanda (seperti berakhiran -a/-uil).",
+    "examples": [
+      {
+        "correct": "sains",
+        "incorrect": "science"
+      },
+      {
+        "correct": "manajemen",
+        "incorrect": "management"
+      },
+      {
+        "correct": "analisis",
+        "incorrect": "analisa"
+      },
+      {
+        "correct": "hipotesis",
+        "incorrect": "hipotesa"
+      },
+      {
+        "correct": "individual",
+        "incorrect": "individuil"
+      }
+    ],
+    "source": {
+      "title": "Materi Ejaan",
+      "section": "2.4 Penulisan Unsur Serapan - Acuan Bahasa Serapan"
+    }
+  },
+  {
+    "id": "E018",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Unsur Serapan",
+    "topic": "Penyerapan Utuh Utamanya Berakhiran -ation",
+    "rule": "Penyerapan kata asing dilakukan utuh dari bentuk asal dalam bahasa asing (seperti kata berakhiran -ation diserap menjadi -isasi), bukan menggabungkan kata dasar serapan dengan akhiran -isasi.",
+    "explanation": "Bentuk kata serapan diserap dari bentuk utuh kata bahasa asingnya (misal: standardization diserap menjadi standardisasi), bukan dari kata dasar ditambah akhiran -isasi.",
+    "examples": [
+      {
+        "correct": "standardisasi",
+        "incorrect": "standarisasi"
+      },
+      {
+        "correct": "modernisasi",
+        "incorrect": "modern + isasi"
+      },
+      {
+        "correct": "stabilisasi",
+        "incorrect": "stabil + isasi"
+      }
+    ],
+    "source": {
+      "title": "Materi Ejaan",
+      "section": "2.4 Penulisan Unsur Serapan - Kesalahan Penulisan Unsur Serapan"
+    }
+  }
+]

@@ -16,6 +16,8 @@ import { usePoin } from "../../components/Poin";
 import RenderHTML from "react-native-render-html";
 import { RFValue } from "react-native-responsive-fontsize";
 import { standardScreenHeigh } from "../../config/constants";
+import { generateAIFeedback } from "../../services/llmServices";
+import { ActivityIndicator } from "react-native"; // pastikan di-import
 
 const FeedbackContext = React.createContext();
 
@@ -26,30 +28,30 @@ const tagsStyles = {
     color: "white",
   },
   b: {
-    fontWeight: 'bold',
-    color: 'white',
+    fontWeight: "bold",
+    color: "white",
   },
   i: {
-    fontStyle: 'italic',
-    color: 'white',
-  }
+    fontStyle: "italic",
+    color: "white",
+  },
 };
 
 const adaptiveFeedbackStyles = {
   body: {
     fontSize: RFValue(15, standardScreenHeigh),
-    textAlign: "center", 
+    textAlign: "center",
     color: "white",
     lineHeight: RFValue(20, standardScreenHeigh),
   },
   b: {
-    fontWeight: 'bold',
-    color: 'white',
+    fontWeight: "bold",
+    color: "white",
   },
   i: {
-    fontStyle: 'italic',
-    color: 'white',
-  }
+    fontStyle: "italic",
+    color: "white",
+  },
 };
 
 export function useFeedback() {
@@ -59,20 +61,30 @@ export function useFeedback() {
 // Helper untuk mengecek tipe latihan/kuis adaptif
 const isLearningQuizType = (type) => {
   return [
-    'quiz-mc', 'multiple_choice',
-    'quiz-tf', 'true_false',
-    'fill_in_blank', 'fill_in_the_blank',
-    'highlight_error',
-    'choose_best_version',
-    'construct_tokens', 'construct_from_tokens'
+    "quiz-mc",
+    "multiple_choice",
+    "quiz-tf",
+    "true_false",
+    "fill_in_blank",
+    "fill_in_the_blank",
+    "highlight_error",
+    "choose_best_version",
+    "construct_tokens",
+    "construct_from_tokens",
   ].includes(type);
 };
 
-export default function FeedbackProvider({ children, handleNext, forceHide = false }) {
+export default function FeedbackProvider({
+  children,
+  handleNext,
+  forceHide = false,
+}) {
   const { width } = Dimensions.get("window");
   const [isShown, setShown] = useState(false);
   const correctBottomValue = useRef(new Animated.Value(width * 0.8)).current;
   const incorrectBottomValue = useRef(new Animated.Value(width * 0.8)).current;
+  const [aiFeedbackText, setAiFeedbackText] = useState("");
+  const [isLoadingFeedback, setIsLoadingAi] = useState(false);
 
   useEffect(() => {
     if (forceHide && isShown) {
@@ -102,9 +114,9 @@ export default function FeedbackProvider({ children, handleNext, forceHide = fal
     };
   }, []);
 
-  const [typesoal, setTypesoal] = useState('test');
+  const [typesoal, setTypesoal] = useState("test");
   const [adaptivefeedback, setAdaptivefeedback] = useState({});
-  const [group, setGroup] = useState('');
+  const [group, setGroup] = useState("");
 
   async function playCorrectSound() {
     try {
@@ -119,7 +131,7 @@ export default function FeedbackProvider({ children, handleNext, forceHide = fal
       }
       const { sound } = await Audio.Sound.createAsync(
         require("../../assets/audio/correct.mp3"),
-        { shouldPlay: true }
+        { shouldPlay: true },
       );
       setCorrectSound(sound);
     } catch (_) {
@@ -140,7 +152,7 @@ export default function FeedbackProvider({ children, handleNext, forceHide = fal
       }
       const { sound } = await Audio.Sound.createAsync(
         require("../../assets/audio/incorrect.mp3"),
-        { shouldPlay: true }
+        { shouldPlay: true },
       );
       setIncorrectSound(sound);
     } catch (_) {
@@ -165,11 +177,11 @@ export default function FeedbackProvider({ children, handleNext, forceHide = fal
   }, [incorrectSound]);
 
   const correctAnimatedStyles = {
-    transform: [{ translateY: correctBottomValue }]
+    transform: [{ translateY: correctBottomValue }],
   };
 
   const incorrectAnimatedStyles = {
-    transform: [{ translateY: incorrectBottomValue }]
+    transform: [{ translateY: incorrectBottomValue }],
   };
 
   const wrapperSetShown = (newValue) => {
@@ -183,19 +195,23 @@ export default function FeedbackProvider({ children, handleNext, forceHide = fal
   };
 
   const showFeedback = useCallback(
-    ({ 
-      isCorrect, 
-      correctAnswer, 
-      index, 
-      poin = 0, 
+    async ({
+      isCorrect,
+      correctAnswer,
+      index,
+      poin = 0,
       correctSentence = null,
-      type = 'test',
-      feedbackCorrect = '',
-      feedbackLv1 = '',
-      feedbackLv2 = '',
-      feedbackLv3 = '',
-      bkt = '',
-      group = ''
+      type = "test",
+      feedbackCorrect = "",
+      feedbackLv1 = "",
+      feedbackLv2 = "",
+      feedbackLv3 = "",
+      bkt = null,
+      group = "",
+      // Tambahan data soal untuk LLM:
+      question = "",
+      userAnswer = "",
+      explanation = "",
     }) => {
       setIsHiding(false);
       setIsCorrect(isCorrect);
@@ -203,18 +219,21 @@ export default function FeedbackProvider({ children, handleNext, forceHide = fal
       setCorrectSentence(correctSentence);
       setIndex(index);
       setShown(true);
-
       setTypesoal(type);
+      setGroup(group);
+
+      // 1. Simpan feedback adaptif statis agar selalu siap sebagai fallback
       setAdaptivefeedback({
         feedbackCorrect,
         feedbackLv1,
         feedbackLv2,
         feedbackLv3,
-        bkt
+        bkt,
       });
-      setGroup(group);
-
+      // 2. Reset state AI
+      setAiFeedbackText("");
       if (isCorrect) {
+        setIsLoadingAi(false);
         correctBottomValue.stopAnimation();
         Animated.timing(correctBottomValue, {
           toValue: 0,
@@ -222,17 +241,6 @@ export default function FeedbackProvider({ children, handleNext, forceHide = fal
           easing: Easing.out(Easing.exp),
           useNativeDriver: false,
         }).start();
-      } else {
-        incorrectBottomValue.stopAnimation();
-        Animated.timing(incorrectBottomValue, {
-          toValue: 0,
-          duration: 400,
-          easing: Easing.out(Easing.exp),
-          useNativeDriver: false,
-        }).start();
-      }
-
-      if (isCorrect) {
         playCorrectSound();
         correctAnimation?.current?.reset?.();
         correctAnimation?.current?.play?.();
@@ -241,12 +249,43 @@ export default function FeedbackProvider({ children, handleNext, forceHide = fal
         }, 3000);
         addPoin(poin, true);
       } else {
+        // Animasi panel salah
+        incorrectBottomValue.stopAnimation();
+        Animated.timing(incorrectBottomValue, {
+          toValue: 0,
+          duration: 400,
+          easing: Easing.out(Easing.exp),
+          useNativeDriver: false,
+        }).start();
         playIncorrectSound();
+        // 3. Panggil LLM Qwen jika jawaban salah pada kuis adaptif
+        if (isLearningQuizType(type)) {
+          setIsLoadingAi(true);
+          try {
+            const generatedText = await generateAIFeedback({
+              question: question || correctSentence,
+              userAnswer: userAnswer,
+              correctAnswer: correctAnswer,
+              explanation: explanation || correctSentence,
+              bkt: bkt,
+            });
+            if (isMounted.current && generatedText) {
+              setAiFeedbackText(generatedText);
+            }
+          } catch (e) {
+            console.log("[Feedback] Error AI, menggunakan fallback statis:", e);
+          } finally {
+            if (isMounted.current) {
+              setIsLoadingAi(false);
+            }
+          }
+        } else {
+          setIsLoadingAi(false);
+        }
       }
     },
-    [correctBottomValue, incorrectBottomValue, addPoin]
+    [correctBottomValue, incorrectBottomValue, addPoin],
   );
-
   const wrapperHandleNext = (index) => {
     correctAnimation?.current?.reset?.();
     handleNext(index)();
@@ -261,7 +300,7 @@ export default function FeedbackProvider({ children, handleNext, forceHide = fal
     setIsHiding(true);
 
     if (!isMounted.current) return;
-    
+
     correctBottomValue.setValue(width * 0.8);
     incorrectBottomValue.setValue(width * 0.8);
     wrapperSetShown(false);
@@ -270,22 +309,39 @@ export default function FeedbackProvider({ children, handleNext, forceHide = fal
       wrapperHandleNext(index);
     } else {
       // Jika kuis / latihan / materi-check, JANGAN panggil handleNext agar user tetap di soal yang sama (klik Perbaiki)
-      if (typesoal === 'test') {
+      if (typesoal === "test") {
         wrapperHandleNext(index);
       }
     }
     wrapperSetCorrectAnswer("");
     wrapperSetShown(false);
-  }, [incorrectBottomValue, correctBottomValue, handleNext, index, isCorrect, typesoal, isHiding]);
+  }, [
+    incorrectBottomValue,
+    correctBottomValue,
+    handleNext,
+    index,
+    isCorrect,
+    typesoal,
+    isHiding,
+  ]);
 
   // Helper untuk me-render teks atau HTML secara aman
   const renderContent = (content, fallbackText = "Jawaban belum tepat.") => {
-    const text = (content && typeof content === 'string' && content.trim() !== '') ? content.trim() : fallbackText;
+    const text =
+      content && typeof content === "string" && content.trim() !== ""
+        ? content.trim()
+        : fallbackText;
     const hasHtml = /<[a-z][\s\S]*>/i.test(text);
 
     if (hasHtml) {
       return (
-        <View style={{ width: width - 40, alignItems: 'center', justifyContent: 'center' }}>
+        <View
+          style={{
+            width: width - 40,
+            alignItems: "center",
+            justifyContent: "center",
+          }}
+        >
           <RenderHTML
             source={{ html: text }}
             contentWidth={width - 40}
@@ -313,17 +369,20 @@ export default function FeedbackProvider({ children, handleNext, forceHide = fal
         ]}
       >
         <View style={styles.contentArea}>
-          {isLearningQuizType(typesoal) ? (
-            renderContent(
-              adaptivefeedback?.feedbackCorrect || (correctSentence && correctSentence !== 'Benar' ? correctSentence : null),
-              "Kerja Bagus! Jawaban Anda Benar!"
-            )
-          ) : (
-            renderContent(
-              correctSentence && correctSentence !== 'Benar' ? correctSentence : null,
-              "Kerja Bagus! Jawaban Anda Benar!"
-            )
-          )}
+          {isLearningQuizType(typesoal)
+            ? renderContent(
+                adaptivefeedback?.feedbackCorrect ||
+                  (correctSentence && correctSentence !== "Benar"
+                    ? correctSentence
+                    : null),
+                "Kerja Bagus! Jawaban Anda Benar!",
+              )
+            : renderContent(
+                correctSentence && correctSentence !== "Benar"
+                  ? correctSentence
+                  : null,
+                "Kerja Bagus! Jawaban Anda Benar!",
+              )}
         </View>
 
         <Button
@@ -339,7 +398,7 @@ export default function FeedbackProvider({ children, handleNext, forceHide = fal
         </Button>
       </Animated.View>
 
-      {/* PANEL JAWABAN SALAH (MERAH) */}
+      {/* DI DALAM PANEL JAWABAN SALAH (MERAH) */}
       <Animated.View
         style={[
           styles.container,
@@ -348,45 +407,62 @@ export default function FeedbackProvider({ children, handleNext, forceHide = fal
         ]}
       >
         <View style={styles.contentArea}>
-          {typesoal === 'test' ? (
+          {typesoal === "test" ? (
             <Text style={styles.text}>
               Jawaban Yang Benar:{`\n`}{" "}
               {Array.isArray(correctAnswer)
                 ? correctAnswer.join(" ")
-                : (correctAnswer || "-")}
+                : correctAnswer || "-"}
             </Text>
-          ) : typesoal === 'materi-check' ? (
+          ) : typesoal === "materi-check" ? (
             renderContent(
               correctSentence,
-              "Jawaban belum tepat. Silakan pelajari materi kembali!"
+              "Jawaban belum tepat. Silakan pelajari materi kembali!",
             )
           ) : (
-            // Seluruh Tipe Kuis Latihan Adaptif (C1–C6)
+            // Kuis Latihan Adaptif (C1–C6)
             (() => {
+              // A. Jika LLM sedang memproses
+              if (isLoadingFeedback) {
+                return (
+                  <View style={{ alignItems: "center", paddingVertical: 10 }}>
+                    <ActivityIndicator size="small" color="#FFFFFF" />
+                    <Text
+                      style={[
+                        styles.text,
+                        { marginTop: 8, fontSize: 13, fontStyle: "italic" },
+                      ]}
+                    >
+                      Sedang menganalisis jawabanmu...
+                    </Text>
+                  </View>
+                );
+              }
+              // B. Jika LLM berhasil menghasilkan feedback
+              if (aiFeedbackText && aiFeedbackText.trim() !== "") {
+                return renderContent(aiFeedbackText);
+              }
+              // C. Fallback ke BKT Berjenjang (Level 1, 2, 3) jika LLM gagal atau offline
               const pl = adaptivefeedback?.bkt?.PL;
-              if (typeof pl === 'number' && pl > 0.7) {
-                // Level 1: Penguasaan Tinggi
+              if (typeof pl === "number" && pl > 0.7) {
                 return renderContent(
                   adaptivefeedback?.feedbackLv1,
-                  "Jawaban belum tepat. Coba periksa kembali!"
+                  "Jawaban belum tepat. Coba periksa kembali!",
                 );
-              } else if (typeof pl === 'number' && pl > 0.4) {
-                // Level 2: Penguasaan Sedang
+              } else if (typeof pl === "number" && pl > 0.4) {
                 return renderContent(
                   adaptivefeedback?.feedbackLv2,
-                  "Jawaban belum tepat. Periksa petunjuk (hint) untuk membantu menjawab."
+                  "Jawaban belum tepat. Periksa petunjuk untuk membantu menjawab.",
                 );
               } else {
-                // Level 3: Penguasaan Rendah / Default
                 return renderContent(
                   adaptivefeedback?.feedbackLv3,
-                  "Jawaban belum tepat. Perhatikan kaidah penulisan ejaan dengan seksama."
+                  "Jawaban belum tepat. Perhatikan kaidah penulisan ejaan dengan seksama.",
                 );
               }
             })()
           )}
         </View>
-
         <Button
           disabled={isHiding}
           onPress={hideFeedback}
@@ -396,23 +472,8 @@ export default function FeedbackProvider({ children, handleNext, forceHide = fal
           style={{ width: width * 0.8 }}
           contentStyle={{ flexDirection: "row-reverse", height: 50 }}
         >
-          {typesoal === 'test' ? 'Lanjutkan' : 'Perbaiki'}
+          {typesoal === "test" ? "Lanjutkan" : "Perbaiki"}
         </Button>
-      </Animated.View>
-
-      <Animated.View style={styles.animation} pointerEvents="none">
-        <LottieView
-          loop={false}
-          ref={(animation) => {
-            correctAnimation.current = animation;
-          }}
-          source={require("../../assets/animations/correctmark.json")}
-          style={{
-            width: width,
-            height: width,
-            backgroundColor: "transparent",
-          }}
-        />
       </Animated.View>
     </FeedbackContext.Provider>
   );

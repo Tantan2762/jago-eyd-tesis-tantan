@@ -1,0 +1,82 @@
+[
+  {
+    "id": "E019",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Tanda Baca",
+    "topic": "Tanda Koma",
+    "rule": "Tanda koma tidak digunakan untuk memisahkan anak kalimat dari induk kalimat jika anak kalimat itu mengiringi induk kalimatnya.",
+    "explanation": "Pemakaian tanda koma tidak tepat jika kalimat dimulai dengan induk kalimat, sehingga tanda koma sebelum konjungsi (seperti meskipun) tidak diperlukan.",
+    "examples": [
+      {
+        "correct": "Masyarakat Kecamatan Coblong masih tetap melaksanakan protokol kesehatan meskipun status pandemi covid-19 di Indonesia sudah tidak diberlakukan.",
+        "incorrect": "Masyarakat Kecamatan Coblong masih tetap melaksanakan protokol kesehatan, meskipun status pandemi covid-19 di Indonesia sudah tidak diberlakukan."
+      }
+    ],
+    "source": {
+      "title": "Materi Ejaan",
+      "section": "2.2 Pemakaian Tanda Baca - Tanda Koma (Induk Kalimat Mendahului Anak Kalimat)"
+    }
+  },
+  {
+    "id": "E020",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Tanda Baca",
+    "topic": "Tanda Koma",
+    "rule": "Tanda koma digunakan di antara nama orang dan singkatan gelar akademis yang mengikutinya untuk membedakannya dari singkatan nama diri, keluarga, atau marga.",
+    "explanation": "Penulisan gelar akademis di belakang nama harus diapit atau didahului oleh tanda koma sesuai dengan ketentuannya.",
+    "examples": [
+      {
+        "correct": "Dr. Fariz Brioputra, S.T., salah seorang lulusan terbaik dari Institut Teknologi Bandung baru dilantik menjadi direktur utama PT Pertamina.",
+        "incorrect": "Dr. Fariz Brioputra ST salah seorang lulusan terbaik dari Institut Teknologi Bandung baru dilantik menjadi direktur utama PT Pertamina."
+      }
+    ],
+    "source": {
+      "title": "Materi Ejaan",
+      "section": "2.2 Pemakaian Tanda Baca - Tanda Koma (Gelar Akademis)"
+    }
+  },
+  {
+    "id": "E021",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Tanda Baca",
+    "topic": "Tanda Koma",
+    "rule": "Tanda koma tidak digunakan untuk memisahkan subjek dari predikat atau predikat dari objek.",
+    "explanation": "Pemakaian tanda koma tidak benar jika memisahkan subjek dari predikat atau memisahkan objek dari predikat dalam unsur inti kalimat.",
+    "examples": [
+      {
+        "correct": "Mahasiswa yang akan mengikuti ujian akhir semester diharapkan mendaftarkan diri di sekretariat.",
+        "incorrect": "Mahasiswa yang akan mengikuti ujian akhir semester, diharapkan mendaftarkan diri di sekretariat."
+      },
+      {
+        "correct": "Mereka sedang meneliti apakah sampah dapat dijadikan komoditas ekspor.",
+        "incorrect": "Mereka sedang meneliti, apakah sampah dapat dijadikan komoditas ekspor."
+      }
+    ],
+    "source": {
+      "title": "Materi Ejaan",
+      "section": "2.2 Pemakaian Tanda Baca - Tanda Koma (Pemisah Subjek-Predikat-Objek)"
+    }
+  },
+  {
+    "id": "E022",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Tanda Baca",
+    "topic": "Tanda Koma",
+    "rule": "Tanda koma digunakan untuk memisahkan keterangan yang terletak di awal kalimat dari unsur kalimat berikutnya guna menghindari kesalahpahaman atau kekeliruan batas keterangan.",
+    "explanation": "Keterangan kalimat yang berada pada posisi awal dipisahkan dengan tanda koma agar batas antara keterangan dan subjek/predikat diketahui secara pasti dan tidak menimbulkan salah pengertian.",
+    "examples": [
+      {
+        "correct": "Dalam suatu pernyataan singkat di kantornya, pengusaha itu membantah bekerja sama dengan penyelundup.",
+        "incorrect": "Dalam suatu pernyataan singkat di kantornya pengusaha itu membantah bekerja sama dengan penyelundup."
+      },
+      {
+        "correct": "Dalam pemecahan masalah kenakalan anak, kita memerlukan data dari berbagai pihak, antara lain dari pihak orang tua, sekolah, dan masyarakat tempat tinggalnya.",
+        "incorrect": "Dalam pemecahan masalah kenakalan anak kita memerlukan data dari berbagai pihak, antara lain dari pihak orang tua, sekolah, dan masyarakat tempat tinggalnya."
+      }
+    ],
+    "source": {
+      "title": "Materi Ejaan",
+      "section": "2.2 Pemakaian Tanda Baca - Tanda Koma (Keterangan di Awal Kalimat)"
+    }
+  }
+]

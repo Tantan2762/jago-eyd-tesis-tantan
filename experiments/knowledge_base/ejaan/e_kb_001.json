@@ -1,0 +1,236 @@
+[
+  {
+    "id": "E001",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Huruf",
+    "topic": "Huruf Kapital",
+    "rule": "Huruf kapital dipakai sebagai huruf pertama unsur nama jabatan dan pangkat yang diikuti nama orang atau yang dipakai sebagai pengganti nama orang tertentu, nama instansi, atau nama tempat.",
+    "explanation": "Penulisan nama jabatan dan pangkat menggunakan huruf kapital jika diikuti nama orang, instansi, atau tempat. Jika tidak diikuti nama, penulisan nama jabatan dan pangkat menggunakan huruf kecil.",
+    "examples": [
+      {
+        "correct": "Presiden BJ Habibie",
+        "incorrect": "presiden BJ Habibie"
+      },
+      {
+        "correct": "Jenderal Ahmad Yani",
+        "incorrect": "jenderal Ahmad Yani"
+      },
+      {
+        "correct": "Walikota Bogor",
+        "incorrect": "walikota Bogor"
+      },
+      {
+        "correct": "Kemarin ia diminta menemui presiden.",
+        "incorrect": "Kemarin ia diminta menemui Presiden."
+      },
+      {
+        "correct": "Pertemuan tersebut dihadiri walikota.",
+        "incorrect": "Pertemuan tersebut dihadiri Walikota."
+      }
+    ],
+    "source": {
+      "title": "Pemakaian Huruf Kapital dan Huruf Miring",
+      "section": "Huruf Kapital - Aturan 1"
+    }
+  },
+  {
+    "id": "E002",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Huruf",
+    "topic": "Huruf Kapital",
+    "rule": "Huruf kapital digunakan sebagai huruf pertama dalam ungkapan yang berhubungan dengan agama, kitab suci, dan Tuhan, termasuk sebutan dan kata ganti untuk Tuhan.",
+    "explanation": "Huruf kapital dipakai pada awal kata untuk nama agama, kitab suci, Tuhan, serta sebutan atau kata ganti-Nya.",
+    "examples": [
+      {
+        "correct": "Bayt Al-Qur’an Al Akbar adalah museum Al-Qur’an terbesar di dunia yang terletak di Palembang.",
+        "incorrect": "Bayt al-qur’an Al Akbar adalah museum al-qur’an terbesar di dunia yang terletak di Palembang."
+      },
+      {
+        "correct": "Hanya kepada-Mu kami memohon perlindungan.",
+        "incorrect": "Hanya kepada-mu kami memohon perlindungan."
+      }
+    ],
+    "source": {
+      "title": "Pemakaian Huruf Kapital dan Huruf Miring",
+      "section": "Huruf Kapital - Aturan 2"
+    }
+  },
+  {
+    "id": "E003",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Huruf",
+    "topic": "Huruf Kapital",
+    "rule": "Huruf kapital digunakan sebagai huruf pertama kata petunjuk hubungan kekerabatan yang digunakan dalam sapaan atau pengacuan.",
+    "explanation": "Kata kekerabatan ditulis dengan huruf kapital jika digunakan sebagai bentuk sapaan atau pengacuan langsung. Apabila bukan merupakan sapaan atau pengacuan, kata tersebut ditulis menggunakan huruf kecil.",
+    "examples": [
+      {
+        "correct": "Surat Saudara untuk Gubernur Jawa Barat sudah kami sampaikan.",
+        "incorrect": "Surat saudara untuk Gubernur Jawa Barat sudah kami sampaikan."
+      },
+      {
+        "correct": "Dalam kegiatan bakti sosial, Ibu diminta untuk menyerahkan bantuan kepada anak yatim piatu.",
+        "incorrect": "Dalam kegiatan bakti sosial, ibu diminta untuk menyerahkan bantuan kepada anak yatim piatu."
+      },
+      {
+        "correct": "Salah seorang mahasiswa penerima beasiswa LPDP mempunyai lima saudara di kampung halamannya.",
+        "incorrect": "Salah seorang mahasiswa penerima beasiswa LPDP mempunyai lima Saudara di kampung halamannya."
+      },
+      {
+        "correct": "Mahasiswa penerima beasiswa LPDP harus berpisah dengan bapak dan ibunya karena belajar di luar negeri.",
+        "incorrect": "Mahasiswa penerima beasiswa LPDP harus berpisah dengan Bapak dan Ibunya karena belajar di luar negeri."
+      }
+    ],
+    "source": {
+      "title": "Pemakaian Huruf Kapital dan Huruf Miring",
+      "section": "Huruf Kapital - Aturan 3"
+    }
+  },
+  {
+    "id": "E004",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Huruf",
+    "topic": "Huruf Kapital",
+    "rule": "Huruf kapital digunakan sebagai huruf pertama nama geografi. Namun, nama geografi yang menjadi nama jenis dan memiliki nama ilmiah tidak ditulis dengan huruf kapital. Sebaliknya, nama geografi yang menjadi nama produk dan ciri khas suatu daerah ditulis dengan huruf kapital.",
+    "explanation": "Nama geografi dan produk ciri khas daerah memakai huruf kapital. Namun, jika nama geografi berfungsi sebagai nama jenis dan memiliki nama ilmiah, kapitalisasi tidak digunakan.",
+    "examples": [
+      {
+        "correct": "Di Kota Medan terdapat Kampung Keling yang pemukimnya dahulu berasal dari Tamil, India.",
+        "incorrect": "Di kota medan terdapat kampung keling yang pemukimnya dahulu berasal dari Tamil, India."
+      },
+      {
+        "correct": "kain tenun Lombok",
+        "incorrect": "kain tenun lombok"
+      },
+      {
+        "correct": "harimau sumatera (Panthera tigris sumatrae)",
+        "incorrect": "harimau Sumatera (Panthera tigris sumatrae)"
+      }
+    ],
+    "source": {
+      "title": "Pemakaian Huruf Kapital dan Huruf Miring",
+      "section": "Huruf Kapital - Aturan 4"
+    }
+  },
+  {
+    "id": "E005",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Huruf",
+    "topic": "Huruf Miring",
+    "rule": "Huruf miring digunakan untuk menuliskan judul buku, judul film, judul album lagu, judul acara televisi, judul siniar, judul lakon, dan nama media massa yang dikutip dalam tulisan, termasuk dalam daftar pustaka.",
+    "explanation": "Judul karya seperti buku, album, maupun media massa yang dikutip wajib dicetak miring. Dalam tulisan tangan, huruf atau kata yang seharusnya dicetak miring dapat ditandai dengan garis bawah.",
+    "examples": [
+      {
+        "correct": "Menteri Pendidikan meluncurkan album Simfoni Merdeka Belajar.",
+        "incorrect": "Menteri Pendidikan meluncurkan album \"Simfoni Merdeka Belajar\"."
+      },
+      {
+        "correct": "Piliang, Yasraf Amir. 2017. Dunia yang Berlari: Dromologi, Implosi, Fastasmagoria. Yogyakarta: Cantrik Pustaka",
+        "incorrect": "Piliang, Yasraf Amir. 2017. Dunia yang Berlari: Dromologi, Implosi, Fastasmagoria. Yogyakarta: Cantrik Pustaka"
+      }
+    ],
+    "source": {
+      "title": "Penulisan Huruf Miring",
+      "section": "2.2.1 Penulisan Huruf Miring - Aturan 1"
+    }
+  },
+  {
+    "id": "E006",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Huruf",
+    "topic": "Huruf Miring",
+    "rule": "Huruf miring digunakan untuk menegaskan atau mengkhususkan huruf, bagian kata, kata, atau kelompok kata dalam kalimat.",
+    "explanation": "Penegasan atau pengkhususan unit bahasa (huruf, bagian kata, kata, atau frasa) dalam kalimat dilakukan dengan mencetak miring bagian tersebut.",
+    "examples": [
+      {
+        "correct": "Huruf terakhir kata abad adalah d.",
+        "incorrect": "Huruf terakhir kata abad adalah d."
+      },
+      {
+        "correct": "Dalam bab ini tidak dibahas penggunaan tanda baca.",
+        "incorrect": "Dalam bab ini tidak dibahas penggunaan tanda baca."
+      },
+      {
+        "correct": "Imbuhan ber- pada kata berjasa bermakna 'memiliki'.",
+        "incorrect": "Imbuhan ber- pada kata berjasa bermakna 'memiliki'."
+      },
+      {
+        "correct": "Buatlah kalimat dengan menggunakan ungkapan lepas tangan!",
+        "incorrect": "Buatlah kalimat dengan menggunakan ungkapan lepas tangan!"
+      }
+    ],
+    "source": {
+      "title": "Penulisan Huruf Miring",
+      "section": "2.2.1 Penulisan Huruf Miring - Aturan 2"
+    }
+  },
+  {
+    "id": "E007",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Huruf",
+    "topic": "Huruf Miring",
+    "rule": "Huruf miring digunakan untuk menuliskan kata atau ungkapan dalam bahasa daerah dan bahasa asing. Namun, nama diri berbahasa asing tidak ditulis dengan huruf miring.",
+    "explanation": "Kata atau istilah dalam bahasa daerah dan asing ditulis miring, kecuali apabila kata asing/daerah tersebut berkedudukan sebagai nama diri.",
+    "examples": [
+      {
+        "correct": "Gempa yang berpotensi menimbulkan tsunami di antaranya gempa jenis tsunamigenic earthquake.",
+        "incorrect": "Gempa yang berpotensi menimbulkan tsunami di antaranya gempa jenis tsunamigenic earthquake."
+      },
+      {
+        "correct": "Marsiadapari adalah gotong royong yang dilakukan beberapa orang secara serentak (rimpa atau rumpa) di ladang masing-masing secara bergiliran agar pekerjaan yang berat dipikul bersama hingga meringankan beban.",
+        "incorrect": "Marsiadapari adalah gotong royong yang dilakukan beberapa orang secara serentak (rimpa atau rumpa) di ladang masing-masing secara bergiliran agar pekerjaan yang berat dipikul bersama hingga meringankan beban."
+      },
+      {
+        "correct": "Ketika Google Earth VR diluncurkan pertama kali, para pengguna dapat mengunjungi beberapa destinasi wisata populer secara virtual.",
+        "incorrect": "Ketika Google Earth VR diluncurkan pertama kali, para pengguna dapat mengunjungi beberapa destinasi wisata populer secara virtual."
+      },
+      {
+        "correct": "Bundo Kanduang adalah lembaga adat dan lembaga kemasyarakatan yang merupakan satu pilar pembangunan dan pemberdayaan masyarakat di Kota Pariaman.",
+        "incorrect": "Bundo Kanduang adalah lembaga adat dan lembaga kemasyarakatan yang merupakan satu pilar pembangunan dan pemberdayaan masyarakat di Kota Pariaman."
+      }
+    ],
+    "source": {
+      "title": "Penulisan Huruf Miring",
+      "section": "2.2.1 Penulisan Huruf Miring - Aturan 3"
+    }
+  },
+  {
+    "id": "E008",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Huruf",
+    "topic": "Huruf Tebal",
+    "rule": "Huruf tebal digunakan untuk menegaskan bagian tulisan yang sudah ditulis miring.",
+    "explanation": "Penggunaan huruf tebal berfungsi untuk memberi penekanan ekstra pada huruf, kata, atau bagian tulisan yang format dasarnya sudah berbentuk miring.",
+    "examples": [
+      {
+        "correct": "Huruf dh, seperti pada kata Ramadhan, tidak terdapat dalam ejaan bahasa Indonesia.",
+        "incorrect": "Huruf dh, seperti pada kata Ramadhan, tidak terdapat dalam ejaan bahasa Indonesia."
+      },
+      {
+        "correct": "Kata et dalam ungkapan ora et labora berarti 'dan'.",
+        "incorrect": "Kata et dalam ungkapan ora et labora berarti 'dan'."
+      }
+    ],
+    "source": {
+      "title": "Penulisan Huruf Tebal",
+      "section": "2.2.3 Penulisan Huruf Tebal - Aturan 1"
+    }
+  },
+  {
+    "id": "E009",
+    "domain": "Ejaan",
+    "subdomain": "Pemakaian Huruf",
+    "topic": "Huruf Tebal",
+    "rule": "Huruf tebal digunakan untuk menegaskan bagian karangan, seperti bab atau subbab.",
+    "explanation": "Huruf tebal dipakai pada penulisan struktur judul bab, subbab, serta hierarki penomoran dalam sebuah karangan.",
+    "examples": [
+      {
+        "correct": "BAB I PENDAHULUAN\n1.1 Latar Belakang dan Masalah\n1.1.1 Latar Belakang\n1.1.2 Masalah Penelitian\n1.2 Tujuan",
+        "incorrect": "BAB I PENDAHULUAN\n1.1 Latar Belakang dan Masalah\n1.1.1 Latar Belakang\n1.1.2 Masalah Penelitian\n1.2 Tujuan"
+      }
+    ],
+    "source": {
+      "title": "Penulisan Huruf Tebal",
+      "section": "2.2.3 Penulisan Huruf Tebal - Aturan 2"
+    }
+  }
+]

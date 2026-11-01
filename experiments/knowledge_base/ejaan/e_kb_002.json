@@ -1,0 +1,338 @@
+[
+  {
+    "id": "E010",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Kata",
+    "topic": "Penulisan Gabungan Kata",
+    "rule": "Penulisan gabungan kata yang salah satu unsurnya berupa unsur terikat ditulis serangkai.",
+    "explanation": "Unsur terikat selalu ditulis menyatu dengan kata yang mengikutinya.",
+    "examples": [
+      {
+        "correct": "antarkota",
+        "incorrect": "antar kota"
+      },
+      {
+        "correct": "tunarungu",
+        "incorrect": "tuna rungu"
+      },
+      {
+        "correct": "subjudul",
+        "incorrect": "sub judul"
+      },
+      {
+        "correct": "nonorganik",
+        "incorrect": "non organik"
+      },
+      {
+        "correct": "narasumber",
+        "incorrect": "nara sumber"
+      },
+      {
+        "correct": "pascagempa",
+        "incorrect": "pasca gempa"
+      },
+      {
+        "correct": "multikultur",
+        "incorrect": "multi kultur"
+      },
+      {
+        "correct": "pramuniaga",
+        "incorrect": "pramu niaga"
+      }
+    ],
+    "source": {
+      "title": "Materi Ejaan",
+      "section": "2.3 Penulisan Kata - A. Penulisan Gabungan Kata (1)"
+    }
+  },
+  {
+    "id": "E011",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Kata",
+    "topic": "Penulisan Gabungan Kata",
+    "rule": "Penulisan gabungan kata yang terdiri atas dua unsur (kata majemuk) ditulis terpisah. Apabila mendapat imbuhan berupa awalan saja atau akhiran saja, penulisan imbuhan melekat pada kata tersebut. Namun, jika mendapat awalan dan akhiran, gabungan kata tersebut ditulis serangkai.",
+    "explanation": "Kata majemuk dasar ditulis terpisah. Imbuhan tunggal (awalan/akhiran) hanya melekat pada kata yang mendapat imbuhan, sedangkan imbuhan gabung (awalan dan akhiran bersamaan) membuat seluruh gabungan kata ditulis serangkai.",
+    "examples": [
+      {
+        "correct": "tanda tangan",
+        "incorrect": "tandatangan"
+      },
+      {
+        "correct": "tanggung jawab",
+        "incorrect": "tanggungjawab"
+      },
+      {
+        "correct": "rumah sakit",
+        "incorrect": "rumahsakit"
+      },
+      {
+        "correct": "mata air",
+        "incorrect": "mataair"
+      },
+      {
+        "correct": "uji coba",
+        "incorrect": "ujicoba"
+      },
+      {
+        "correct": "daya cipta",
+        "incorrect": "dayacipta"
+      },
+      {
+        "correct": "beri tahu",
+        "incorrect": "beritahu"
+      },
+      {
+        "correct": "lipat ganda",
+        "incorrect": "lipatganda"
+      },
+      {
+        "correct": "bertanda tangan",
+        "incorrect": "ber tanda tangan"
+      },
+      {
+        "correct": "menandatangani",
+        "incorrect": "menanda tangani"
+      },
+      {
+        "correct": "memberi tahu",
+        "incorrect": "memberitahu"
+      },
+      {
+        "correct": "memberitahukan",
+        "incorrect": "memberi tahukan"
+      },
+      {
+        "correct": "berlipat ganda",
+        "incorrect": "berlipatganda"
+      },
+      {
+        "correct": "melipatgandakan",
+        "incorrect": "melipat gandakan"
+      }
+    ],
+    "source": {
+      "title": "Materi Ejaan",
+      "section": "2.3 Penulisan Kata - A. Penulisan Gabungan Kata (2)"
+    }
+  },
+  {
+    "id": "E012",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Kata",
+    "topic": "Penulisan Gabungan Kata",
+    "rule": "Terdapat beberapa gabungan kata yang penulisannya sudah dianggap padu.",
+    "explanation": "Gabungan kata yang sudah padu dianggap sebagai satu kata utuh sehingga penulisannya wajib disambung.",
+    "examples": [
+      {
+        "correct": "acapkali",
+        "incorrect": "acap kali"
+      },
+      {
+        "correct": "darmabakti",
+        "incorrect": "darma bakti"
+      },
+      {
+        "correct": "padahal",
+        "incorrect": "pada hal"
+      },
+      {
+        "correct": "hulubalang",
+        "incorrect": "hulu balang"
+      },
+      {
+        "correct": "kacamata",
+        "incorrect": "kaca mata"
+      },
+      {
+        "correct": "puspawarna",
+        "incorrect": "puspa warna"
+      },
+      {
+        "correct": "barangkali",
+        "incorrect": "barang kali"
+      },
+      {
+        "correct": "saputangan",
+        "incorrect": "sapu tangan"
+      },
+      {
+        "correct": "beasiswa",
+        "incorrect": "bea siswa"
+      },
+      {
+        "correct": "kasatmata",
+        "incorrect": "kasat mata"
+      },
+      {
+        "correct": "segitiga",
+        "incorrect": "segi tiga"
+      },
+      {
+        "correct": "bilamana",
+        "incorrect": "bila mana"
+      },
+      {
+        "correct": "matahari",
+        "incorrect": "mata hari"
+      },
+      {
+        "correct": "daripada",
+        "incorrect": "dari pada"
+      },
+      {
+        "correct": "olahraga",
+        "incorrect": "olah raga"
+      }
+    ],
+    "source": {
+      "title": "Materi Ejaan",
+      "section": "2.3 Penulisan Kata - A. Penulisan Gabungan Kata (3)"
+    }
+  },
+  {
+    "id": "E013",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Kata",
+    "topic": "Penulisan Kata Depan",
+    "rule": "Penulisan kata depan di dan ke ditulis terpisah dari kata yang mengikutinya.",
+    "explanation": "Penulisan kata depan di dan ke sering dipertukarkan dengan imbuhan (awalan) di- dan ke-. Ada dua cara untuk membedakannya: 1. Kata depan di mempunyai pasangan ke dan dari. 2. Kata depan di tidak dapat dilawankan dengan meng-.",
+    "examples": [
+      {
+        "correct": "di bawah",
+        "incorrect": "dibawah"
+      },
+      {
+        "correct": "ke bawah",
+        "incorrect": "kebawah"
+      },
+      {
+        "correct": "dari bawah",
+        "incorrect": "daribawah"
+      },
+      {
+        "correct": "ke luar",
+        "incorrect": "keluar (jika lawan dari ke dalam)"
+      },
+      {
+        "correct": "di luar",
+        "incorrect": "diluar"
+      },
+      {
+        "correct": "dari luar",
+        "incorrect": "dariluar"
+      },
+      {
+        "correct": "keluar (kata kerja, lawan dari masuk)",
+        "incorrect": "ke luar (jika berfungsi sebagai kata kerja lawan kata masuk)"
+      }
+    ],
+    "source": {
+      "title": "Materi Ejaan",
+      "section": "2.3 Penulisan Kata - B. Penulisan Kata Depan"
+    }
+  },
+  {
+    "id": "E014",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Kata",
+    "topic": "Penulisan Partikel",
+    "rule": "Partikel pun ditulis terpisah dari kata yang mendahuluinya jika bermakna saja atau juga. Partikel pun yang merupakan penghubung ditulis serangkai.",
+    "explanation": "Partikel pun ditulis pisah apabila memiliki arti 'juga' atau 'saja'. Sebaliknya, jika partikel pun berfungsi sebagai kata penghubung (konjungsi), penulisan harus disambung.",
+    "examples": [
+      {
+        "correct": "Apa pun tantangan yang dihadapi, dia tetap teguh untuk mencapai cita-citanya.",
+        "incorrect": "Apapun tantangan yang dihadapi, dia tetap teguh untuk mencapai cita-citanya."
+      },
+      {
+        "correct": "adapun",
+        "incorrect": "ada pun"
+      },
+      {
+        "correct": "kendatipun",
+        "incorrect": "kendati pun"
+      },
+      {
+        "correct": "andaipun",
+        "incorrect": "andai pun"
+      },
+      {
+        "correct": "maupun",
+        "incorrect": "mau pun"
+      },
+      {
+        "correct": "ataupun",
+        "incorrect": "atau pun"
+      },
+      {
+        "correct": "meskipun",
+        "incorrect": "meski pun"
+      },
+      {
+        "correct": "bagaimanapun",
+        "incorrect": "bagaimana pun"
+      },
+      {
+        "correct": "sekalipun",
+        "incorrect": "sekali pun (jika sebagai konjungsi)"
+      },
+      {
+        "correct": "biarpun",
+        "incorrect": "biar pun"
+      },
+      {
+        "correct": "sementangpun",
+        "incorrect": "sementang pun"
+      },
+      {
+        "correct": "jikapun",
+        "incorrect": "jika pun"
+      },
+      {
+        "correct": "sungguhpun",
+        "incorrect": "sungguh pun"
+      },
+      {
+        "correct": "kalaupun",
+        "incorrect": "kalau pun"
+      },
+      {
+        "correct": "walaupun",
+        "incorrect": "walau pun"
+      }
+    ],
+    "source": {
+      "title": "Materi Ejaan",
+      "section": "2.3 Penulisan Kata - C. Penulisan Partikel (1. Partikel pun)"
+    }
+  },
+  {
+    "id": "E015",
+    "domain": "Ejaan",
+    "subdomain": "Penulisan Kata",
+    "topic": "Penulisan Partikel",
+    "rule": "Partikel per yang bermakna demi, tiap, mulai, atau melalui ditulis terpisah dari kata yang mengikutinya.",
+    "explanation": "Jika partikel per memiliki arti demi, tiap, mulai, atau melalui, penulisannya dipisah dari kata yang mengikutinya.",
+    "examples": [
+      {
+        "correct": "Setelah mengisi presensi, mereka keluar dari kelas satu per satu.",
+        "incorrect": "Setelah mengisi presensi, mereka keluar dari kelas satu persatu."
+      },
+      {
+        "correct": "Harga emas batangan meningkat Rp20.000,- per gram.",
+        "incorrect": "Harga emas batangan meningkat Rp20.000,- pergram."
+      },
+      {
+        "correct": "Presiden dan wakil presiden terpilih akan mulai menjabat per 20 Oktober 2024.",
+        "incorrect": "Presiden dan wakil presiden terpilih akan mulai menjabat per20 Oktober 2024."
+      },
+      {
+        "correct": "Dia menghubungiku per telepon.",
+        "incorrect": "Dia menghubungiku pertelepon."
+      }
+    ],
+    "source": {
+      "title": "Materi Ejaan",
+      "section": "2.3 Penulisan Kata - C. Penulisan Partikel (2. Partikel per)"
+    }
+  }
+]

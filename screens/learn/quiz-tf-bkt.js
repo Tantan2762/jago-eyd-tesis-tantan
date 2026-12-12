@@ -1394,10 +1394,8 @@ export default function QuizTfBktContent({
         feedbackLv3: item.content?.feedback_lv3,
         bkt: null,
         group,
-        // ── Tambahkan 3 baris ini ──
-        question: item.content?.question || item.content?.task || "",
+        question: item.content?.question || item.content?.sentence || "",
         userAnswer: selected,
-        explanation: item.content?.explanation || "",
       });
       setIsChecking(false);
       isProcessing.current = false;
@@ -1534,6 +1532,8 @@ export default function QuizTfBktContent({
       feedbackLv3: item.content?.feedback_lv3,
       bkt: bktAfterUpdate,
       group,
+      question: item.content?.question || item.content?.task || "",
+      userAnswer: selected,
     });
 
     // Bug 2 fix: setIsChecking(false) segera setelah showFeedback, sebelum DB saves
@@ -1621,9 +1621,7 @@ export default function QuizTfBktContent({
           }}
         >
           <Text style={{ color: theme.colors.greyDark }}>
-            {testMode === "Menyelam"
-              ? String(index + 1)
-              : String(index + 1) + "/" + length}
+            {length ? `${index + 1}/${length}` : String(index + 1)}
           </Text>
         </View>
 

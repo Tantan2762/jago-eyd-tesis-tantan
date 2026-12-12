@@ -1533,6 +1533,8 @@ export default function QuizMCContent({
       feedbackLv3: item.content?.feedback_lv3,
       bkt: bktAfterUpdate,
       group,
+      question: item.content?.question || item.content?.task || "",
+      userAnswer: selected,
     });
     setIsChecking(false);
     isProcessing.current = false;
@@ -1615,9 +1617,7 @@ export default function QuizMCContent({
           }}
         >
           <Text style={{ color: theme.colors.greyDark }}>
-            {testMode === "Menyelam"
-              ? String(index + 1)
-              : String(index + 1) + "/" + length}
+            {length ? `${index + 1}/${length}` : String(index + 1)}
           </Text>
         </View>
 

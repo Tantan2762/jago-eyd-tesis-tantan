@@ -1491,6 +1491,8 @@ export default function QuizFillBlankContent({
       feedbackLv3: item.content?.feedback_lv3,
       bkt: bktAfterUpdate,
       group,
+      question: item.content?.question || item.content?.task || "",
+      userAnswer: typeof selected !== "undefined" ? selected : "",
     });
     setIsChecking(false);
     isProcessing.current = false;
@@ -1600,9 +1602,7 @@ export default function QuizFillBlankContent({
       <View style={styles.questionSection}>
         <View style={styles.badgeContainer}>
           <Text style={styles.badgeText}>
-            {testMode === "Menyelam"
-              ? String(index + 1)
-              : String(index + 1) + "/" + length}
+            {length ? `${index + 1}/${length}` : String(index + 1)}
           </Text>
         </View>
 

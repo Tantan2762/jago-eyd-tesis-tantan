@@ -1,0 +1,429 @@
+{
+  "num_queries": 60,
+  "Recall@1": 0.5416666666666666,
+  "Recall@3": 0.8166666666666667,
+  "Recall@5": 0.9166666666666666,
+  "MRR": 0.69,
+  "per_query": [
+    {
+      "query_id": "pk_1_c1",
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "hkm_1_c1",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.2
+    },
+    {
+      "query_id": "us_3_c1",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "tb_1_c1",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "query_id": "hkm_2_c1",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "hkm_3_c1",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "pk_2_c1",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "pk_3_c1",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "us_16_c1",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.3333333333333333
+    },
+    {
+      "query_id": "tb_10_c1",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "pk_4_c2",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "pk_20_c2",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "pk_19_c2",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "hkm_1_c2",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.3333333333333333
+    },
+    {
+      "query_id": "hkm_20_c2",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "hkm_19_c2",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "us_3_c2",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "us_16_c2",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.3333333333333333
+    },
+    {
+      "query_id": "tb_1_c2",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "tb_20_c2",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "pk_1_c3",
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "pk_20_c3",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.3333333333333333
+    },
+    {
+      "query_id": "pk_19_c3",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "reciprocal_rank": 0.0
+    },
+    {
+      "query_id": "hkm_1_c3",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.25
+    },
+    {
+      "query_id": "hkm_20_c3",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.3333333333333333
+    },
+    {
+      "query_id": "hkm_19_c3",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "us_1_c3",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.25
+    },
+    {
+      "query_id": "us_16_c3",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.3333333333333333
+    },
+    {
+      "query_id": "tb_20_c3",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "tb_19_c3",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "pk_1_c4",
+      "recall@1": 0.5,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "pk_20_c4",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.3333333333333333
+    },
+    {
+      "query_id": "pk_19_c4",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "reciprocal_rank": 0.0
+    },
+    {
+      "query_id": "hkm_1_c4",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.2
+    },
+    {
+      "query_id": "hkm_20_c4",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "query_id": "hkm_19_c4",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "query_id": "us_1_c4",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.3333333333333333
+    },
+    {
+      "query_id": "us_16_c4",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.3333333333333333
+    },
+    {
+      "query_id": "tb_20_c4",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "tb_19_c4",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "pk_2_c5",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.25
+    },
+    {
+      "query_id": "pk_20_c5",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "reciprocal_rank": 0.0
+    },
+    {
+      "query_id": "pk_19_c5",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "reciprocal_rank": 0.0
+    },
+    {
+      "query_id": "hkm_2_c5",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "hkm_20_c5",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "hkm_19_c5",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "us_1_c5",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "query_id": "us_16_c5",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "tb_20_c5",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "tb_19_c5",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "pk_2_c6",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "query_id": "pk_20_c6",
+      "recall@1": 0.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.5
+    },
+    {
+      "query_id": "pk_19_c6",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 0.25
+    },
+    {
+      "query_id": "hkm_12_c6",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "hkm_20_c6",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "hkm_19_c6",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "us_9_c6",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "us_16_c6",
+      "recall@1": 0.0,
+      "recall@3": 0.0,
+      "recall@5": 0.0,
+      "reciprocal_rank": 0.0
+    },
+    {
+      "query_id": "tb_20_c6",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    },
+    {
+      "query_id": "tb_19_c6",
+      "recall@1": 1.0,
+      "recall@3": 1.0,
+      "recall@5": 1.0,
+      "reciprocal_rank": 1.0
+    }
+  ]
+}

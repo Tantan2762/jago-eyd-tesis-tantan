@@ -5,9 +5,17 @@ import React, {
   useRef,
   useState,
 } from "react";
-import { Dimensions, StyleSheet, Animated, Easing, View } from "react-native";
+import {
+  Dimensions,
+  StyleSheet,
+  Animated,
+  Easing,
+  View,
+  ScrollView,
+} from "react-native";
 import { Button, Text } from "react-native-paper";
 import theme from "../../config/theme";
+import Icon from "react-native-vector-icons/MaterialCommunityIcons";
 
 import { Audio } from "expo-av";
 
@@ -81,16 +89,21 @@ export default function FeedbackProvider({
 }) {
   const { width } = Dimensions.get("window");
   const [isShown, setShown] = useState(false);
-  const correctBottomValue = useRef(new Animated.Value(width * 0.8)).current;
-  const incorrectBottomValue = useRef(new Animated.Value(width * 0.8)).current;
+  const correctBottomValue = useRef(new Animated.Value(width * 1.1)).current;
+  const incorrectBottomValue = useRef(new Animated.Value(width * 1.1)).current;
   const [aiFeedbackText, setAiFeedbackText] = useState("");
   const [isLoadingFeedback, setIsLoadingAi] = useState(false);
+  const streakRef = useRef(0);
+  const [streakCount, setStreakCount] = useState(0); // display di interface
+  const [earnedPoin, setEarnedPoin] = useState(10);
+  const [isBonusStreak, setIsBonusStreak] = useState(false);
+  const failedQuestionsRef = useRef(new Set()); // Menyimpan pertanyaan yang gagal dijawab
 
   useEffect(() => {
     if (forceHide && isShown) {
       setShown(false);
-      correctBottomValue.setValue(width * 0.8);
-      incorrectBottomValue.setValue(width * 0.8);
+      correctBottomValue.setValue(width * 1.1);
+      incorrectBottomValue.setValue(width * 1.1);
     }
   }, [forceHide]);
   const [isCorrect, setIsCorrect] = useState(true);
@@ -188,8 +201,8 @@ export default function FeedbackProvider({
     setShown(newValue);
     if (!newValue) {
       // Paksa reset posisi kedua panel ke tersembunyi agar tidak bocor ke soal berikutnya
-      correctBottomValue.setValue(width * 0.8);
-      incorrectBottomValue.setValue(width * 0.8);
+      correctBottomValue.setValue(width * 1.1);
+      incorrectBottomValue.setValue(width * 1.1);
       setIsHiding(false);
     }
   };
@@ -247,8 +260,48 @@ export default function FeedbackProvider({
         setTimeout(() => {
           correctAnimation?.current?.reset?.();
         }, 3000);
-        addPoin(poin, true);
+
+        const wasPreviouslyFailed = failedQuestionsRef.current.has(index);
+        if (wasPreviouslyFailed) {
+          console.log(
+            `[Poin] Soal Index ${index} pernah salah. Poin 0 dan Pop Up tidak dimunculkan`,
+          );
+          setEarnedPoin(0);
+          setIsBonusStreak(false);
+        } else {
+          // logika poin dan streak bonus
+          streakRef.current += 1;
+          const currentStreak = streakRef.current;
+          setStreakCount(currentStreak);
+
+          console.log(
+            `[Streak] Jawaban Benar! Streak saat ini: ${currentStreak}`,
+          );
+
+          const gotBonus = currentStreak > 0 && currentStreak % 3 === 0;
+          setIsBonusStreak(gotBonus);
+
+          // perhitungan poin, basic poin 10, bonus poin 5 apabila streak 3 kali berturut-turut
+          const totalPoinDidapatkan = gotBonus ? 15 : 10;
+          setEarnedPoin(totalPoinDidapatkan);
+
+          // tambah poin ke sistem firebase
+          addPoin(totalPoinDidapatkan, true);
+          console.log(
+            `[Poin] First-attempt Benar! +${totalPoinDidapatkan} Poin (Streak: ${currentStreak})`,
+          );
+        }
       } else {
+        //  Tandai index soal yang salah
+        failedQuestionsRef.current.add(index);
+
+        // Jika salah, reset streak ke 0
+        streakRef.current = 0;
+        setStreakCount(0);
+        setIsBonusStreak(false);
+        console.log(
+          "[Streak] Jawaban pada index ${index} Salah! Streak di-reset ke 0.",
+        );
         // Animasi panel salah
         incorrectBottomValue.stopAnimation();
         Animated.timing(incorrectBottomValue, {
@@ -301,8 +354,8 @@ export default function FeedbackProvider({
 
     if (!isMounted.current) return;
 
-    correctBottomValue.setValue(width * 0.8);
-    incorrectBottomValue.setValue(width * 0.8);
+    correctBottomValue.setValue(width * 1.1);
+    incorrectBottomValue.setValue(width * 1.1);
     wrapperSetShown(false);
 
     if (isCorrect) {
@@ -368,7 +421,55 @@ export default function FeedbackProvider({
           correctAnimatedStyles,
         ]}
       >
-        <View style={styles.contentArea}>
+        <ScrollView
+          style={styles.scrollArea}
+          contentContainerStyle={styles.contentArea}
+          showsVerticalScrollIndicator={true}
+          persistentScrollbar={true}
+          nestedScrollEnabled={true}
+        >
+          {/* Pop up poin dan streak */}
+          {earnedPoin > 0 && (
+            <View style={styles.poinBadgeContainer}>
+              <View
+                style={[
+                  styles.poinBadge,
+                  isBonusStreak && styles.poinBadgeBonus,
+                ]}
+              >
+                {isBonusStreak ? (
+                  // tampilan ketika mendapatkan bonus streak
+                  <View style={styles.badgeContentRow}>
+                    <Icon
+                      name="fire"
+                      size={20}
+                      color="#FF4500"
+                      style={{ marginRight: 6 }}
+                    />
+                    <Text
+                      style={[styles.poinBadgeText, { color: "#8B4500" }]}
+                    >
+                      Streak {streakCount}x! Bonus +5 ({earnedPoin} Poin)
+                    </Text>
+                  </View>
+                ) : (
+                  // tampilan ketika tidak mendapatkan bonus (poin standar 10)
+                  <View style={styles.badgeContentRow}>
+                    <Icon
+                      name="star"
+                      size={18}
+                      color="#FFD700"
+                      style={{ marginRight: 6 }}
+                    />
+                    <Text style={styles.poinBadgeText}>
+                      +{earnedPoin} Poin
+                    </Text>
+                  </View>
+                )}
+              </View>
+            </View>
+          )}
+
           {isLearningQuizType(typesoal)
             ? renderContent(
                 adaptivefeedback?.feedbackCorrect ||
@@ -383,7 +484,7 @@ export default function FeedbackProvider({
                   : null,
                 "Kerja Bagus! Jawaban Anda Benar!",
               )}
-        </View>
+        </ScrollView>
 
         <Button
           disabled={isHiding}
@@ -391,7 +492,7 @@ export default function FeedbackProvider({
           icon="arrow-right"
           mode="contained"
           color={theme.colors.white}
-          style={{ width: width * 0.8 }}
+          style={styles.actionButton}
           contentStyle={{ flexDirection: "row-reverse", height: 50 }}
         >
           Lanjutkan
@@ -406,7 +507,13 @@ export default function FeedbackProvider({
           incorrectAnimatedStyles,
         ]}
       >
-        <View style={styles.contentArea}>
+        <ScrollView
+          style={styles.scrollArea}
+          contentContainerStyle={styles.contentArea}
+          showsVerticalScrollIndicator={true}
+          persistentScrollbar={true}
+          nestedScrollEnabled={true}
+        >
           {typesoal === "test" ? (
             <Text style={styles.text}>
               Jawaban Yang Benar:{`\n`}{" "}
@@ -462,14 +569,14 @@ export default function FeedbackProvider({
               }
             })()
           )}
-        </View>
+        </ScrollView>
         <Button
           disabled={isHiding}
           onPress={hideFeedback}
           icon="arrow-right"
           mode="contained"
           color={theme.colors.white}
-          style={{ width: width * 0.8 }}
+          style={styles.actionButton}
           contentStyle={{ flexDirection: "row-reverse", height: 50 }}
         >
           {typesoal === "test" ? "Lanjutkan" : "Perbaiki"}
@@ -487,8 +594,8 @@ const styles = StyleSheet.create({
     bottom: 0,
     width,
     minHeight: width * 0.55,
-    maxHeight: width * 0.85,
-    justifyContent: "space-around",
+    maxHeight: width * 0.92,
+    justifyContent: "space-between",
     alignItems: "center",
     padding: 16,
     paddingBottom: 24,
@@ -500,11 +607,23 @@ const styles = StyleSheet.create({
     shadowRadius: 5,
     elevation: 10,
   },
+  scrollArea: {
+    width: "94%",
+    maxHeight: width * 0.56,
+    flexGrow: 0,
+    marginBottom: 12,
+  },
   contentArea: {
-    width: "90%",
+    width: "100%",
     alignItems: "center",
     justifyContent: "center",
+    flexGrow: 1,
     paddingVertical: 8,
+    paddingHorizontal: 6,
+  },
+  actionButton: {
+    width: width * 0.8,
+    marginTop: 4,
   },
   text: {
     fontSize: RFValue(15, standardScreenHeigh),
@@ -525,5 +644,34 @@ const styles = StyleSheet.create({
     bottom: 0,
     justifyContent: "center",
     alignItems: "center",
+  },
+
+  poinBadgeContainer: {
+    alignItems: "center",
+    marginBottom: 8,
+  },
+  poinBadge: {
+    backgroundColor: "rgba(255, 255, 255, 0.25)",
+    paddingHorizontal: 16,
+    paddingVertical: 6,
+    borderRadius: 20,
+    borderWidth: 1,
+    borderColor: "rgba(255, 255, 255, 0.5)",
+  },
+  poinBadgeBonus: {
+    backgroundColor: "#FFD700", // Warna emas berkilau untuk bonus streak
+    borderColor: "#FFA500",
+  },
+  poinBadgeText: {
+    fontWeight: "bold",
+    fontSize: RFValue(14, standardScreenHeigh),
+    color: "white",
+    textAlign: "center",
+  },
+
+  badgeContentRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
   },
 });

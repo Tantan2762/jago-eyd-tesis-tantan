@@ -6,8 +6,8 @@ from Sastrawi.Stemmer.StemmerFactory import StemmerFactory
 
 # KONFIGURASI
 
-INPUT_CSV = Path("../../hasil_baseline_60_soal_ejaan.csv")
-OUTPUT_CSV = Path("hasil_evaluasi_baseline_meteor.csv")
+INPUT_CSV = Path("../../re3_hasil_baseline_60_soal_ejaan_noexpl.csv")
+OUTPUT_CSV = Path("re3_hasil_evaluasi_baseline_meteor_noexpl.csv")
 
 CANDIDATE_COL = "baseline_feedback"
 

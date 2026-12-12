@@ -35,3 +35,5 @@ check_solotech.mjs
 fuzzy_match.mjs
 leaderboard_per_kampus.mjs
 kode_mermaid.txt
+__pycache__/
+*.pyc

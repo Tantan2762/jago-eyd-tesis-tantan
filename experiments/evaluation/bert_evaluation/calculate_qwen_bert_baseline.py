@@ -4,9 +4,9 @@ from bert_score import score
 
 # KONFIGURASI
 
-INPUT_CSV = Path("../../hasil_baseline_60_soal_ejaan.csv")
-OUTPUT_CSV = Path("hasil_evaluasi_baseline_bert.csv")
-SUMMARY_CSV = Path("ringkasan_baseline_bertscore_bkt.csv")
+INPUT_CSV = Path("../../re3_hasil_baseline_60_soal_ejaan_noexpl.csv")
+OUTPUT_CSV = Path("re3_hasil_evaluasi_baseline_bert_noexpl.csv")
+SUMMARY_CSV = Path("re3_ringkasan_baseline_bertscore_bkt_noexpl.csv")
 
 CANDIDATE_COL = "baseline_feedback"
 

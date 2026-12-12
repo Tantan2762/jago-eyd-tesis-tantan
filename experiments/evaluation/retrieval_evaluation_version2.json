@@ -1,0 +1,482 @@
+[
+  {
+    "query_id": "pk_1_c1",
+    "domain": "Ejaan",
+    "source": "Penulisan Kata",
+    "query": "Identifikasilah kaidah ejaan berikut! Apakah penulisan 'di mana pun' harus dipisah? Pilihan jawaban: Benar | Salah",
+    "refined_query": "Penulisan Kata. Kata 'mana' menyatakan tempat sehingga kata depan 'di' harus dipisah, dan partikel 'pun' yang bukan kata hubung juga harus ditulis terpisah.",
+    "relevant_chunks": ["E013", "E014"]
+  },
+  {
+    "query_id": "hkm_1_c1",
+    "domain": "Ejaan",
+    "source": "Pemakaian Huruf Kapital dan Huruf Miring",
+    "query": "Identifikasi penulisan yang benar! Bagaimanakah penulisan istilah asing yang belum diserap ke dalam bahasa Indonesia? Pilihan jawaban: Ditulis dengan huruf miring | Ditulis dengan huruf tegak biasa",
+    "refined_query": "Pemakaian Huruf Kapital dan Huruf Miring. Menurut EYD V, kata atau ungkapan asing yang belum sepenuhnya terserap ke dalam Bahasa Indonesia ditulis menggunakan huruf miring (misalnya kata *bully*).",
+    "relevant_chunks": ["E007"]
+  },
+  {
+    "query_id": "us_3_c1",
+    "domain": "Ejaan",
+    "source": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+    "query": "Identifikasi penulisan yang benar! Bagaimanakah penulisan baku kata serapan dari istilah asing 'hypothesis'? Pilihan jawaban: Berakhiran '-is' (hipotesis) | Berakhiran '-a' (hipotesa)",
+    "refined_query": "Penulisan Unsur Serapan (Baku & Tidak Baku). Menurut KBBI dan kaidah penyerapan istilah EYD V, akhiran '-thesis' diserap menjadi '-tesis' sehingga bentuk bakunya adalah 'hipotesis'.",
+    "relevant_chunks": ["E017"]
+  },
+  {
+    "query_id": "tb_1_c1",
+    "domain": "Ejaan",
+    "source": "Pemakaian Tanda Baca",
+    "query": "Identifikasi penulisan yang benar! Bagaimanakah pemakaian tanda koma pada perincian tiga unsur atau lebih sebelum kata hubung 'dan'? Pilihan jawaban: Wajib dibubuhi tanda koma | Tidak perlu dibubuhi tanda koma",
+    "refined_query": "Pemakaian Tanda Baca. Menurut EYD V, tanda koma digunakan di antara unsur-unsur dalam suatu pemerincian atau pembilangan (misalnya 'aljabar, geometri, matematika terapan, dan statistika').",
+    "relevant_chunks": ["E023"]
+  },
+  {
+    "query_id": "hkm_2_c1",
+    "domain": "Ejaan",
+    "source": "Pemakaian Huruf Kapital dan Huruf Miring",
+    "query": "Identifikasi penulisan yang benar! Bagaimanakah penulisan judul buku yang dikutip dalam tulisan? Pilihan jawaban: Ditulis dengan huruf miring | Ditulis menggunakan tanda petik dua",
+    "refined_query": "Pemakaian Huruf Kapital dan Huruf Miring. Menurut EYD V, judul buku, nama majalah, atau surat kabar yang dikutip dalam tulisan ditulis dengan huruf miring, bukan dengan tanda petik ganda.",
+    "relevant_chunks": ["E005"]
+  },
+  {
+    "query_id": "hkm_3_c1",
+    "domain": "Ejaan",
+    "source": "Pemakaian Huruf Kapital dan Huruf Miring",
+    "query": "Identifikasi penulisan yang benar! Bagaimanakah penulisan unsur geografi 'benua' yang diikuti nama diri geografi spesifik? Pilihan jawaban: Diawali dengan huruf kapital | Diawali dengan huruf kecil",
+    "refined_query": "Pemakaian Huruf Kapital dan Huruf Miring. Menurut EYD V, huruf kapital digunakan sebagai huruf pertama nama geografi, termasuk unsur geografi yang diikuti nama diri geografi spesifik (misalnya 'Benua Afrika').",
+    "relevant_chunks": ["E004"]
+  },
+  {
+    "query_id": "pk_2_c1",
+    "domain": "Ejaan",
+    "source": "Penulisan Kata",
+    "query": "Identifikasi penulisan yang benar! Bagaimanakah penulisan yang tepat untuk unsur terikat 'multi-' yang melekat pada kata 'fungsi'? Pilihan jawaban: Ditulis serangkai (multifungsi) | Ditulis terpisah (multi fungsi)",
+    "refined_query": "Penulisan Kata. Unsur terikat seperti 'multi-' ditulis serangkai dengan kata dasar yang mengikutinya.",
+    "relevant_chunks": ["E010"]
+  },
+  {
+    "query_id": "pk_3_c1",
+    "domain": "Ejaan",
+    "source": "Penulisan Kata",
+    "query": "Identifikasi penulisan yang benar! Bagaimanakah penulisan yang tepat untuk unsur terikat 'infra-' yang melekat pada kata 'merah'? Pilihan jawaban: Ditulis serangkai (inframerah) | Ditulis terpisah (infra merah)",
+    "refined_query": "Penulisan Kata. Unsur terikat 'infra-' ditulis serangkai dengan kata dasar yang mengikutinya.",
+    "relevant_chunks": ["E010"]
+  },
+  {
+    "query_id": "us_16_c1",
+    "domain": "Ejaan",
+    "source": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+    "query": "Identifikasi penulisan yang benar! Bagaimanakah penulisan baku kata serapan dari istilah 'jadwal'? Pilihan jawaban: Menggunakan huruf 'w' (jadwal) | Menggunakan huruf 'u' (jadual)",
+    "refined_query": "Penulisan Unsur Serapan (Baku & Tidak Baku). Menurut KBBI dan EYD V, kata serapan yang baku adalah 'jadwal', sedangkan 'jadual' merupakan bentuk tidak baku.",
+    "relevant_chunks": ["E028"]
+  },
+  {
+    "query_id": "tb_10_c1",
+    "domain": "Ejaan",
+    "source": "Pemakaian Tanda Baca",
+    "query": "Identifikasi penulisan yang benar! Bagaimanakah penulisan terjemahan frasa asing 'sangat bersih' yang menjelaskan frasa '*so clean*'? Pilihan jawaban: Diapit dengan tanda petik tunggal | Diapit dengan tanda petik ganda",
+    "refined_query": "Pemakaian Tanda Baca. Menurut EYD V, terjemahan frasa atau ungkapan asing diapit menggunakan tanda petik tunggal (misalnya *so clean* \u2018sangat bersih\u2019).",
+    "relevant_chunks": ["E025"]
+  },
+  {
+    "query_id": "pk_4_c2",
+    "domain": "Ejaan",
+    "source": "Penulisan Kata",
+    "query": "Pilihlah bentuk penulisan kata yang benar! Manakah penulisan frasa 'terima kasih' yang tepat? Pilihan jawaban: terimakasih | terima kasih | terima-kasih | terima - kasih",
+    "refined_query": "Penulisan Kata. Penulisan yang benar adalah \"terima kasih\" secara terpisah menggunakan spasi.",
+    "relevant_chunks": ["E011"]
+  },
+  {
+    "query_id": "pk_20_c2",
+    "domain": "Ejaan",
+    "source": "Penulisan Kata",
+    "query": "Bedakan penulisan yang benar! Manakah penulisan bentuk terikat 'swa-' yang baku? Pilihan jawaban: swasembada | swa sembada | swa-sembada | swa_sembada",
+    "refined_query": "Penulisan Kata. Berdasarkan EYD V, unsur terikat 'swa-' ditulis serangkai.",
+    "relevant_chunks": ["E010"]
+  },
+  {
+    "query_id": "pk_19_c2",
+    "domain": "Ejaan",
+    "source": "Penulisan Kata",
+    "query": "Bedakan penulisan yang benar! Manakah penulisan bentuk terikat 'audio-' yang baku? Pilihan jawaban: audiograf | audio graf | audio-graf | audio_graf",
+    "refined_query": "Penulisan Kata. Berdasarkan EYD V, unsur terikat 'audio-' ditulis serangkai.",
+    "relevant_chunks": ["E010"]
+  },
+  {
+    "query_id": "hkm_1_c2",
+    "domain": "Ejaan",
+    "source": "Pemakaian Huruf Kapital dan Huruf Miring",
+    "query": "Bedakan penulisan yang benar! Manakah penulisan kata 'bully' sebagai istilah asing yang tepat? Pilihan jawaban: *bully* | bully | \u201cbully\u201d | \u2018bully\u2019",
+    "refined_query": "Pemakaian Huruf Kapital dan Huruf Miring. Berdasarkan EYD V, kata atau ungkapan asing yang belum terserap ke dalam Bahasa Indonesia harus dicetak miring.",
+    "relevant_chunks": ["E007"]
+  },
+  {
+    "query_id": "hkm_20_c2",
+    "domain": "Ejaan",
+    "source": "Pemakaian Huruf Kapital dan Huruf Miring",
+    "query": "Bedakan penulisan yang benar! Manakah penulisan frasa nama objek wisata alam spesifik yang tepat? Pilihan jawaban: Taman Wisata Alam Gunung Rinjani | taman wisata alam gunung Rinjani | Taman wisata alam Gunung Rinjani | taman Wisata Alam Gunung Rinjani",
+    "refined_query": "Pemakaian Huruf Kapital dan Huruf Miring. Berdasarkan EYD V, nama unsur geografi dan kawasan resmi diawali huruf kapital.",
+    "relevant_chunks": ["E004"]
+  },
+  {
+    "query_id": "hkm_19_c2",
+    "domain": "Ejaan",
+    "source": "Pemakaian Huruf Kapital dan Huruf Miring",
+    "query": "Bedakan penulisan yang benar! Manakah penulisan judul artikel 'Bahasa Indonesia di Ruang Publik' yang tepat? Pilihan jawaban: \u201cBahasa Indonesia di Ruang Publik\u201d | *Bahasa Indonesia di Ruang Publik* | Bahasa Indonesia di Ruang Publik | \u2018Bahasa Indonesia di Ruang Publik\u2019",
+    "refined_query": "Pemakaian Huruf Kapital dan Huruf Miring. Berdasarkan EYD V, judul artikel yang dikutip dalam tulisan ditulis menggunakan tanda petik ganda.",
+    "relevant_chunks": ["E005"]
+  },
+  {
+    "query_id": "us_3_c2",
+    "domain": "Ejaan",
+    "source": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+    "query": "Bedakan penulisan yang benar! Manakah penulisan kata serapan baku dari istilah asing 'hypothesis'? Pilihan jawaban: hipotesis | hipotesa | hipotesiss | hipotesaz",
+    "refined_query": "Penulisan Unsur Serapan (Baku & Tidak Baku). Berdasarkan KBBI dan EYD V, akhiran '-sis' dipakai untuk kata 'hipotesis'.",
+    "relevant_chunks": ["E017"]
+  },
+  {
+    "query_id": "us_16_c2",
+    "domain": "Ejaan",
+    "source": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+    "query": "Bedakan penulisan yang benar! Manakah bentuk kata serapan baku penunjuk agenda kegiatan? Pilihan jawaban: jadwal | jadual | jawal | dzadwal",
+    "refined_query": "Penulisan Unsur Serapan (Baku & Tidak Baku). Berdasarkan KBBI dan EYD V, penulisan baku kata serapan adalah 'jadwal'.",
+    "relevant_chunks": ["E028"]
+  },
+  {
+    "query_id": "tb_1_c2",
+    "domain": "Ejaan",
+    "source": "Pemakaian Tanda Baca",
+    "query": "Bedakan penulisan yang benar! Manakah penulisan perincian empat cabang matematika yang tepat? Pilihan jawaban: aljabar, geometri, matematika terapan, dan statistika | aljabar, geometri, matematika terapan dan statistika | aljabar geometri matematika terapan dan statistika | aljabar, geometri, matematika terapan, dan, statistika",
+    "refined_query": "Pemakaian Tanda Baca. Berdasarkan EYD V, tanda koma digunakan sebelum kata hubung 'dan' pada rincian tiga unsur atau lebih.",
+    "relevant_chunks": ["E023"]
+  },
+  {
+    "query_id": "tb_20_c2",
+    "domain": "Ejaan",
+    "source": "Pemakaian Tanda Baca",
+    "query": "Bedakan penulisan yang benar! Manakah penulisan rujukan tabel dalam kalimat yang tepat? Pilihan jawaban: (lihat tabel 12) | \u201clihat tabel 12\u201d | \u2018lihat tabel 12\u2019 | [lihat tabel 12]",
+    "refined_query": "Pemakaian Tanda Baca. Berdasarkan EYD V, rujukan tabel di dalam kalimat diapit memakai tanda kurung.",
+    "relevant_chunks": ["E024"]
+  },
+  {
+    "query_id": "pk_1_c3",
+    "domain": "Ejaan",
+    "source": "Penulisan Kata",
+    "query": "Isilah bagian yang kosong dengan penulisan kata yang baku! Kita harus tetap menjaga kebersihan [BLANK] kita berada. Pilihan jawaban: di mana pun | dimanapun | di manapun | dimana pun",
+    "refined_query": "Penulisan Kata. Kata \"mana\" menyatakan tempat sehingga kata depan \"di\" harus dipisah, dan kata \"pun\" (bukan konjungsi) juga dipisah.",
+    "relevant_chunks": ["E013", "E014"]
+  },
+  {
+    "query_id": "pk_20_c3",
+    "domain": "Ejaan",
+    "source": "Penulisan Kata",
+    "query": "Tentukan kata yang tepat! Indonesia berupaya mencapai [BLANK] pangan pada tahun ini. Pilihan jawaban: swasembada | swa sembada | swa-sembada | swa_sembada",
+    "refined_query": "Penulisan Kata. Kalimat bakunya adalah 'Indonesia berupaya mencapai swasembada pangan pada tahun ini.'.",
+    "relevant_chunks": ["E010"]
+  },
+  {
+    "query_id": "pk_19_c3",
+    "domain": "Ejaan",
+    "source": "Penulisan Kata",
+    "query": "Tentukan kata yang tepat! Alat [BLANK] digunakan untuk merekam gelombang suara secara presisi. Pilihan jawaban: audiograf | audio graf | audio-graf | audio_graf",
+    "refined_query": "Penulisan Kata. Kalimat bakunya adalah 'Alat audiograf digunakan untuk merekam gelombang suara secara presisi.'.",
+    "relevant_chunks": ["E010"]
+  },
+  {
+    "query_id": "hkm_1_c3",
+    "domain": "Ejaan",
+    "source": "Pemakaian Huruf Kapital dan Huruf Miring",
+    "query": "Tentukan kata yang tepat! Kata *risak* merupakan padanan kata [BLANK]. Pilihan jawaban: *bully* | bully | \u201cbully\u201d | \u2018bully\u2019",
+    "refined_query": "Pemakaian Huruf Kapital dan Huruf Miring. Penulisan kalimat yang baku adalah 'Kata *risak* merupakan padanan kata *bully*.' karena kata asing yang belum diserap wajib dicetak miring.",
+    "relevant_chunks": ["E007"]
+  },
+  {
+    "query_id": "hkm_20_c3",
+    "domain": "Ejaan",
+    "source": "Pemakaian Huruf Kapital dan Huruf Miring",
+    "query": "Tentukan kata yang tepat! Saat ini aktivitas vulkanik Gunung Baru di [BLANK] Pulau Lombok sedang meningkat. Pilihan jawaban: Taman Wisata Alam Gunung Rinjani | taman wisata alam gunung Rinjani | Taman wisata alam Gunung Rinjani | taman Wisata Alam Gunung Rinjani",
+    "refined_query": "Pemakaian Huruf Kapital dan Huruf Miring. Kalimat bakunya adalah 'Saat ini aktivitas vulkanik Gunung Baru di Taman Wisata Alam Gunung Rinjani Pulau Lombok sedang meningkat.'.",
+    "relevant_chunks": ["E004"]
+  },
+  {
+    "query_id": "hkm_19_c3",
+    "domain": "Ejaan",
+    "source": "Pemakaian Huruf Kapital dan Huruf Miring",
+    "query": "Tentukan kata yang tepat! Artikel [BLANK] dimuat dalam harian *Pikiran Rakyat*. Pilihan jawaban: \u201cBahasa Indonesia di Ruang Publik\u201d | *Bahasa Indonesia di Ruang Publik* | Bahasa Indonesia di Ruang Publik | \u2018Bahasa Indonesia di Ruang Publik\u2019",
+    "refined_query": "Pemakaian Huruf Kapital dan Huruf Miring. Kalimat bakunya adalah 'Artikel \u201cBahasa Indonesia di Ruang Publik\u201d dimuat dalam harian *Pikiran Rakyat*.'.",
+    "relevant_chunks": ["E005"]
+  },
+  {
+    "query_id": "us_1_c3",
+    "domain": "Ejaan",
+    "source": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+    "query": "Tentukan kata yang tepat! Keadilan merupakan [BLANK] utama dalam penegakan hukum. Pilihan jawaban: asas | azas | assas | asaz",
+    "refined_query": "Penulisan Unsur Serapan (Baku & Tidak Baku). Kalimat bakunya adalah 'Keadilan merupakan asas utama dalam penegakan hukum.'.",
+    "relevant_chunks": ["E026"]
+  },
+  {
+    "query_id": "us_16_c3",
+    "domain": "Ejaan",
+    "source": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+    "query": "Tentukan kata yang tepat! Rapat koordinasi dilaksanakan sesuai dengan [BLANK] kegiatan. Pilihan jawaban: jadwal | jadual | jawal | dzadwal",
+    "refined_query": "Penulisan Unsur Serapan (Baku & Tidak Baku). Kalimat bakunya adalah 'Rapat koordinasi dilaksanakan sesuai dengan jadwal kegiatan.'.",
+    "relevant_chunks": ["E028"]
+  },
+  {
+    "query_id": "tb_20_c3",
+    "domain": "Ejaan",
+    "source": "Pemakaian Tanda Baca",
+    "query": "Tentukan kata yang tepat! Keterangan itu [BLANK] menunjukkan arus perkembangan baru. Pilihan jawaban: (lihat tabel 12) | \u201clihat tabel 12\u201d | \u2018lihat tabel 12\u2019 | lihat tabel 12",
+    "refined_query": "Pemakaian Tanda Baca. Kalimat bakunya adalah 'Keterangan itu (lihat tabel 12) menunjukkan arus perkembangan baru.'.",
+    "relevant_chunks": ["E024"]
+  },
+  {
+    "query_id": "tb_19_c3",
+    "domain": "Ejaan",
+    "source": "Pemakaian Tanda Baca",
+    "query": "Tentukan kata yang tepat! Sajak Tranggono yang berjudul \u201cUbud\u201d [BLANK] ditulis pada tahun 1962. Pilihan jawaban: (nama tempat terkenal di Bali) | \u201cnama tempat terkenal di Bali\u201d | \u2018nama tempat terkenal di Bali\u2019 | nama tempat terkenal di Bali",
+    "refined_query": "Pemakaian Tanda Baca. Kalimat bakunya adalah 'Sajak Tranggono yang berjudul \u201cUbud\u201d (nama tempat terkenal di Bali) ditulis pada tahun 1962.'.",
+    "relevant_chunks": ["E024"]
+  },
+  {
+    "query_id": "pk_1_c4",
+    "domain": "Ejaan",
+    "source": "Penulisan Kata",
+    "query": "Tandai kata yang salah penulisan ejaannya pada kalimat berikut! Manakah kata yang salah penulisannya dalam kalimat berikut? Kalimat/token yang diuji: Anak-anak belajar dimanapun mereka berada. Indeks token yang benar menurut dataset: 2",
+    "refined_query": "Penulisan Kata. Penulisan yang baku adalah 'di mana pun'.",
+    "relevant_chunks": ["E013", "E014"]
+  },
+  {
+    "query_id": "pk_20_c4",
+    "domain": "Ejaan",
+    "source": "Penulisan Kata",
+    "query": "Deteksi kata yang salah! Manakah kata yang salah penulisannya dalam kalimat berikut? Kalimat/token yang diuji: Indonesia berupaya mencapai swa-sembada pangan pada tahun ini. Indeks token yang benar menurut dataset: 3",
+    "refined_query": "Penulisan Kata. Jawaban yang benar adalah 'swasembada' sehingga kalimat bakunya menjadi 'Indonesia berupaya mencapai swasembada pangan pada tahun ini.'.",
+    "relevant_chunks": ["E010"]
+  },
+  {
+    "query_id": "pk_19_c4",
+    "domain": "Ejaan",
+    "source": "Penulisan Kata",
+    "query": "Deteksi kata yang salah! Manakah kata yang salah penulisannya dalam kalimat berikut? Kalimat/token yang diuji: Alat audio-graf digunakan untuk merekam gelombang suara secara presisi. Indeks token yang benar menurut dataset: 1",
+    "refined_query": "Penulisan Kata. Jawaban yang benar adalah 'audiograf' sehingga kalimat bakunya menjadi 'Alat audiograf digunakan untuk merekam gelombang suara secara presisi.'.",
+    "relevant_chunks": ["E010"]
+  },
+  {
+    "query_id": "hkm_1_c4",
+    "domain": "Ejaan",
+    "source": "Pemakaian Huruf Kapital dan Huruf Miring",
+    "query": "Deteksi kata yang salah! Manakah kata yang salah penulisannya dalam kalimat berikut? Kalimat/token yang diuji: Kata *risak* merupakan padanan kata bully . Indeks token yang benar menurut dataset: 5",
+    "refined_query": "Pemakaian Huruf Kapital dan Huruf Miring. Jawaban yang benar adalah '*bully*' sehingga kalimat bakunya menjadi 'Kata *risak* merupakan padanan kata *bully*.'.",
+    "relevant_chunks": ["E007"]
+  },
+  {
+    "query_id": "hkm_20_c4",
+    "domain": "Ejaan",
+    "source": "Pemakaian Huruf Kapital dan Huruf Miring",
+    "query": "Deteksi kata yang salah! Manakah kata yang salah penulisannya dalam kalimat berikut? Kalimat/token yang diuji: Saat ini aktivitas vulkanik Gunung Baru di taman wisata alam Gunung Rinjani Pulau Lombok sedang meningkat . Indeks token yang benar menurut dataset: 7",
+    "refined_query": "Pemakaian Huruf Kapital dan Huruf Miring. Jawaban yang benar adalah 'Taman' (sehingga menjadi 'Taman Wisata Alam Gunung Rinjani') dan kalimat bakunya adalah 'Saat ini aktivitas vulkanik Gunung Baru di Taman Wisata Alam Gunung Rinjani Pulau Lombok sedang meningkat.'.",
+    "relevant_chunks": ["E004"]
+  },
+  {
+    "query_id": "hkm_19_c4",
+    "domain": "Ejaan",
+    "source": "Pemakaian Huruf Kapital dan Huruf Miring",
+    "query": "Deteksi kata yang salah! Manakah bagian yang salah penulisannya dalam kalimat berikut? Kalimat/token yang diuji: Artikel *Bahasa Indonesia di Ruang Publik* dimuat dalam Harian *Pikiran Rakyat* . Indeks token yang benar menurut dataset: 1",
+    "refined_query": "Pemakaian Huruf Kapital dan Huruf Miring. Jawaban yang benar adalah '\u201cBahasa Indonesia di Ruang Publik\u201d' sehingga kalimat bakunya menjadi 'Artikel \u201cBahasa Indonesia di Ruang Publik\u201d dimuat dalam harian *Pikiran Rakyat*.'.",
+    "relevant_chunks": ["E005"]
+  },
+  {
+    "query_id": "us_1_c4",
+    "domain": "Ejaan",
+    "source": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+    "query": "Deteksi kata yang salah! Manakah kata yang tidak baku dalam kalimat berikut? Kalimat/token yang diuji: Keadilan merupakan azas utama dalam penegakan hukum. Indeks token yang benar menurut dataset: 2",
+    "refined_query": "Penulisan Unsur Serapan (Baku & Tidak Baku). Jawaban yang benar adalah 'asas' sehingga kalimat bakunya menjadi 'Keadilan merupakan asas utama dalam penegakan hukum.'.",
+    "relevant_chunks": ["E026"]
+  },
+  {
+    "query_id": "us_16_c4",
+    "domain": "Ejaan",
+    "source": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+    "query": "Deteksi kata yang salah! Manakah kata yang tidak baku dalam kalimat berikut? Kalimat/token yang diuji: Rapat koordinasi dilaksanakan sesuai dengan jadual kegiatan . Indeks token yang benar menurut dataset: 5",
+    "refined_query": "Penulisan Unsur Serapan (Baku & Tidak Baku). Jawaban yang benar adalah 'jadwal' sehingga kalimat bakunya menjadi 'Rapat koordinasi dilaksanakan sesuai dengan jadwal kegiatan.'.",
+    "relevant_chunks": ["E028"]
+  },
+  {
+    "query_id": "tb_20_c4",
+    "domain": "Ejaan",
+    "source": "Pemakaian Tanda Baca",
+    "query": "Deteksi kata yang salah! Manakah bagian yang salah penggunaan tanda bacanya dalam kalimat berikut? Kalimat/token yang diuji: Keterangan itu \u201clihat tabel 12\u201d menunjukkan arus perkembangan baru. Indeks token yang benar menurut dataset: 2",
+    "refined_query": "Pemakaian Tanda Baca. Jawaban yang benar adalah '(lihat tabel 12)' sehingga kalimat bakunya menjadi 'Keterangan itu (lihat tabel 12) menunjukkan arus perkembangan baru.'.",
+    "relevant_chunks": ["E024"]
+  },
+  {
+    "query_id": "tb_19_c4",
+    "domain": "Ejaan",
+    "source": "Pemakaian Tanda Baca",
+    "query": "Deteksi kata yang salah! Manakah bagian yang salah penggunaan tanda bacanya dalam kalimat berikut? Kalimat/token yang diuji: Sajak Tranggono yang berjudul \u201cUbud\u201d \u201cnama tempat terkenal di Bali\u201d ditulis pada tahun 1962. Indeks token yang benar menurut dataset: 5",
+    "refined_query": "Pemakaian Tanda Baca. Jawaban yang benar adalah '(nama tempat terkenal di Bali)' sehingga kalimat bakunya menjadi 'Sajak Tranggono yang berjudul \u201cUbud\u201d (nama tempat terkenal di Bali) ditulis pada tahun 1962.'.",
+    "relevant_chunks": ["E024"]
+  },
+  {
+    "query_id": "pk_2_c5",
+    "domain": "Ejaan",
+    "source": "Penulisan Kata",
+    "query": "Evaluasilah dan pilihlah kalimat dengan penulisan ejaan yang paling tepat! Manakah versi kalimat dengan penulisan ejaan yang paling tepat? Pilihan jawaban: Keputusan tersebut dibuat oleh walikota. | Keputusan tersebut dibuat oleh wali kota. | Keputusan tersebut dibuat oleh wali-kota. | Keputusan tersebut dibuat oleh Wali-kota.",
+    "refined_query": "Penulisan Kata. Penulisan yang baku adalah 'wali kota' menggunakan spasi.",
+    "relevant_chunks": ["E027"]
+  },
+  {
+    "query_id": "pk_20_c5",
+    "domain": "Ejaan",
+    "source": "Penulisan Kata",
+    "query": "Nilai kalimat yang tepat! Manakah versi kalimat dengan penulisan kata yang paling tepat? Pilihan jawaban: Indonesia berupaya mencapai swasembada pangan pada tahun ini. | Indonesia berupaya mencapai swa sembada pangan pada tahun ini. | Indonesia berupaya mencapai swa-sembada pangan pada tahun ini. | Indonesia berupaya mencapai swa_sembada pangan pada tahun ini.",
+    "refined_query": "Penulisan Kata. Nilai kalimat yang tepat! Manakah versi kalimat dengan penulisan kata yang paling tepat? Pilihan jawaban: Indonesia berupaya mencapai swasembada pangan pada tahun ini. | Indonesia berupaya mencapai swa sembada pangan pada tahun ini. | Indonesia berupaya mencapai swa-sembada pangan pada tahun ini. | Indonesia berupaya mencapai swa_sembada pangan pada tahun ini.",
+    "relevant_chunks": ["E010"]
+  },
+  {
+    "query_id": "pk_19_c5",
+    "domain": "Ejaan",
+    "source": "Penulisan Kata",
+    "query": "Nilai kalimat yang tepat! Manakah versi kalimat dengan penulisan kata yang paling tepat? Pilihan jawaban: Alat audiograf digunakan untuk merekam gelombang suara secara presisi. | Alat audio graf digunakan untuk merekam gelombang suara secara presisi. | Alat audio-graf digunakan untuk merekam gelombang suara secara presisi. | Alat audio_graf digunakan untuk merekam gelombang suara secara presisi.",
+    "refined_query": "Penulisan Kata. Nilai kalimat yang tepat! Manakah versi kalimat dengan penulisan kata yang paling tepat? Pilihan jawaban: Alat audiograf digunakan untuk merekam gelombang suara secara presisi. | Alat audio graf digunakan untuk merekam gelombang suara secara presisi. | Alat audio-graf digunakan untuk merekam gelombang suara secara presisi. | Alat audio_graf digunakan untuk merekam gelombang suara secara presisi.",
+    "relevant_chunks": ["E010"]
+  },
+  {
+    "query_id": "hkm_2_c5",
+    "domain": "Ejaan",
+    "source": "Pemakaian Huruf Kapital dan Huruf Miring",
+    "query": "Nilai kalimat yang tepat! Manakah versi kalimat dengan penulisan ejaan yang paling tepat? Pilihan jawaban: Prof. Rhenald Kasali menerbitkan buku yang berjudul *Mutasi DNA Powerhouse*. | Prof. Rhenald Kasali menerbitkan buku yang berjudul \u201cMutasi DNA Powerhouse\u201d. | Prof. Rhenald Kasali menerbitkan buku yang berjudul Mutasi DNA Powerhouse. | Prof. Rhenald Kasali menerbitkan buku yang berjudul \u2018Mutasi DNA Powerhouse\u2019.",
+    "refined_query": "Pemakaian Huruf Kapital dan Huruf Miring. Versi kalimat yang tepat adalah 'Prof. Rhenald Kasali menerbitkan buku yang berjudul *Mutasi DNA Powerhouse*.' karena judul buku dicetak miring.",
+    "relevant_chunks": ["E005"]
+  },
+  {
+    "query_id": "hkm_20_c5",
+    "domain": "Ejaan",
+    "source": "Pemakaian Huruf Kapital dan Huruf Miring",
+    "query": "Nilai kalimat yang tepat! Manakah versi kalimat dengan penulisan ejaan yang paling tepat? Pilihan jawaban: Saat ini aktivitas vulkanik Gunung Baru di Taman Wisata Alam Gunung Rinjani Pulau Lombok sedang meningkat. | Saat ini aktivitas vulkanik gunung Baru di taman wisata alam Gunung Rinjani pulau Lombok sedang meningkat. | Saat ini aktivitas vulkanik Gunung baru di Taman wisata alam Gunung Rinjani Pulau lombok sedang meningkat. | Saat ini aktivitas vulkanik Gunung Baru di taman Wisata Alam Gunung Rinjani Pulau Lombok sedang meningkat.",
+    "refined_query": "Pemakaian Huruf Kapital dan Huruf Miring. Versi kalimat yang tepat adalah 'Saat ini aktivitas vulkanik Gunung Baru di Taman Wisata Alam Gunung Rinjani Pulau Lombok sedang meningkat.' karena semua nama diri geografi ditulis dengan huruf kapital.",
+    "relevant_chunks": ["E004"]
+  },
+  {
+    "query_id": "hkm_19_c5",
+    "domain": "Ejaan",
+    "source": "Pemakaian Huruf Kapital dan Huruf Miring",
+    "query": "Nilai kalimat yang tepat! Manakah versi kalimat dengan penulisan ejaan yang paling tepat? Pilihan jawaban: Artikel \u201cBahasa Indonesia di Ruang Publik\u201d dimuat dalam harian *Pikiran Rakyat*. | Artikel *Bahasa Indonesia di Ruang Publik* dimuat dalam Harian *Pikiran Rakyat*. | Artikel Bahasa Indonesia di Ruang Publik dimuat dalam harian *Pikiran Rakyat*. | Artikel \u201cBahasa Indonesia di Ruang Publik\u201d dimuat dalam harian Pikiran Rakyat.",
+    "refined_query": "Pemakaian Huruf Kapital dan Huruf Miring. Versi kalimat yang tepat adalah 'Artikel \u201cBahasa Indonesia di Ruang Publik\u201d dimuat dalam harian *Pikiran Rakyat*.' karena judul artikel ditulis memakai tanda petik ganda dan nama surat kabar dicetak miring.",
+    "relevant_chunks": ["E005"]
+  },
+  {
+    "query_id": "us_1_c5",
+    "domain": "Ejaan",
+    "source": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+    "query": "Nilai kalimat yang tepat! Manakah versi kalimat dengan kata serapan baku yang paling tepat? Pilihan jawaban: Keadilan merupakan asas utama dalam penegakan hukum. | Keadilan merupakan azas utama dalam penegakan hukum. | Keadilan merupakan assas utama dalam penegakan hukum. | Keadilan merupakan asaz utama dalam penegakan hukum.",
+    "refined_query": "Penulisan Unsur Serapan (Baku & Tidak Baku). Nilai kalimat yang tepat! Manakah versi kalimat dengan kata serapan baku yang paling tepat? Pilihan jawaban: Keadilan merupakan asas utama dalam penegakan hukum. | Keadilan merupakan azas utama dalam penegakan hukum. | Keadilan merupakan assas utama dalam penegakan hukum. | Keadilan merupakan asaz utama dalam penegakan hukum.",
+    "relevant_chunks": ["E026"]
+  },
+  {
+    "query_id": "us_16_c5",
+    "domain": "Ejaan",
+    "source": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+    "query": "Nilai kalimat yang tepat! Manakah versi kalimat dengan kata serapan baku yang paling tepat? Pilihan jawaban: Rapat koordinasi dilaksanakan sesuai dengan jadwal kegiatan. | Rapat koordinasi dilaksanakan sesuai dengan jadual kegiatan. | Rapat koordinasi dilaksanakan sesuai dengan jawal kegiatan. | Rapat koordinasi dilaksanakan sesuai dengan dzadwal kegiatan.",
+    "refined_query": "Penulisan Unsur Serapan (Baku & Tidak Baku). Nilai kalimat yang tepat! Manakah versi kalimat dengan kata serapan baku yang paling tepat? Pilihan jawaban: Rapat koordinasi dilaksanakan sesuai dengan jadwal kegiatan. | Rapat koordinasi dilaksanakan sesuai dengan jadual kegiatan. | Rapat koordinasi dilaksanakan sesuai dengan jawal kegiatan. | Rapat koordinasi dilaksanakan sesuai dengan dzadwal kegiatan.",
+    "relevant_chunks": ["E028"]
+  },
+  {
+    "query_id": "tb_20_c5",
+    "domain": "Ejaan",
+    "source": "Pemakaian Tanda Baca",
+    "query": "Nilai kalimat yang tepat! Manakah versi kalimat dengan penulisan ejaan dan tanda baca yang paling tepat? Pilihan jawaban: Keterangan itu (lihat tabel 12) menunjukkan arus perkembangan baru. | Keterangan itu \u201clihat tabel 12\u201d menunjukkan arus perkembangan baru. | Keterangan itu \u2018lihat tabel 12\u2019 menunjukkan arus perkembangan baru. | Keterangan itu, lihat tabel 12, menunjukkan arus perkembangan baru.",
+    "refined_query": "Pemakaian Tanda Baca. Versi kalimat yang tepat adalah 'Keterangan itu (lihat tabel 12) menunjukkan arus perkembangan baru.' karena mengapit rujukan tabel dengan tanda kurung.",
+    "relevant_chunks": ["E024"]
+  },
+  {
+    "query_id": "tb_19_c5",
+    "domain": "Ejaan",
+    "source": "Pemakaian Tanda Baca",
+    "query": "Nilai kalimat yang tepat! Manakah versi kalimat dengan penulisan ejaan dan tanda baca yang paling tepat? Pilihan jawaban: Sajak Tranggono yang berjudul \u201cUbud\u201d (nama tempat terkenal di Bali) ditulis pada tahun 1962. | Sajak Tranggono yang berjudul \u201cUbud\u201d \u201cnama tempat terkenal di Bali\u201d ditulis pada tahun 1962. | Sajak Tranggono yang berjudul \u2018Ubud\u2019 (nama tempat terkenal di Bali) ditulis pada tahun 1962. | Sajak Tranggono yang berjudul \u201cUbud\u201d \u2018nama tempat terkenal di Bali\u2019 ditulis pada tahun 1962.",
+    "refined_query": "Pemakaian Tanda Baca. Versi kalimat yang tepat adalah 'Sajak Tranggono yang berjudul \u201cUbud\u201d (nama tempat terkenal di Bali) ditulis pada tahun 1962.' karena menggunakan tanda petik ganda dan tanda kurung secara tepat.",
+    "relevant_chunks": ["E024"]
+  },
+  {
+    "query_id": "pk_2_c6",
+    "domain": "Ejaan",
+    "source": "Penulisan Kata",
+    "query": "Rangkailah potongan kata berikut menjadi kalimat baku yang utuh! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: walikota | oleh | dibuat | wali | Keputusan | . | kota | tersebut | wali-kota",
+    "refined_query": "Penulisan Kata. Penulisan yang baku adalah 'Keputusan tersebut dibuat oleh wali kota.' menggunakan spasi dan tanda titik.",
+    "relevant_chunks": ["E027"]
+  },
+  {
+    "query_id": "pk_20_c6",
+    "domain": "Ejaan",
+    "source": "Penulisan Kata",
+    "query": "Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Indonesia | berupaya | mencapai | swasembada | swa | sembada | pangan | pada | tahun | ini.",
+    "refined_query": "Penulisan Kata. Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Indonesia | berupaya | mencapai | swasembada | swa | sembada | pangan | pada | tahun | ini.",
+    "relevant_chunks": ["E010"]
+  },
+  {
+    "query_id": "pk_19_c6",
+    "domain": "Ejaan",
+    "source": "Penulisan Kata",
+    "query": "Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Alat | audiograf | audio | graf | digunakan | untuk | merekam | gelombang | suara | secara | presisi.",
+    "refined_query": "Penulisan Kata. Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Alat | audiograf | audio | graf | digunakan | untuk | merekam | gelombang | suara | secara | presisi.",
+    "relevant_chunks": ["E010"]
+  },
+  {
+    "query_id": "hkm_12_c6",
+    "domain": "Ejaan",
+    "source": "Pemakaian Huruf Kapital dan Huruf Miring",
+    "query": "Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: *Azab dan Sengsara* | Azab dan Sengsara | \u201cAzab dan Sengsara\u201d | merupakan | roman | karya | Merari | Siregar | .",
+    "refined_query": "Pemakaian Huruf Kapital dan Huruf Miring. Penulisan yang baku adalah '*Azab dan Sengsara* merupakan roman karya Merari Siregar.' dengan huruf miring pada judul roman.",
+    "relevant_chunks": ["E005"]
+  },
+  {
+    "query_id": "hkm_20_c6",
+    "domain": "Ejaan",
+    "source": "Pemakaian Huruf Kapital dan Huruf Miring",
+    "query": "Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Saat | ini | aktivitas | vulkanik | Gunung | Baru | di | Taman | taman | Wisata | Alam | Rinjani | Pulau | Lombok | sedang | meningkat | . | Gunung",
+    "refined_query": "Pemakaian Huruf Kapital dan Huruf Miring. Penulisan yang baku adalah 'Saat ini aktivitas vulkanik Gunung Baru di Taman Wisata Alam Gunung Rinjani Pulau Lombok sedang meningkat.' dengan huruf kapital pada setiap unsur nama geografi.",
+    "relevant_chunks": ["E004"]
+  },
+  {
+    "query_id": "hkm_19_c6",
+    "domain": "Ejaan",
+    "source": "Pemakaian Huruf Kapital dan Huruf Miring",
+    "query": "Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Artikel | \u201cBahasa Indonesia di Ruang Publik\u201d | *Bahasa Indonesia di Ruang Publik* | dimuat | dalam | harian | Harian | *Pikiran Rakyat* | .",
+    "refined_query": "Pemakaian Huruf Kapital dan Huruf Miring. Penulisan yang baku adalah 'Artikel \u201cBahasa Indonesia di Ruang Publik\u201d dimuat dalam harian *Pikiran Rakyat*.' dengan tanda petik ganda pada judul artikel dan cetak miring pada nama harian.",
+    "relevant_chunks": ["E005"]
+  },
+  {
+    "query_id": "us_9_c6",
+    "domain": "Ejaan",
+    "source": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+    "query": "Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Pemerintah | sedang | mengurus | legalisasi | legalisir | dokumen | resmi | tersebut.",
+    "refined_query": "Penulisan Unsur Serapan (Baku & Tidak Baku). Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Pemerintah | sedang | mengurus | legalisasi | legalisir | dokumen | resmi | tersebut.",
+    "relevant_chunks": ["E018"]
+  },
+  {
+    "query_id": "us_16_c6",
+    "domain": "Ejaan",
+    "source": "Penulisan Unsur Serapan (Baku & Tidak Baku)",
+    "query": "Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Rapat | koordinasi | dilaksanakan | sesuai | dengan | jadwal | jadual | kegiatan | .",
+    "refined_query": "Penulisan Unsur Serapan (Baku & Tidak Baku). Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Rapat | koordinasi | dilaksanakan | sesuai | dengan | jadwal | jadual | kegiatan | .",
+    "relevant_chunks": ["E028"]
+  },
+  {
+    "query_id": "tb_20_c6",
+    "domain": "Ejaan",
+    "source": "Pemakaian Tanda Baca",
+    "query": "Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Keterangan | itu | (lihat tabel 12) | \u201clihat tabel 12\u201d | menunjukkan | arus | perkembangan | baru.",
+    "refined_query": "Pemakaian Tanda Baca. Penulisan yang baku adalah 'Keterangan itu (lihat tabel 12) menunjukkan arus perkembangan baru.' dengan tanda kurung pada rujukan tabel.",
+    "relevant_chunks": ["E024"]
+  },
+  {
+    "query_id": "tb_19_c6",
+    "domain": "Ejaan",
+    "source": "Pemakaian Tanda Baca",
+    "query": "Kombinasikan potongan kata! Bagaimanakah susunan kalimat baku yang tepat dari potongan kata berikut? Potongan kata: Sajak | Tranggono | yang | berjudul | \u201cUbud\u201d | (nama tempat terkenal di Bali) | \u201cnama tempat terkenal di Bali\u201d | ditulis | pada | tahun | 1962.",
+    "refined_query": "Pemakaian Tanda Baca. Penulisan yang baku adalah 'Sajak Tranggono yang berjudul \u201cUbud\u201d (nama tempat terkenal di Bali) ditulis pada tahun 1962.' dengan tanda kurung pada keterangan penjelas.",
+    "relevant_chunks": ["E024"]
+  }
+]

@@ -1429,12 +1429,17 @@ export default function QuizConstructTokensContent({
       showFeedback({
         isCorrect: isTrue,
         correctAnswer:
+          item.content?.correct ||
           item.content?.correct_sentence ||
-          item.content?.correct_tokens?.join(" "),
+          item.content?.correct_tokens?.join(" ") ||
+          "",
         poin: item.content?.poin ?? 0,
         handleNext,
         index,
-        correctSentence: item.content?.correct_sentence || "Benar",
+        correctSentence:
+          item.content?.correct ||
+          item.content?.correct_sentence ||
+          "Benar",
         type: "construct_tokens",
         feedbackCorrect: item.content?.feedback_correct || "Jawaban Anda Benar",
         feedbackLv1: item.content?.feedback_lv1,
@@ -1442,10 +1447,18 @@ export default function QuizConstructTokensContent({
         feedbackLv3: item.content?.feedback_lv3,
         bkt: null,
         group,
-        // ── Tambahkan 3 baris ini ──
-        question: item.content?.task || "",
-        userAnswer: userAnswer,
-        explanation: item.content?.correct_sentence || "",
+        question: item.content?.question || item.content?.task || "",
+        userAnswer:
+          typeof userAnswer !== "undefined"
+            ? Array.isArray(userAnswer)
+              ? userAnswer.join(" ")
+              : userAnswer
+            : "",
+        explanation:
+          item.content?.feedback_lv3 ||
+          item.content?.correct ||
+          item.content?.correct_sentence ||
+          "",
       });
       setIsChecking(false);
       isProcessing.current = false;
@@ -1545,12 +1558,17 @@ export default function QuizConstructTokensContent({
     showFeedback({
       isCorrect: isTrue,
       correctAnswer:
+        item.content?.correct ||
         item.content?.correct_sentence ||
-        item.content?.correct_tokens?.join(" "),
+        item.content?.correct_tokens?.join(" ") ||
+        "",
       poin: item.content?.poin ?? 0,
       handleNext,
       index,
-      correctSentence: item.content?.correct_sentence || "Benar",
+      correctSentence:
+        item.content?.correct ||
+        item.content?.correct_sentence ||
+        "Benar",
       type: "construct_tokens",
       feedbackCorrect: item.content?.feedback_correct || "Jawaban Anda Benar",
       feedbackLv1: item.content?.feedback_lv1,
@@ -1558,6 +1576,18 @@ export default function QuizConstructTokensContent({
       feedbackLv3: item.content?.feedback_lv3,
       bkt: bktAfterUpdate,
       group,
+      question: item.content?.question || item.content?.task || "",
+      userAnswer:
+        typeof userAnswer !== "undefined"
+          ? Array.isArray(userAnswer)
+            ? userAnswer.join(" ")
+            : userAnswer
+          : "",
+      explanation:
+        item.content?.feedback_lv3 ||
+        item.content?.correct ||
+        item.content?.correct_sentence ||
+        "",
     });
     setIsChecking(false);
     isProcessing.current = false;
@@ -1645,9 +1675,7 @@ export default function QuizConstructTokensContent({
           }}
         >
           <Text style={{ color: theme.colors.greyDark }}>
-            {testMode === "Menyelam"
-              ? String(index + 1)
-              : String(index + 1) + "/" + length}
+            {length ? `${index + 1}/${length}` : String(index + 1)}
           </Text>
         </View>
 

@@ -1306,14 +1306,31 @@ export default function QuizHighlightErrorContent({
           isTrue,
         );
       }
+      const targetErrorWord =
+        item.content?.error_word ||
+        (item.content?.tokens &&
+          item.content?.tokens[item.content?.correct_token_index]) ||
+        item.content?.correct ||
+        "";
+      const sentenceText = item.content?.tokens
+        ? item.content.tokens.join(" ")
+        : item.content?.sentence || "";
+      const questionText = sentenceText
+        ? `${item.content?.question || "Tandai kata yang salah penulisan ejaannya"}: "${sentenceText}"`
+        : item.content?.question || "";
+      const explanationText =
+        item.content?.feedback_lv3 ||
+        item.content?.explanation ||
+        item.content?.hint ||
+        "";
+
       showFeedback({
         isCorrect: isTrue,
-        correctAnswer: item.content?.correct,
+        correctAnswer: targetErrorWord,
         poin: item.content?.poin ?? 0,
         handleNext,
         index,
-        correctSentence:
-          item.content?.explanation || item.content?.hint || "Benar",
+        correctSentence: explanationText || "Benar",
         type: "highlight_error",
         feedbackCorrect: item.content?.feedback_correct || "Jawaban Anda Benar",
         feedbackLv1: item.content?.feedback_lv1,
@@ -1321,10 +1338,12 @@ export default function QuizHighlightErrorContent({
         feedbackLv3: item.content?.feedback_lv3,
         bkt: null,
         group,
-        // ── Tambahkan 3 baris ini ──
-        question: item.content?.sentence || item.content?.question || "",
-        userAnswer: tokens[selectedTokenIndex] || "Tidak ada kata yang dipilih",
-        explanation: item.content?.explanation || "",
+        question: questionText,
+        userAnswer:
+          item.content?.tokens && item.content.tokens[selectedTokenIndex]
+            ? item.content.tokens[selectedTokenIndex]
+            : "Tidak ada kata yang dipilih",
+        explanation: explanationText,
       });
       setIsChecking(false);
       isProcessing.current = false;
@@ -1444,14 +1463,31 @@ export default function QuizHighlightErrorContent({
       // bktAfterUpdate tetap sama dengan nilai BKT saat ini (tidak berubah)
     }
 
+    const targetErrorWord =
+      item.content?.error_word ||
+      (item.content?.tokens &&
+        item.content?.tokens[item.content?.correct_token_index]) ||
+      item.content?.correct ||
+      "";
+    const sentenceText = item.content?.tokens
+      ? item.content.tokens.join(" ")
+      : item.content?.sentence || "";
+    const questionText = sentenceText
+      ? `${item.content?.question || "Tandai kata yang salah penulisan ejaannya"}: "${sentenceText}"`
+      : item.content?.question || "";
+    const explanationText =
+      item.content?.feedback_lv3 ||
+      item.content?.explanation ||
+      item.content?.hint ||
+      "";
+
     showFeedback({
       isCorrect: isTrue,
-      correctAnswer: item.content?.correct,
+      correctAnswer: targetErrorWord,
       poin: item.content?.poin ?? 0,
       handleNext,
       index,
-      correctSentence:
-        item.content?.explanation || item.content?.hint || "Benar",
+      correctSentence: explanationText || "Benar",
       type: "highlight_error",
       feedbackCorrect: item.content?.feedback_correct || "Jawaban Anda Benar",
       feedbackLv1: item.content?.feedback_lv1,
@@ -1459,6 +1495,12 @@ export default function QuizHighlightErrorContent({
       feedbackLv3: item.content?.feedback_lv3,
       bkt: bktAfterUpdate,
       group,
+      question: questionText,
+      userAnswer:
+        item.content?.tokens && item.content.tokens[selectedTokenIndex]
+          ? item.content.tokens[selectedTokenIndex]
+          : "Menyorot kata",
+      explanation: explanationText,
     });
 
     // Bug fix 2: unblock UI immediately after showFeedback, before any DB saves
@@ -1544,9 +1586,7 @@ export default function QuizHighlightErrorContent({
           }}
         >
           <Text style={{ color: theme.colors.greyDark }}>
-            {testMode === "Menyelam"
-              ? String(index + 1)
-              : String(index + 1) + "/" + length}
+            {length ? `${index + 1}/${length}` : String(index + 1)}
           </Text>
         </View>
 
